@@ -6,280 +6,280 @@
  "description": "Captures, mirrors, takedown alerts and radar signals for open-weight AI models",
  "items": [
   {
-   "id": "2026-11-26T17:59:28Z-3457304897",
+   "id": "2026-11-26T17:59:28Z-4119486605",
    "title": "New paper mentioning DeepSeek: DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34776",
    "content_text": "New paper mentioning DeepSeek: DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2193483794",
+   "id": "2026-11-26T17:59:28Z-4046349477",
    "title": "New paper mentioning DeepSeek: Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34612",
    "content_text": "New paper mentioning DeepSeek: Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries"
   },
   {
-   "id": "2026-11-26T17:59:28Z-1913353169",
+   "id": "2026-11-26T17:59:28Z-1061510301",
    "title": "New paper mentioning DeepSeek: AliceAI-Foundation-80B-A3B-Base",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34529",
    "content_text": "New paper mentioning DeepSeek: AliceAI-Foundation-80B-A3B-Base"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2982308606",
+   "id": "2026-11-26T17:59:28Z-319793032",
    "title": "New paper mentioning DeepSeek: Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34300",
    "content_text": "New paper mentioning DeepSeek: Can Large Language Models Estimate the Likely Technological Impact of Scientific Research? Evidence from Biotechnology"
   },
   {
-   "id": "2026-11-26T17:59:28Z-729203774",
+   "id": "2026-11-26T17:59:28Z-179470771",
    "title": "New paper mentioning DeepSeek: Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34092",
    "content_text": "New paper mentioning DeepSeek: Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2951761812",
+   "id": "2026-11-26T17:59:28Z-3387269998",
    "title": "HN front-page (195 pts): NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50611402",
    "content_text": "HN front-page (195 pts): NariQ: BF16-level Qwen3.8-27B in a 10 GB file"
   },
   {
-   "id": "2026-11-26T17:59:28Z-1093142602",
+   "id": "2026-11-26T17:59:28Z-272724519",
    "title": "New paper mentioning Qwen: BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34862",
    "content_text": "New paper mentioning Qwen: BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding"
   },
   {
-   "id": "2026-11-26T17:59:28Z-508156280",
+   "id": "2026-11-26T17:59:28Z-2818391441",
    "title": "New paper mentioning Qwen: Probing Visual Idiosyncrasies in Text-to-Image Models",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34843",
    "content_text": "New paper mentioning Qwen: Probing Visual Idiosyncrasies in Text-to-Image Models"
   },
   {
-   "id": "2026-11-26T17:59:28Z-3740729117",
+   "id": "2026-11-26T17:59:28Z-1885406614",
    "title": "New paper mentioning Qwen: When Skills Fail to Compose: Compatibility and Retention in Language Models",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34398",
    "content_text": "New paper mentioning Qwen: When Skills Fail to Compose: Compatibility and Retention in Language Models"
   },
   {
-   "id": "2026-11-26T17:59:28Z-3006799551",
+   "id": "2026-11-26T17:59:28Z-3383514178",
    "title": "New paper mentioning Qwen: Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34352",
    "content_text": "New paper mentioning Qwen: Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2866847271",
+   "id": "2026-11-26T17:59:28Z-3687182441",
    "title": "HN front-page (328 pts): Jev is probably Qwen3.5-35B-A3B",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50648823",
    "content_text": "HN front-page (328 pts): Jev is probably Qwen3.5-35B-A3B"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2891518562",
+   "id": "2026-11-26T17:59:28Z-2414586191",
    "title": "HN front-page (221 pts): Bare Metal Qwen",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50648365",
    "content_text": "HN front-page (221 pts): Bare Metal Qwen"
   },
   {
-   "id": "2026-11-26T17:59:28Z-777007478",
+   "id": "2026-11-26T17:59:28Z-2845030419",
    "title": "HN front-page (487 pts): A few questions for the guy who went snorkeling in a Home Depot retention pond",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50643129",
    "content_text": "HN front-page (487 pts): A few questions for the guy who went snorkeling in a Home Depot retention pond"
   },
   {
-   "id": "2026-11-26T17:59:28Z-567880442",
+   "id": "2026-11-26T17:59:28Z-3580031073",
    "title": "HN front-page (132 pts): Serving Qwen via AWS Lambdas for fun and 80x negative profit",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50638070",
    "content_text": "HN front-page (132 pts): Serving Qwen via AWS Lambdas for fun and 80x negative profit"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2829803687",
+   "id": "2026-11-26T17:59:28Z-1743155311",
    "title": "HN front-page (107 pts): Show HN: Mason \u2013 A lightweight Postgres read-replica, built on columnar storage",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50630294",
    "content_text": "HN front-page (107 pts): Show HN: Mason \u2013 A lightweight Postgres read-replica, built on columnar storage"
   },
   {
-   "id": "2026-11-26T17:59:28Z-1224265774",
+   "id": "2026-11-26T17:59:28Z-920031079",
    "title": "New paper mentioning GLM-: Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34813",
    "content_text": "New paper mentioning GLM-: Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2646115165",
+   "id": "2026-11-26T17:59:28Z-4136588030",
    "title": "New paper mentioning GLM-: What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.33263",
    "content_text": "New paper mentioning GLM-: What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2094683849",
+   "id": "2026-11-26T17:59:28Z-3623023268",
    "title": "New paper mentioning GLM-: ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared GPUs",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.32634",
    "content_text": "New paper mentioning GLM-: ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared GPUs"
   },
   {
-   "id": "2026-11-26T17:59:28Z-572521772",
+   "id": "2026-11-26T17:59:28Z-1885208050",
    "title": "New paper mentioning GLM-: SwarmLeak: Does Coordination Improve Privacy Attacks on LLM Agents?",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.31791",
    "content_text": "New paper mentioning GLM-: SwarmLeak: Does Coordination Improve Privacy Attacks on LLM Agents?"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2946222182",
+   "id": "2026-11-26T17:59:28Z-3104147898",
    "title": "HN front-page (94 pts): Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50653477",
    "content_text": "HN front-page (94 pts): Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2790430107",
+   "id": "2026-11-26T17:59:28Z-3549800640",
    "title": "HN front-page (219 pts): Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50638320",
    "content_text": "HN front-page (219 pts): Gemini refused to give me the lyrics to Twinkle Twinkle Little Star"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2447568418",
+   "id": "2026-11-26T17:59:28Z-3867535756",
    "title": "HN front-page (104 pts): Top open problems in mathematics ranked by LLM-assessed importance",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50637871",
    "content_text": "HN front-page (104 pts): Top open problems in mathematics ranked by LLM-assessed importance"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2837744751",
+   "id": "2026-11-26T17:59:28Z-2541880746",
    "title": "New paper mentioning MiniMax: LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34912",
    "content_text": "New paper mentioning MiniMax: LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2742089449",
+   "id": "2026-11-26T17:59:28Z-2069258896",
    "title": "New paper mentioning MiniMax: Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34907",
    "content_text": "New paper mentioning MiniMax: Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation"
   },
   {
-   "id": "2026-11-26T17:59:28Z-3750714879",
+   "id": "2026-11-26T17:59:28Z-4191980543",
    "title": "New paper mentioning MiniMax: Neural Rendering Compiler: Generative Video Models as Programmable Renderers",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34680",
    "content_text": "New paper mentioning MiniMax: Neural Rendering Compiler: Generative Video Models as Programmable Renderers"
   },
   {
-   "id": "2026-11-26T17:59:28Z-2996998821",
+   "id": "2026-11-26T17:59:28Z-2155707114",
    "title": "New paper mentioning MiniMax: Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34616",
    "content_text": "New paper mentioning MiniMax: Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding"
   },
   {
-   "id": "2026-11-26T17:59:28Z-3140275665",
+   "id": "2026-11-26T17:59:28Z-1811553287",
    "title": "New paper mentioning MiniMax: Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.34435",
    "content_text": "New paper mentioning MiniMax: Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model"
   },
   {
-   "id": "2026-11-26T17:59:28Z-1532665837",
+   "id": "2026-11-26T17:59:28Z-2244877643",
    "title": "HN front-page (125 pts): Show HN: An agent skill that optimizes code with falsifiable hypotheses",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50611593",
    "content_text": "HN front-page (125 pts): Show HN: An agent skill that optimizes code with falsifiable hypotheses"
   },
   {
-   "id": "2026-11-26T17:59:28Z-3998004666",
+   "id": "2026-11-26T17:59:28Z-1858830683",
    "title": "New paper mentioning MiniCPM: WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "http://arxiv.org/abs/2611.30662",
    "content_text": "New paper mentioning MiniCPM: WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce"
   },
   {
-   "id": "2026-11-26T17:59:28Z-3043685656",
+   "id": "2026-11-26T17:59:28Z-2209864717",
    "title": "HN front-page (253 pts): Minipg: PostgreSQL as a Single Executable",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50650892",
    "content_text": "HN front-page (253 pts): Minipg: PostgreSQL as a Single Executable"
   },
   {
-   "id": "2026-11-26T17:59:28Z-115275237",
+   "id": "2026-11-26T17:59:28Z-2415395780",
    "title": "HN front-page (113 pts): Show HN: The Montana MiniComputer",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=44683490",
    "content_text": "HN front-page (113 pts): Show HN: The Montana MiniComputer"
   },
   {
-   "id": "2026-11-26T17:59:28Z-1369428561",
+   "id": "2026-11-26T17:59:28Z-1103628810",
    "title": "HN front-page (55 pts): New York bans AI toys, including those using internet to talk to children",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50644909",
    "content_text": "HN front-page (55 pts): New York bans AI toys, including those using internet to talk to children"
   },
   {
-   "id": "2026-11-26T17:59:28Z-59730597",
+   "id": "2026-11-26T17:59:28Z-738023028",
    "title": "HN front-page (256 pts): Microsoft declares 'Code Red' after historic outage, internal memos show",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50631157",
    "content_text": "HN front-page (256 pts): Microsoft declares 'Code Red' after historic outage, internal memos show"
   },
   {
-   "id": "2026-11-26T17:59:28Z-819674064",
+   "id": "2026-11-26T17:59:28Z-1737253791",
    "title": "HN front-page (51 pts): Show HN: Rchive \u2013 Every drive I've owned since the 90s, searchable in one window",
    "date_published": "2026-11-26T17:59:28Z",
    "url": "https://news.ycombinator.com/item?id=50624684",
    "content_text": "HN front-page (51 pts): Show HN: Rchive \u2013 Every drive I've owned since the 90s, searchable in one window"
   },
   {
-   "id": "2026-11-26T17:59:13Z-1197831933",
+   "id": "2026-11-26T17:59:13Z-290340877",
    "title": "Trending outside tracked labs: inworld/voice-isolator (15,244 downloads)",
    "date_published": "2026-11-26T17:59:13Z",
    "url": "https://huggingface.co/inworld/voice-isolator",
    "content_text": "Trending outside tracked labs: inworld/voice-isolator (15,244 downloads)"
   },
   {
-   "id": "2026-11-26T17:59:13Z-3059239580",
+   "id": "2026-11-26T17:59:13Z-923611879",
    "title": "Trending outside tracked labs: prism-ml/Ternary-Bonsai-2.5-27B-GGUF (59,366 downloads)",
    "date_published": "2026-11-26T17:59:13Z",
    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "content_text": "Trending outside tracked labs: prism-ml/Ternary-Bonsai-2.5-27B-GGUF (59,366 downloads)"
   },
   {
-   "id": "2026-11-26T17:59:13Z-2498477011",
+   "id": "2026-11-26T17:59:13Z-4167434919",
    "title": "Trending outside tracked labs: nari-labs/Qwen3.8-27B-NariQ-GGUF (14,337 downloads)",
    "date_published": "2026-11-26T17:59:13Z",
    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
    "content_text": "Trending outside tracked labs: nari-labs/Qwen3.8-27B-NariQ-GGUF (14,337 downloads)"
   },
   {
-   "id": "2026-11-26T17:59:13Z-3560417385",
+   "id": "2026-11-26T17:59:13Z-4184504863",
    "title": "Trending outside tracked labs: orcarouter/Inkling-2-Mini-abliterated-GGUF (12,157 downloads)",
    "date_published": "2026-11-26T17:59:13Z",
    "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
    "content_text": "Trending outside tracked labs: orcarouter/Inkling-2-Mini-abliterated-GGUF (12,157 downloads)"
   },
   {
-   "id": "2026-11-26T17:59:13Z-1631157435",
+   "id": "2026-11-26T17:59:13Z-4267928678",
    "title": "Trending outside tracked labs: baidu/ERNIE-5.5-Flash-Preview (1,193 downloads)",
    "date_published": "2026-11-26T17:59:13Z",
    "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
    "content_text": "Trending outside tracked labs: baidu/ERNIE-5.5-Flash-Preview (1,193 downloads)"
   },
   {
-   "id": "2026-11-26T17:59:13Z-2540742256",
+   "id": "2026-11-26T17:59:13Z-995076767",
    "title": "Trending outside tracked labs: mlx-community/Inkling-2-Mini-oQ4e-mtp (42,893 downloads)",
    "date_published": "2026-11-26T17:59:13Z",
    "url": "https://huggingface.co/mlx-community/Inkling-2-Mini-oQ4e-mtp",
