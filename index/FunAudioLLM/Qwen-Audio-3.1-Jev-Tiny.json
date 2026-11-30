@@ -1,0 +1,156 @@
+{
+  "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+  "canonical_org": "FunAudioLLM",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "b79d29e675438737f2d1864c0c3c9b0e1f4b16cb",
+      "captured_at": "2026-11-30T20:30:48Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2cc5-ZB61g3oewSMGtW98iDqWCYeZqPs\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "cc-by-nc-sa-4.0",
+        "file": "LICENSE_MEGATRON.txt",
+        "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('cc-by-nc-sa-4.0') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1570,
+          "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "kind": "snapshot"
+        },
+        {
+          "path": "HF_EXPORT_COMPLETE.json",
+          "size": 2651,
+          "sha256": "ec1b2f127e08680a82a3fa6410fa2d480435054ed940ae0edcfa28ba66dd3fe9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 544,
+          "sha256": "ab48a536b75a08119c983ae5401ebebb3b06557bc030193fcd5b46f31b4aa07c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_CODE.txt",
+          "size": 1084,
+          "sha256": "6b81cb28ec8c398f816beb5247d89befab53fbfd59998d2af9c11adec493797f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_MEGATRON.txt",
+          "size": 14845,
+          "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 4716,
+          "sha256": "07eb207b13eba7183632d1fcabaff25110db5b82ed9ef1f762c94729029a711f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 1049,
+          "sha256": "0dd2f2d17a378d3d95bc9028d3c81b9bbbd3c8a7746f16d54ccde98c84a9b6a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "audio_jev.py",
+          "size": 8436,
+          "sha256": "cbed8a1e811d20019c44f572d5fc3340cc152213f93fb99bd29c3da4be60fb3b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2771,
+          "sha256": "38819fdc93e35ffbb210afe36e24683843549ac0ae160b7fc86f4a2b01d78abd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_jev.py",
+          "size": 3592,
+          "sha256": "872151f48b25d943287e93eaff0d7f079a2b5372fb40dbaa10866175995bca5a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "mel_filters.npz",
+          "size": 4271,
+          "sha256": "7450ae70723a5ef9d341e3cee628c7cb0177f36ce42c44b7ed2bf3325f0f6d4c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 31690,
+          "sha256": "110ad565aa2e5acb7b0095d758ad78fd86b46a7daced52278630044778658670",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_jev.py",
+          "size": 8161,
+          "sha256": "a75f5069083c839f49b072272e16317b0c42fbd9da2c8fb0f866982234d5b7d7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "part-00001.safetensors",
+          "size": 1853884046,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19987627,
+          "sha256": "d9f50ddc4e4b0dc458598306ceb6964dd005183bfefdb8ebdae58564267b84a0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 15178,
+          "sha256": "e0be9699be16540242c865ab88ce97b74627eb9112c1d257a14009133d204960",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1884048249,
+      "weight_bytes": 1853884046,
+      "snapshot_dir": "snapshots/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny/b79d29e675438737f2d1864c0c3c9b0e1f4b16cb/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

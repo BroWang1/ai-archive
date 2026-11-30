@@ -1,0 +1,54 @@
+{
+  "repo_id": "tencent/Hy-Embodied-Apexio-1.0",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "b3be548691d05bd90cd40d7fd2fce76fdd0d9773",
+      "captured_at": "2026-11-30T20:30:26Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/Hy-Embodied-Apexio-1.0?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"1f8-ejamSeFYrIzeHwj36p50gyTmo9M\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": null,
+        "file": null,
+        "sha256": null,
+        "redistributable": false,
+        "obligations": [],
+        "freedom": "unlicensed",
+        "freedom_note": "No license tag and no file \u2014 cannot redistribute"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1519,
+      "weight_bytes": 0,
+      "snapshot_dir": "snapshots/tencent/Hy-Embodied-Apexio-1.0/b3be548691d05bd90cd40d7fd2fce76fdd0d9773/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

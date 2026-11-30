@@ -278,9 +278,25 @@
     "ggml-org/Inkling-2-Mini-GGUF",
     "lightx2v/Minimax-H3-Turbo-Fusion",
     "Cloudflare/clairic",
-    "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF"
+    "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+    "kandinskylab/Kandinsky-ImageSR-2.0",
+    "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "llamaindex/OCRia-nano-1",
+    "KRAFTON/Raon-1-mini",
+    "XingChen-AGI/Xing4.1-Preview-NVFP4",
+    "ai-sage/GigaChat4-708B-A41B",
+    "Aleph-Alpha/Kolibri-1.1",
+    "llamaindex/OCRia-1",
+    "ai-sage/GigaChat4-37B-A4B",
+    "ai-sage/GigaChat4-37B-A4B-GGUF",
+    "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
+    "ai-sage/GigaAM-v4",
+    "nokeepai/Inkling-2-Mini-Unbound",
+    "Alissonerdx/TE-PK-Minimax-H3",
+    "sensenova/SenseNova-U1.6-8B-MoT"
   ],
-  "last_run": "2026-11-26T17:59:13Z",
+  "last_run": "2026-11-30T20:31:05Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -1486,6 +1502,86 @@
       "id": "AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
       "at": "2026-11-26T17:59:13Z",
       "downloads": 4055
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 2958
+    },
+    {
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 171591
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 2688
+    },
+    {
+      "id": "llamaindex/OCRia-nano-1",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 14857
+    },
+    {
+      "id": "KRAFTON/Raon-1-mini",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 2593
+    },
+    {
+      "id": "XingChen-AGI/Xing4.1-Preview-NVFP4",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 1592
+    },
+    {
+      "id": "ai-sage/GigaChat4-708B-A41B",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 1138
+    },
+    {
+      "id": "Aleph-Alpha/Kolibri-1.1",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 2697
+    },
+    {
+      "id": "llamaindex/OCRia-1",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 22326
+    },
+    {
+      "id": "ai-sage/GigaChat4-37B-A4B",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 1314
+    },
+    {
+      "id": "ai-sage/GigaChat4-37B-A4B-GGUF",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 51301
+    },
+    {
+      "id": "OBLITERATUS/Inkling-2-Mini-OBLITERATED",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 5352
+    },
+    {
+      "id": "ai-sage/GigaAM-v4",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 4422
+    },
+    {
+      "id": "nokeepai/Inkling-2-Mini-Unbound",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 3816
+    },
+    {
+      "id": "Alissonerdx/TE-PK-Minimax-H3",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 15705
+    },
+    {
+      "id": "sensenova/SenseNova-U1.6-8B-MoT",
+      "at": "2026-11-30T20:31:05Z",
+      "downloads": 1196
     }
   ]
 }

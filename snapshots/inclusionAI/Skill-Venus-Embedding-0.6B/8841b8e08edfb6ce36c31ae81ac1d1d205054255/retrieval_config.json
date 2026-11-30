@@ -1,0 +1,19 @@
+{
+  "base_model": "Qwen/Qwen3-Embedding-0.6B",
+  "embedding_dimension": 1024,
+  "query_prefix": "Instruct: Given an agent's search query, retrieve skills that provide the knowledge or procedures needed to address it.\nQuery: ",
+  "document_format": "name | description | body",
+  "strip_leading_yaml_frontmatter": true,
+  "pooling": "last_non_padding_token",
+  "normalize": true,
+  "tokenization": {
+    "padding_side": "left",
+    "truncation_side": "right",
+    "max_length": 8192,
+    "apply_chat_template": false,
+    "append_token": null,
+    "content_max_length": 8192
+  },
+  "weight_dtype": "float32",
+  "evaluation_autocast_dtype": "bfloat16"
+}

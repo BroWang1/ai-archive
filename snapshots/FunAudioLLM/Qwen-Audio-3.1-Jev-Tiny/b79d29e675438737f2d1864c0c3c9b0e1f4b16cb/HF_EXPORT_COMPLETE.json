@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "format": "huggingface_qwen_audio_jev_v1",
+  "variant": "tiny",
+  "ar_head_removed": true,
+  "model_name": "Qwen-Audio-3.1-Jev-Tiny",
+  "model_weight_license": "cc-by-nc-sa-4.0",
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 544,
+      "sha256": "ab48a536b75a08119c983ae5401ebebb3b06557bc030193fcd5b46f31b4aa07c"
+    },
+    {
+      "file": "LICENSE_CODE.txt",
+      "bytes": 1084,
+      "sha256": "6b81cb28ec8c398f816beb5247d89befab53fbfd59998d2af9c11adec493797f"
+    },
+    {
+      "file": "LICENSE_MEGATRON.txt",
+      "bytes": 14845,
+      "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a"
+    },
+    {
+      "file": "README.md",
+      "bytes": 4503,
+      "sha256": "65589f1f3a086d996228d7c3ead80e61abc366622412ab9aa32ff0ff7117a470"
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.md",
+      "bytes": 1049,
+      "sha256": "0dd2f2d17a378d3d95bc9028d3c81b9bbbd3c8a7746f16d54ccde98c84a9b6a9"
+    },
+    {
+      "file": "audio_jev.py",
+      "bytes": 8436,
+      "sha256": "cbed8a1e811d20019c44f572d5fc3340cc152213f93fb99bd29c3da4be60fb3b"
+    },
+    {
+      "file": "config.json",
+      "bytes": 2771,
+      "sha256": "38819fdc93e35ffbb210afe36e24683843549ac0ae160b7fc86f4a2b01d78abd"
+    },
+    {
+      "file": "configuration_jev.py",
+      "bytes": 3592,
+      "sha256": "872151f48b25d943287e93eaff0d7f079a2b5372fb40dbaa10866175995bca5a"
+    },
+    {
+      "file": "mel_filters.npz",
+      "bytes": 4271,
+      "sha256": "7450ae70723a5ef9d341e3cee628c7cb0177f36ce42c44b7ed2bf3325f0f6d4c"
+    },
+    {
+      "file": "merges.txt",
+      "bytes": 3353259,
+      "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d"
+    },
+    {
+      "file": "model.safetensors.index.json",
+      "bytes": 31690,
+      "sha256": "110ad565aa2e5acb7b0095d758ad78fd86b46a7daced52278630044778658670"
+    },
+    {
+      "file": "modeling_jev.py",
+      "bytes": 8161,
+      "sha256": "a75f5069083c839f49b072272e16317b0c42fbd9da2c8fb0f866982234d5b7d7"
+    },
+    {
+      "file": "part-00001.safetensors",
+      "bytes": 1853884046,
+      "sha256": "72fbe9eac8c61e70bbb814a6cce835de8ce0e4f0a2b98d03f414bd2166f17560"
+    },
+    {
+      "file": "tokenizer.json",
+      "bytes": 19987627,
+      "sha256": "d9f50ddc4e4b0dc458598306ceb6964dd005183bfefdb8ebdae58564267b84a0"
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 15178,
+      "sha256": "e0be9699be16540242c865ab88ce97b74627eb9112c1d257a14009133d204960"
+    },
+    {
+      "file": "vocab.json",
+      "bytes": 6722759,
+      "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    }
+  ]
+}

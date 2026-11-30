@@ -1,0 +1,102 @@
+{
+  "repo_id": "inclusionAI/ZwZ2-27B-Qwen3.8-GGUF",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "b4ecd78c5feb90cb26cb3d70f09f9e9bc5ac2dc5",
+      "captured_at": "2026-11-30T20:30:46Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2c23-7QtxEWkE+diAQ7EwOj+9uIvmm98\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 43,
+          "sha256": "4cf00e98dded8779b234ba8d2356ce03ef5360f69632bd81f0f10c4c944b89d9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 2353,
+          "sha256": "a923cf955ad8409243fbf04a7bf4ef89019cb48bda532d3ca70d287af55c075c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "SHA256SUMS",
+          "size": 581,
+          "sha256": "19dbe5fd7e9740b1b3cb36fbb48f4bcaa8826dc5a6c3518699faa0a508aed308",
+          "kind": "snapshot"
+        },
+        {
+          "path": "ZwZ2-Qwen3.8-27B-F16.gguf",
+          "size": 53808281312,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "ZwZ2-Qwen3.8-27B-Q4_K_M.gguf",
+          "size": 16547399392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "ZwZ2-Qwen3.8-27B-Q8_0.gguf",
+          "size": 28595762912,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "mmproj-ZwZ2-Qwen3.8-27B-F16.gguf",
+          "size": 927606848,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "mmproj-ZwZ2-Qwen3.8-27B-Q4_K_M.gguf",
+          "size": 518753984,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "mmproj-ZwZ2-Qwen3.8-27B-Q8_0.gguf",
+          "size": 625707968,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 101023515393,
+      "weight_bytes": 101023512416,
+      "snapshot_dir": "snapshots/inclusionAI/ZwZ2-27B-Qwen3.8-GGUF/b4ecd78c5feb90cb26cb3d70f09f9e9bc5ac2dc5/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

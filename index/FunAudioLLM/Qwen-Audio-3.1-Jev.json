@@ -1,0 +1,288 @@
+{
+  "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev",
+  "canonical_org": "FunAudioLLM",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "e6a1f250afa9438ae084df78581785ae9c6513ca",
+      "captured_at": "2026-11-30T20:30:54Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"5f07-nkqP3M6XZ44ccDTx0GnLeCiS6bE\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "cc-by-nc-sa-4.0",
+        "file": "LICENSE_MEGATRON.txt",
+        "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('cc-by-nc-sa-4.0') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1570,
+          "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "kind": "snapshot"
+        },
+        {
+          "path": "HF_EXPORT_COMPLETE.json",
+          "size": 6223,
+          "sha256": "04151687fd37a7eb78676c5e31f3e485647060551291849ec773195804da0c24",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 544,
+          "sha256": "ab48a536b75a08119c983ae5401ebebb3b06557bc030193fcd5b46f31b4aa07c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_CODE.txt",
+          "size": 1084,
+          "sha256": "6b81cb28ec8c398f816beb5247d89befab53fbfd59998d2af9c11adec493797f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_MEGATRON.txt",
+          "size": 14845,
+          "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 3854,
+          "sha256": "1070f99e5d48353f598fff0bd5ed4e70440a79e0410eeb04d0715b1c157ee0fe",
+          "kind": "snapshot"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 1049,
+          "sha256": "0dd2f2d17a378d3d95bc9028d3c81b9bbbd3c8a7746f16d54ccde98c84a9b6a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "audio_jev.py",
+          "size": 8436,
+          "sha256": "cbed8a1e811d20019c44f572d5fc3340cc152213f93fb99bd29c3da4be60fb3b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2951,
+          "sha256": "74ce3e04e32dee0521ff1fa56d98c515de8223c8686a2a55f5e6275b0f8b5c0e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_jev.py",
+          "size": 3592,
+          "sha256": "872151f48b25d943287e93eaff0d7f079a2b5372fb40dbaa10866175995bca5a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "mel_filters.npz",
+          "size": 4271,
+          "sha256": "7450ae70723a5ef9d341e3cee628c7cb0177f36ce42c44b7ed2bf3325f0f6d4c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 102790,
+          "sha256": "2d82ea740195e85b60a555d5c9dd14abb15c6138ac580368b66f68c0d409abfc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_jev.py",
+          "size": 8220,
+          "sha256": "b5749105716f982ad63f0ace881d4790cbb9a5e2e7b81043838284f7cb4e4359",
+          "kind": "snapshot"
+        },
+        {
+          "path": "part-00001.safetensors",
+          "size": 2160408872,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00002.safetensors",
+          "size": 3370808760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00003.safetensors",
+          "size": 3357898424,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00004.safetensors",
+          "size": 3370808760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00005.safetensors",
+          "size": 3357898424,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00006.safetensors",
+          "size": 3370808728,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00007.safetensors",
+          "size": 3357898456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00008.safetensors",
+          "size": 3370808800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00009.safetensors",
+          "size": 3357898456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00010.safetensors",
+          "size": 3370808800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00011.safetensors",
+          "size": 3357898456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00012.safetensors",
+          "size": 3370808800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00013.safetensors",
+          "size": 3357898456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00014.safetensors",
+          "size": 3370808800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00015.safetensors",
+          "size": 3357898456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00016.safetensors",
+          "size": 3370808800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00017.safetensors",
+          "size": 3357898456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00018.safetensors",
+          "size": 3370808800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00019.safetensors",
+          "size": 3357898456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00020.safetensors",
+          "size": 3370808800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00021.safetensors",
+          "size": 3495666998,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "part-00022.safetensors",
+          "size": 87457472,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989528,
+          "sha256": "58876fecd3eadaacd4f194edfddefa63a6b8eedee38696559f3ed7b84bb7b8f7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 13170,
+          "sha256": "e735a35cd1249067517bdda64e9a6861861562eb4b11b20c7a602714f931c3b3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 69702953131,
+      "weight_bytes": 69672707230,
+      "snapshot_dir": "snapshots/FunAudioLLM/Qwen-Audio-3.1-Jev/e6a1f250afa9438ae084df78581785ae9c6513ca/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

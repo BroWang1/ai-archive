@@ -406,7 +406,8 @@
       "FlagOpen/FlagEmbedding",
       "FlagOpen/HumanCOIN-DataManager",
       "FlagOpen/HumanCOIN",
-      "FlagOpen/HumanCOIN-Doc"
+      "FlagOpen/HumanCOIN-Doc",
+      "FlagOpen/HumanCOIN-Collect"
     ],
     "XiaomiMiMo": [
       "XiaomiMiMo/awesome-mimo-agent",
@@ -496,7 +497,8 @@
       "vllm-project/vllm-torchtpu",
       "vllm-project/rust-pcre2",
       "vllm-project/vllm-omni-torchtpu",
-      "vllm-project/vllm-gr"
+      "vllm-project/vllm-gr",
+      "vllm-project/DeepEP"
     ]
   },
   "log": [
@@ -1184,8 +1186,18 @@
       "id": "vllm-project/vllm-gr",
       "at": "2026-11-26T17:59:13Z",
       "desc": "A framework for efficient model inference with generative recommendation models"
+    },
+    {
+      "id": "FlagOpen/HumanCOIN-Collect",
+      "at": "2026-11-30T20:31:05Z",
+      "desc": ""
+    },
+    {
+      "id": "vllm-project/DeepEP",
+      "at": "2026-11-30T20:31:05Z",
+      "desc": "DeepEP: an efficient expert-parallel communication library"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-11-26T17:59:13Z"
+  "last_run": "2026-11-30T20:31:05Z"
 }
