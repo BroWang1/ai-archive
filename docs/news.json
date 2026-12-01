@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-01T07:36:57Z",
+  "kind": "digest",
+  "text": "Tencent published the Hy-MT3 translation family in 1.8B, 7B, and 30B-A3B sizes, with GGUF and FP8 builds for each, plus MLX versions of WePocketModel1.0 at 2B and 4B. inclusionAI added ZwZ2-27B-Qwen3.8 and a GGUF build of it, alongside Ling-3.1-flash and DeepSeek-V4.1-Flash singprobe variants. A HN front-page post (195 points) discusses \"NariQ: BF16-level Qwen3.8-27B in a 10 GB file.\"",
+  "url": "https://github.com/BroWang1/ai-archive/issues",
+  "action": "details"
+ },
+ {
   "at": "2026-11-30T20:31:16Z",
   "kind": "paper",
   "text": "New paper mentioning DeepSeek: ProofVMM: A Maturity Model for Auditing Lean Proofs",
@@ -270,13 +277,6 @@
   "kind": "trending",
   "text": "Trending outside tracked labs: ai-sage/GigaAM-v4 (4,422 downloads)",
   "url": "https://huggingface.co/ai-sage/GigaAM-v4",
-  "action": "view"
- },
- {
-  "at": "2026-11-30T20:31:05Z",
-  "kind": "trending",
-  "text": "Trending outside tracked labs: nokeepai/Inkling-2-Mini-Unbound (3,816 downloads)",
-  "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound",
   "action": "view"
  }
 ]

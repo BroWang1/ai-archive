@@ -59,6 +59,12 @@
       "text": "This week the archive captured 29 Tencent models, most of them the WeMM-Ecom family in 0.8B, 2B, 4B, 9B, and 35B-A3B sizes, each in base, FP8, GPTQ, and GGUF variants, plus Hy4-flash and Hy4-flash-FP8. Also captured were openbmb/MiniCPM-OCR-1.0-DSpark and three inclusionAI models: Ling-3.1-flash-1019-singprobe, DeepSeek-V4.1-Flash-1017-singprobe, and invoker-render-1.0. Nothing was mirrored and no alerts were raised; radar signals included a Show HN post for TrnRT, an open-source LLM inference engine for AWS Trainium.",
       "url": "https://github.com/BroWang1/ai-archive/issues",
       "action": "details"
+    },
+    {
+      "at": "2026-12-01T07:36:57Z",
+      "text": "Tencent published the Hy-MT3 translation family in 1.8B, 7B, and 30B-A3B sizes, with GGUF and FP8 builds for each, plus MLX versions of WePocketModel1.0 at 2B and 4B. inclusionAI added ZwZ2-27B-Qwen3.8 and a GGUF build of it, alongside Ling-3.1-flash and DeepSeek-V4.1-Flash singprobe variants. A HN front-page post (195 points) discusses \"NariQ: BF16-level Qwen3.8-27B in a 10 GB file.\"",
+      "url": "https://github.com/BroWang1/ai-archive/issues",
+      "action": "details"
     }
   ]
 }
