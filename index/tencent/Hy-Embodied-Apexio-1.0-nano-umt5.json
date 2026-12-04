@@ -1,0 +1,126 @@
+{
+  "repo_id": "tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "7ffa8e2a12b284c8c94f2df8e2ed7f78f1316d25",
+      "captured_at": "2026-12-04T06:48:45Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/Hy-Embodied-Apexio-1.0-nano-umt5?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"b97-PohUa2qYJ1emavNZyKnmkPYdizg\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1696,
+          "sha256": "fdd7d65ab9fc8f9cff812f3ced7eefa8a3fa7de28aac2bc8705447a6549ec89c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 12171,
+          "sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 6837,
+          "sha256": "31856912a59bd31dd3fba2052c2739e918d65ef3dc3203f39ce58b7d4f18f80d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/architecture.png",
+          "size": 130079,
+          "sha256": "9a893c17c55b5f375896a2c5dfd5adc443f4fe12455e626aa13852e85d108b4a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2752,
+          "sha256": "12355a3fec669a74267879187a30f3560cf10631ed606dec3018e0b69a9e2fa5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 789572762,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model/Hy-Embodied-Apexio-1.0-nano-umt5.yaml",
+          "size": 1543,
+          "sha256": "ac2c84d1ac9a2f0c8eb3d612cc2118f905faf0c4a1317f6ab5b4ac47d7052488",
+          "kind": "snapshot"
+        },
+        {
+          "path": "replay.mp4",
+          "size": 53104006,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "umt5-small-trim32k/config.json",
+          "size": 821,
+          "sha256": "24feb56550d4d61a8017373ab169393ee866b6cda8590e9edd70e41b0d2ffc21",
+          "kind": "snapshot"
+        },
+        {
+          "path": "umt5-small-trim32k/model.safetensors",
+          "size": 141084184,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "umt5-small-trim32k/tokenizer.json",
+          "size": 16853267,
+          "sha256": "26a520bd4894b6c3494cc2c2d164059df3fa045f6f9f4a9f1d45c5fc2dbeff4d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "umt5-small-trim32k/tokenizer_config.json",
+          "size": 6883,
+          "sha256": "a3b807e15b21e8bf4aa82c63bba132003c5bc84952ab2200ccac8f0632af96de",
+          "kind": "snapshot"
+        },
+        {
+          "path": "umt5-small-trim32k/vocab_map.npy",
+          "size": 2050528,
+          "sha256": "5f1d99f22e5c4f09e3699d035b96aa662a3dc7392e060c117a64319cbc1c8f31",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1002827529,
+      "weight_bytes": 930656946,
+      "snapshot_dir": "snapshots/tencent/Hy-Embodied-Apexio-1.0-nano-umt5/7ffa8e2a12b284c8c94f2df8e2ed7f78f1316d25/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

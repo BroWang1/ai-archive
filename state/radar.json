@@ -395,7 +395,30 @@
     "http://arxiv.org/abs/2611.37713",
     "http://arxiv.org/abs/2611.37711",
     "http://arxiv.org/abs/2611.37683",
-    "http://arxiv.org/abs/2611.37600"
+    "http://arxiv.org/abs/2611.37600",
+    "http://arxiv.org/abs/2612.06157",
+    "http://arxiv.org/abs/2612.05921",
+    "http://arxiv.org/abs/2612.05885",
+    "http://arxiv.org/abs/2612.05654",
+    "http://arxiv.org/abs/2612.05507",
+    "http://arxiv.org/abs/2612.06021",
+    "http://arxiv.org/abs/2612.06004",
+    "http://arxiv.org/abs/2612.05783",
+    "http://arxiv.org/abs/2612.05682",
+    "http://arxiv.org/abs/2612.05235",
+    "http://arxiv.org/abs/2612.06263",
+    "http://arxiv.org/abs/2612.06106",
+    "http://arxiv.org/abs/2612.05444",
+    "http://arxiv.org/abs/2612.04274",
+    "http://arxiv.org/abs/2612.03791",
+    "http://arxiv.org/abs/2612.06278",
+    "http://arxiv.org/abs/2612.06230",
+    "http://arxiv.org/abs/2612.06183",
+    "http://arxiv.org/abs/2612.06064",
+    "http://arxiv.org/abs/2612.05470",
+    "http://arxiv.org/abs/2612.00114",
+    "http://arxiv.org/abs/2611.39147",
+    "http://arxiv.org/abs/2612.05855"
   ],
   "hn_seen": [
     "49735410",
@@ -715,7 +738,19 @@
     "50695970",
     "50694304",
     "50651099",
-    "50682132"
+    "50682132",
+    "50751970",
+    "50755448",
+    "50745210",
+    "50754860",
+    "50744619",
+    "50733695",
+    "50733552",
+    "50732125",
+    "50747624",
+    "50726147",
+    "50678938",
+    "50735572"
   ],
   "log": [
     {
@@ -4593,8 +4628,218 @@
       "at": "2026-11-30T20:31:16Z",
       "text": "HN front-page (154 pts): Show HN: Archive95, an independent archive of the early web",
       "url": "https://news.ycombinator.com/item?id=50682132"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning DeepSeek: MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "url": "http://arxiv.org/abs/2612.06157"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning DeepSeek: XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "url": "http://arxiv.org/abs/2612.05921"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning DeepSeek: HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training",
+      "url": "http://arxiv.org/abs/2612.05885"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning DeepSeek: TensorLean: Formal Verification of Production GPU Kernels",
+      "url": "http://arxiv.org/abs/2612.05654"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning DeepSeek: VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "url": "http://arxiv.org/abs/2612.05507"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (286 pts): Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://news.ycombinator.com/item?id=50751970"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning Qwen: Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "url": "http://arxiv.org/abs/2612.06021"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning Qwen: LayersAsFrames: Image Layer Decomposition as Video Generation",
+      "url": "http://arxiv.org/abs/2612.06004"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning Qwen: The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+      "url": "http://arxiv.org/abs/2612.05783"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning Qwen: Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
+      "url": "http://arxiv.org/abs/2612.05682"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning Qwen: MedScope: Structured Clinical Optimization through Preference Estimation",
+      "url": "http://arxiv.org/abs/2612.05235"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (493 pts): Qwen4-35B-A3B",
+      "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (226 pts): Transferring Human Thoughts into Qwen",
+      "url": "https://news.ycombinator.com/item?id=50745210"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning GLM-: Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations",
+      "url": "http://arxiv.org/abs/2612.06263"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning GLM-: PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
+      "url": "http://arxiv.org/abs/2612.06106"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning GLM-: Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
+      "url": "http://arxiv.org/abs/2612.05444"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning GLM-: What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "http://arxiv.org/abs/2612.04274"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning GLM-: Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks",
+      "url": "http://arxiv.org/abs/2612.03791"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (398 pts): I quit big tech to build with AI",
+      "url": "https://news.ycombinator.com/item?id=50754860"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (91 pts): Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
+      "url": "https://news.ycombinator.com/item?id=50744619"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (84 pts): NPM crossed 1T monthly downloads in September",
+      "url": "https://news.ycombinator.com/item?id=50733695"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (256 pts): Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://news.ycombinator.com/item?id=50733552"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (132 pts): Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://news.ycombinator.com/item?id=50732125"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning MiniMax: Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
+      "url": "http://arxiv.org/abs/2612.06278"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning MiniMax: Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
+      "url": "http://arxiv.org/abs/2612.06230"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning MiniMax: Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels",
+      "url": "http://arxiv.org/abs/2612.06183"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning MiniMax: MMD-DRO Bridges Distributional and Contamination Robustness",
+      "url": "http://arxiv.org/abs/2612.06064"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning MiniMax: Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time",
+      "url": "http://arxiv.org/abs/2612.05470"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (468 pts): MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://news.ycombinator.com/item?id=50747624"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (71 pts): Minimal dark mode styles for Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50726147"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (127 pts): Show HN: Understanding FAT16 \u2013 an interactive filesystem explainer",
+      "url": "https://news.ycombinator.com/item?id=50678938"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning Hunyuan: LiveSeed: Attention Entropy Knows Which Seeds to Keep",
+      "url": "http://arxiv.org/abs/2612.00114"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning Hunyuan: Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)",
+      "url": "http://arxiv.org/abs/2611.39147"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "New paper mentioning MiniCPM: PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+      "url": "http://arxiv.org/abs/2612.05855"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-04T06:50:18Z",
+      "text": "HN front-page (862 pts): Anthropic and OpenAI should release their secret internal models",
+      "url": "https://news.ycombinator.com/item?id=50735572"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-11-30T20:31:16Z"
+  "last_run": "2026-12-04T06:50:18Z"
 }

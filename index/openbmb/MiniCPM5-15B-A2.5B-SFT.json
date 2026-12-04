@@ -1,0 +1,150 @@
+{
+  "repo_id": "openbmb/MiniCPM5-15B-A2.5B-SFT",
+  "canonical_org": "openbmb",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "599a1ba822f8f35e073e5ae5f2ceec89eba9dfb1",
+      "captured_at": "2026-12-04T06:49:58Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/openbmb/MiniCPM5-15B-A2.5B-SFT?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2a70-WlkNmJLEaRBwPO/fHyoc0WAiLRk\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README-cn.md",
+          "size": 100952,
+          "sha256": "85b8c5c5ceed883f45f124b2217ec4bb2152f9e1f359cbdde44dffd504a87971",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 102956,
+          "sha256": "95140ac9f20d2966d4f79e893b510af47ab970b410ea53ff6f01c84e52ba1d7a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 5862,
+          "sha256": "f921403fdf57b3c8ee5bfef4c8ede0260a80c89e1e4f51b2bf13f5fbdf707a55",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 946,
+          "sha256": "01f8b06b0f6aef54783a07995f9b9fede3234504096541910ac16d23ad42f5f0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 213,
+          "sha256": "9ac4f32e5f32358697a9f438a3ea89ef80e6ba786c72c49e932f9f21c122fdb1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00007.safetensors",
+          "size": 4987839048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00007.safetensors",
+          "size": 4998356680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00007.safetensors",
+          "size": 4999021832,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00007.safetensors",
+          "size": 4999022016,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00007.safetensors",
+          "size": 4998359920,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00007.safetensors",
+          "size": 4489390648,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00007.safetensors",
+          "size": 534773888,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 1197171,
+          "sha256": "7e2453c04e89d58dca92a737458e15fb3e47033531383ae038ef8c2c3cf9a22d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 551,
+          "sha256": "82d96d7a9e6ced037f12394b7ea6a5b02e6ca87e0d11edaa8d60d9be857ce7db",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 9894271,
+          "sha256": "3e065a558a034185fe299917b398685c1facd0169a9eea1e629eb30c171fed81",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 94391,
+          "sha256": "daab558a87488612988d1700dc29b9989cc05b061e67d580cebb48cd81839112",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 30018162864,
+      "weight_bytes": 30006764032,
+      "snapshot_dir": "snapshots/openbmb/MiniCPM5-15B-A2.5B-SFT/599a1ba822f8f35e073e5ae5f2ceec89eba9dfb1/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

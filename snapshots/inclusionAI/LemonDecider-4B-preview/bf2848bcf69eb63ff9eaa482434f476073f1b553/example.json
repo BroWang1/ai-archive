@@ -1,0 +1,23 @@
+{
+  "state": "订单已经收到，但商品损坏。客户希望退货并退款。",
+  "questions": {
+    "intent": {
+      "type": "choice",
+      "instructions": "客户的主要诉求是什么？",
+      "criteria": {
+        "refund": "退货退款",
+        "delivery": "查询物流",
+        "account": "账户问题"
+      }
+    },
+    "damaged": {
+      "type": "noul",
+      "instructions": "客户是否表示商品损坏？"
+    },
+    "urgency": {
+      "type": "score",
+      "instructions": "评估该请求的处理紧急程度。",
+      "criteria": ["低", "中", "高"]
+    }
+  }
+}

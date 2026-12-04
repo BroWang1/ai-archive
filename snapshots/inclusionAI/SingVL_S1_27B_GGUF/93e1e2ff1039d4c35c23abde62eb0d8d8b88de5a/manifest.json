@@ -1,0 +1,28 @@
+{
+  "upstream_commit": "f3b407ca1bfeeecebf9e9ef19fcd6eed565bd70a",
+  "weights": [
+    {
+      "file": "models/SingVL-27B-BF16.gguf",
+      "bytes": 53808280928,
+      "sha256": "d504c78d53ca642de114d6eb327349deb0e0eeccf5622e1804be85ab2b822934"
+    },
+    {
+      "file": "models/SingVL-27B-Q4_K_M.gguf",
+      "bytes": 16547399008,
+      "sha256": "c377fe4267f3ddb6683af099a8bbe6d48063c4b287bce6c9d38947478da5b532"
+    },
+    {
+      "file": "models/SingVL-27B-Q8_0.gguf",
+      "bytes": 28595762528,
+      "sha256": "2d6abf211e39f0d027853a4cd37536b63f60a22f76334ba04c9447f7a73c68eb"
+    },
+    {
+      "file": "models/mmproj-SingVL-27B-F16.gguf",
+      "bytes": 927606816,
+      "sha256": "39f87f0e17f900b10c626200bf0c1bd2c7599750a20609e5f7c9b35c5fc7499b"
+    }
+  ],
+  "attention": "bidirectional full attention, causal GDN",
+  "readout": "last-valid-input-position",
+  "reference_backend": "llama.cpp CPU; GPU/PPU not validated"
+}

@@ -78,7 +78,8 @@
       "QwenLM/D2K-Bench",
       "QwenLM/BlenderWorld",
       "QwenLM/BabelArena",
-      "QwenLM/Qwen-Live-Delivery-Plugin"
+      "QwenLM/Qwen-Live-Delivery-Plugin",
+      "QwenLM/Qwen4"
     ],
     "zai-org": [
       "zai-org/zcode-plugins",
@@ -196,7 +197,11 @@
       "Tencent-Hunyuan/Hy4-flash",
       "Tencent-Hunyuan/Refrain",
       "Tencent-Hunyuan/Hy4",
-      "Tencent-Hunyuan/Hy-MT3"
+      "Tencent-Hunyuan/Hy-MT3",
+      "Tencent-Hunyuan/HyBioBench",
+      "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "Tencent-Hunyuan/RiRoPE",
+      "Tencent-Hunyuan/SODA"
     ],
     "Wan-Video": [
       "Wan-Video/Wan-Animate-2",
@@ -244,7 +249,8 @@
       "MiniMax-AI/mcode-agent-table",
       "MiniMax-AI/MiniMax-H3-Image",
       "MiniMax-AI/Research",
-      "MiniMax-AI/Cyber"
+      "MiniMax-AI/Cyber",
+      "MiniMax-AI/MiniMax-M4"
     ],
     "InternLM": [
       "InternLM/SciDocBench",
@@ -284,7 +290,8 @@
       "InternLM/ResOPD",
       "InternLM/Sage-SciPerception",
       "InternLM/Sage-S2.1-Flash",
-      "InternLM/Sage-Interaction"
+      "InternLM/Sage-Interaction",
+      "InternLM/Sage-Evolve"
     ],
     "OpenBMB": [
       "OpenBMB/Meshy",
@@ -359,7 +366,8 @@
       "stepfun-ai/vllm",
       "stepfun-ai/Step-Code",
       "stepfun-ai/Step-Cookbook",
-      "stepfun-ai/Step-5-Preview"
+      "stepfun-ai/Step-5-Preview",
+      "stepfun-ai/mobius-disjointness"
     ],
     "baichuan-inc": [
       "baichuan-inc/baichuan-mcp-servers",
@@ -1196,8 +1204,48 @@
       "id": "vllm-project/DeepEP",
       "at": "2026-11-30T20:31:05Z",
       "desc": "DeepEP: an efficient expert-parallel communication library"
+    },
+    {
+      "id": "QwenLM/Qwen4",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": "Qwen4 is the foundation model developed by Qwen Team, Alibaba Group."
+    },
+    {
+      "id": "Tencent-Hunyuan/HyBioBench",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": ""
+    },
+    {
+      "id": "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": "Apexio: Always-On Perceptual Embodied X-agent for Interactive Operations"
+    },
+    {
+      "id": "Tencent-Hunyuan/RiRoPE",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": ""
+    },
+    {
+      "id": "Tencent-Hunyuan/SODA",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": "Official code of Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning [EMNLP26 SAC Highlight]"
+    },
+    {
+      "id": "MiniMax-AI/MiniMax-M4",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": ""
+    },
+    {
+      "id": "InternLM/Sage-Evolve",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": "A post-training self-evolving framework, utilizes a dual-loop mechanism mutually driven by model optimization and dynamic observation to con"
+    },
+    {
+      "id": "stepfun-ai/mobius-disjointness",
+      "at": "2026-12-04T06:50:07Z",
+      "desc": ""
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-11-30T20:31:05Z"
+  "last_run": "2026-12-04T06:50:07Z"
 }

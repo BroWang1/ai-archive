@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "stage": "posttrain",
+  "model_id": "Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
+  "format_version": "4",
+  "embodiment": "robotwin_joint14",
+  "base": "tencent/Hy-Embodied-Apexio-1.0-m-hy05",
+  "external_assets": [
+    {
+      "key": "cognition_sys1.model_path",
+      "hf_id": "tencent/HY-Embodied-0.5",
+      "role": "config_and_processor"
+    },
+    {
+      "key": "vision.model_path",
+      "hf_id": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+      "role": "deploy"
+    }
+  ],
+  "provenance": {
+    "source_step": 20000,
+    "created_at": "2026-12-03T00:55:11+08:00"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "size_bytes": 12171,
+      "sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a"
+    },
+    {
+      "path": "LICENSE_Tencent_HY",
+      "size_bytes": 16089,
+      "sha256": "421448e012c42b16e0f2bf8b26b77bc393380f45574c3813d6324f9d427e1c1b"
+    },
+    {
+      "path": "NOTICE",
+      "size_bytes": 201,
+      "sha256": "a85b661444dd5334a33daeffc08372657bda29346a65ae7e5f9917ba40c44aad"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7627,
+      "sha256": "4a2e55e2c4a704f86c7bc31eefb4ea1036764c22ad28b7e46d3a7fdba980bb7e"
+    },
+    {
+      "path": "assets/architecture.png",
+      "size_bytes": 130079,
+      "sha256": "9a893c17c55b5f375896a2c5dfd5adc443f4fe12455e626aa13852e85d108b4a"
+    },
+    {
+      "path": "checkpoint_step_20000.safetensors",
+      "size_bytes": 13548057698,
+      "sha256": "66f25e228df77a56fd7fb50e1fc05caac07d6461230b59d68b5ab126b260ae24"
+    },
+    {
+      "path": "cognition_sys1_processor/chat_template.jinja",
+      "size_bytes": 6512,
+      "sha256": "c1bb404124c4b5b7ac4f4a6b6d2a5e8f3116d57aded58b9b38406384f1bafbfc"
+    },
+    {
+      "path": "cognition_sys1_processor/processor_config.json",
+      "size_bytes": 1335,
+      "sha256": "473560e3b3512ef9588cf3e2275caed3efe15dc8e058d520a3c07b52c6e0dc48"
+    },
+    {
+      "path": "cognition_sys1_processor/tokenizer.json",
+      "size_bytes": 9529846,
+      "sha256": "1ac285056de1f8bbc1145fac3078be7867c79d83a521c387335603da98244ed9"
+    },
+    {
+      "path": "cognition_sys1_processor/tokenizer_config.json",
+      "size_bytes": 1012,
+      "sha256": "4ea2aeae62d2761de6b4369efa855b926a5d38313043e55eb6e8b033e72f6dc2"
+    },
+    {
+      "path": "config.yaml",
+      "size_bytes": 4721,
+      "sha256": "fa2001400f4b5f3e5cd637bc77c894ec7c9f3cc0feae05eaed06af48e7dbdca4"
+    },
+    {
+      "path": "normalization_stats.safetensors",
+      "size_bytes": 888,
+      "sha256": "5bfc0c61700182bea27c0dfc3863a1d68b8851b9282ded929a8e70410bff3a09"
+    }
+  ]
+}

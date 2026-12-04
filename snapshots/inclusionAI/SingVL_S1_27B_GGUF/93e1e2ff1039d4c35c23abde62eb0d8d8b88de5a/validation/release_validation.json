@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "variants": [
+    "BF16",
+    "Q8_0",
+    "Q4_K_M"
+  ],
+  "cases": 9,
+  "questions": 11
+}

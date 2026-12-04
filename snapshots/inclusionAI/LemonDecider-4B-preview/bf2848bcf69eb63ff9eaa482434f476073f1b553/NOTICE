@@ -1,0 +1,16 @@
+LemonJev 4B decision inference package
+
+This package contains a modified, self-contained inference runtime for local,
+text-only typed decision inference.
+
+Model backbone: Qwen3.5, Copyright 2026 Alibaba Cloud, Apache License 2.0.
+See LICENSE.
+
+Portions of the decision protocol components:
+Copyright (c) 2026 Denis Yarats, MIT License. See LICENSE.code.
+
+The original copyright and license notices remain applicable to derived work.
+
+This distribution contains model weights, inference code, tokenizer files and
+documentation only. It does not include training data, training logs, or
+experiment records.

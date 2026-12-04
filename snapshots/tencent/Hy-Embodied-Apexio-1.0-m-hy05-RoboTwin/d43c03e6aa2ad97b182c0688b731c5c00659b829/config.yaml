@@ -1,0 +1,237 @@
+embodiment:
+  name: robotwin_joint14
+  cameras:
+    head:
+      video: observation.images.cam_high
+      pretrain: head
+    left_wrist:
+      video: observation.images.cam_left_wrist
+      merge: true
+      pretrain: left_wrist
+    right_wrist:
+      video: observation.images.cam_right_wrist
+      merge: true
+      pretrain: right_wrist
+  state:
+  - - l_joints
+    - 6
+    - joint_position
+  - - l_aperture
+    - 1
+    - gripper_aperture
+  - - r_joints
+    - 6
+    - joint_position
+  - - r_aperture
+    - 1
+    - gripper_aperture
+  action:
+  - - l_joints
+    - 6
+    - joint_position
+  - - l_aperture
+    - 1
+    - gripper_aperture
+  - - r_joints
+    - 6
+    - joint_position
+  - - r_aperture
+    - 1
+    - gripper_aperture
+  grippers:
+  - l_aperture
+  - r_aperture
+  pretrain_slots:
+    l_joints: left_arm_joints
+    l_aperture: left_gripper
+    r_joints: right_arm_joints
+    r_aperture: right_gripper
+model:
+  cognition_sys1:
+    mode: register
+    model_path: tencent/HY-Embodied-0.5
+    readout_layers:
+    - 6
+    - 11
+    - 16
+    - 21
+    - 26
+    - 31
+    num_registers: 32
+    fused_dim: 2048
+    lr_scale: 0.1
+    gradient_checkpointing: true
+    pool_dim: 1024
+    pool_queries: 32
+    pool_heads: 8
+    pool_ffn_mult: 4
+    prompt_template: plain
+    system_prompt: The images are the head, left-wrist and right-wrist camera views
+      at the start of the episode (an absent view is black). The text is the instruction
+      or a description of what the agent is doing.
+    skip_absent_views: false
+    kind: hy
+  vision:
+    model_path: facebook/dinov3-vitl16-pretrain-lvd1689m
+    merge: 2
+    image_height: 192
+    image_width: 256
+    target_layers:
+    - 11
+    - 13
+    - 15
+    - 17
+    - 19
+    - 21
+    - 23
+    target_stats: null
+    ctx_mask_ratio: 0.2
+    ctx_mask_block: 2
+    ctx_mask_prob: 0.5
+    mask_absent_cameras: false
+    cameras:
+    - head
+    - left_wrist
+    - right_wrist
+    merged_cameras:
+    - left_wrist
+    - right_wrist
+  backbone:
+    dim: 1664
+    depth: 28
+    heads: 26
+    ffn_mult:
+      perception: 4
+      action: 6
+      prediction: 2
+    adaln_rank: 128
+    gradient_checkpointing: false
+    compile: true
+    attention: flex
+  layout:
+    action_horizon: 15
+    frame_offsets:
+    - 0
+    - 15
+    state_dropout: 0.1
+    state_noise: 0.0
+    num_intent_queries: 64
+    action_dim: 14
+    state_dim: 14
+    gripper_dims:
+    - 6
+    - 13
+  flow:
+    shift: 5.0
+    vision_target_shift: 10
+    state_target_shift: 5
+    num_train_timesteps: 1000
+    num_denoise_steps: 10
+  loss:
+    action: 1.0
+    state: 0.5
+    vision: 1.5
+    intent: 1.5
+  readout:
+    progress_weight: 0.1
+    subgoal_weight: 0.05
+    subgoal_teacher: Qwen/Qwen3-Embedding-0.6B
+    subgoal_temperature: 0.07
+    progress_bins: 21
+    warmup_steps: 2000
+data:
+  data_root: ???
+  val_every: 30
+  normalization_stats_path: ???
+  image_aug:
+    enabled: true
+    p: 0.5
+    augment_types:
+    - corrupt_only
+    - color_only
+    - both
+    color_jitter:
+      brightness: 0.2
+      contrast: 0.2
+      saturation: 0.2
+      hue: 0.03
+    gamma:
+    - 0.9
+    - 1.1
+    gaussian_noise_std: 0.01
+    crop_scale:
+    - 0.95
+    - 1.0
+    rotate_degrees: 5.0
+  image_clean_p: 0.0
+  target_fps: 15
+  num_frames: 16
+  video_stride: 15
+  anchor_stride: 1
+  image_height: 192
+  image_width: 256
+  cognition_sys1_jitter_s: 2
+  state_aug: null
+training:
+  debug: false
+  learning_rate: 3.5e-05
+  adam_betas:
+  - 0.9
+  - 0.95
+  adam_fused: false
+  weight_decay: 0.01
+  decay_1d_params: false
+  max_grad_norm: 1.0
+  num_epochs: 10
+  max_steps: 35000
+  batch_size: 8
+  gradient_accumulation_steps: 1
+  lr_scheduler: cosine
+  warmup_ratio: 0.05
+  lr_min_ratio: 0.01
+  mixed_precision: bf16
+  zero_stage: 2
+  distributed: hsdp_zero2
+  hsdp_shard_size: null
+  eval_steps: null
+  eval_at_steps: []
+  action_eval:
+    samples_per_task: 88
+    batch_size: 8
+    denoise_steps:
+    - 10
+    - 4
+    noise_seed: 0
+    components: null
+    per_task: true
+    hold_baseline: true
+    instruction_swap: false
+  prediction_visualizer: null
+  metrics_log_steps: 10
+  grad_diagnostics: true
+  grad_spike_ratio: 5.0
+  grad_spike_history: 2000
+  profile: null
+  input_timing_steps: 0
+  initialize_model_on_cpu: false
+  offload_optimizer_device: none
+  output_path: outputs/peraction
+  save_steps: 10000
+  save_full_states_for_resume: false
+  keep_last_k_checkpoints: 1
+  finetune_checkpoint_path: null
+  resume_checkpoint_path: null
+  init_weights_path: null
+  init_weights_new_prefixes: []
+  start_step: 0
+  dataset_num_workers: 8
+  dataset_prefetch_factor: null
+  dataset_in_order: true
+  gc_interval: null
+  gc_full_interval: 1000
+project:
+  seed: 42
+  swanlab:
+    project: null
+    run_name: null
+    workspace: null

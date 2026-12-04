@@ -294,9 +294,24 @@
     "ai-sage/GigaAM-v4",
     "nokeepai/Inkling-2-Mini-Unbound",
     "Alissonerdx/TE-PK-Minimax-H3",
-    "sensenova/SenseNova-U1.6-8B-MoT"
+    "sensenova/SenseNova-U1.6-8B-MoT",
+    "Amazon-FMR/Ergo",
+    "baidu/Unlimited-SVG",
+    "ibm-granite/granite-docling-v2-2b",
+    "LumineResearch/Lumine2",
+    "caveman-so/caveling-2-mini",
+    "Ashmotv/H3-Style-Transfer-LoRA",
+    "OpenUncensored/Ergo-Uncensored",
+    "MinimaLabs/KLM-1.6-Chat",
+    "InfiX-ai/InfiX-V1-base",
+    "ccore/Inkling-2-Mini-3D-Coder",
+    "oracomputing/Inkling-2-Mini-Ora-GGUF",
+    "Ekam/Libra-TTS",
+    "nokeepai/Inkling-2-Mini-Unbound-GGUF",
+    "ibm-granite/granite-docling-v2-500m",
+    "Amazon-FMR/Ergo-dspark"
   ],
-  "last_run": "2026-11-30T20:31:05Z",
+  "last_run": "2026-12-04T06:50:07Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -1582,6 +1597,81 @@
       "id": "sensenova/SenseNova-U1.6-8B-MoT",
       "at": "2026-11-30T20:31:05Z",
       "downloads": 1196
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 10312
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 20060
+    },
+    {
+      "id": "ibm-granite/granite-docling-v2-2b",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 6054
+    },
+    {
+      "id": "LumineResearch/Lumine2",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 1208
+    },
+    {
+      "id": "caveman-so/caveling-2-mini",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 1409
+    },
+    {
+      "id": "Ashmotv/H3-Style-Transfer-LoRA",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 12919
+    },
+    {
+      "id": "OpenUncensored/Ergo-Uncensored",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 1637
+    },
+    {
+      "id": "MinimaLabs/KLM-1.6-Chat",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 1060
+    },
+    {
+      "id": "InfiX-ai/InfiX-V1-base",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 3662
+    },
+    {
+      "id": "ccore/Inkling-2-Mini-3D-Coder",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 79933
+    },
+    {
+      "id": "oracomputing/Inkling-2-Mini-Ora-GGUF",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 19010
+    },
+    {
+      "id": "Ekam/Libra-TTS",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 3277
+    },
+    {
+      "id": "nokeepai/Inkling-2-Mini-Unbound-GGUF",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 384883
+    },
+    {
+      "id": "ibm-granite/granite-docling-v2-500m",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 4700
+    },
+    {
+      "id": "Amazon-FMR/Ergo-dspark",
+      "at": "2026-12-04T06:50:07Z",
+      "downloads": 1941
     }
   ]
 }

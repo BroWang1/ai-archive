@@ -1,0 +1,294 @@
+{
+  "repo_id": "inclusionAI/SingVL_S1_27B",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "31cb3c0661f88addd272a686583411ab62bcac1d",
+      "captured_at": "2026-12-04T06:49:29Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/SingVL_S1_27B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"5cf2-DZWmxS5D7BTzyQKb/Y4zLRrt79w\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1570,
+          "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 8323,
+          "sha256": "e5fb7b9d0e504f8503e92dea409ba9a19d938937cf3fac368aa96ac510cbbbd2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "SHA256SUMS",
+          "size": 3609,
+          "sha256": "212909e656877672c8ec25b5d4ae16ffd172ef95f7ffabd5b05ad0a823f1a62f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7764,
+          "sha256": "e84f32a23fdda27689f868aa4a1a5621f41133e51a48d7f3efcbea2839574259",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 8855,
+          "sha256": "4b215cf58fb201f83a579fa04b41ed20f2118e2913bfe8e279fbdc1e13098572",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 205,
+          "sha256": "5bd40c925d712b8cacd823b1cb4eb42077050f79adb4844a416689874ad06063",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/DECISION_INDEX.md",
+          "size": 1147,
+          "sha256": "561efac550c756120c57ed2970785c1cc22e979414a3fcdc48de73db729ebd80",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/__init__.py",
+          "size": 61,
+          "sha256": "df73027077c2c961a7fb74f3248211a9ae009ff01e4f1f118cad7d8841db3d6c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/engine.py",
+          "size": 2169,
+          "sha256": "1bf791bfb73a4948fcf5b82f044a92dad465e0a1492914534b4cc75344f8cb7a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/examples/blue.png",
+          "size": 851,
+          "sha256": "0d7a776c27ff08ec7b355d5db3e629b589f1dd153f367d71c1eb4e95f76e229a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/examples/red.png",
+          "size": 851,
+          "sha256": "4f55763bbb5f30e77c6a573b1c56d42126c2febfa2686da24fc32e2e76d99ce0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/examples/text.json",
+          "size": 291,
+          "sha256": "c7a98b7fc4e2247863c5270b50bed8dc9b78e78fc775d5f56e64958d014f4e03",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/examples/vision.json",
+          "size": 225,
+          "sha256": "c6475acd2214ea4b47912fbe4c1acd86ae14ea0727dc8bc1c84c0b0665d899a6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/infer.py",
+          "size": 1800,
+          "sha256": "66fe5318a083bc846c86cc275d285f927755a6c1ac14e625c99949a844f02f35",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/model.py",
+          "size": 17941,
+          "sha256": "b699193b0939debd20053f0ad6bef46c8db06328dade865f95cf4961a7144d99",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/requirements-di.txt",
+          "size": 232,
+          "sha256": "3a1159102270f3bfddf230d78351edcd54a5480f9dab7b71848f23b7c5fcc742",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/requirements.txt",
+          "size": 164,
+          "sha256": "3e0b10110da340af605d5f956d896d0cb36bf10fd5c15cc7cbbf22cf42236f9a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/run_decision_index.py",
+          "size": 2558,
+          "sha256": "b1ead84c60b16d69b893e71197f1bf8c4d4b9c3103ba2731b50202f18b135b4f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/serve.py",
+          "size": 5648,
+          "sha256": "4a83185f30d4964604c6f1e07cfe57627a8bcd023d5c1a5cc5a327f9eda7f81d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00015.safetensors",
+          "size": 3968861352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00015.safetensors",
+          "size": 3921677136,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00015.safetensors",
+          "size": 3921677128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00015.safetensors",
+          "size": 3921677128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00015.safetensors",
+          "size": 3921677112,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00015.safetensors",
+          "size": 3900710888,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00015.safetensors",
+          "size": 3994391976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00015.safetensors",
+          "size": 3879219776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00015.safetensors",
+          "size": 3921677136,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00015.safetensors",
+          "size": 3921677128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00015.safetensors",
+          "size": 3921677136,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00015.safetensors",
+          "size": 3921677136,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00015.safetensors",
+          "size": 3995081848,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00015.safetensors",
+          "size": 3942652952,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00015.safetensors",
+          "size": 508670568,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 112214,
+          "sha256": "e2ffde8762761ca631171e8c86c152b1666f672cbae71f803c179fca0e52a127",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 12807982,
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 16718,
+          "sha256": "5186f0defcd7f232382c7f0aebcd2252d073bb921ab240e407b7ae8745d2b29b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 55586084371,
+      "weight_bytes": 55563006400,
+      "snapshot_dir": "snapshots/inclusionAI/SingVL_S1_27B/31cb3c0661f88addd272a686583411ab62bcac1d/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

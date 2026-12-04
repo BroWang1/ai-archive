@@ -1,0 +1,378 @@
+{
+  "repo_id": "Qwen/Qwen4-35B-A3B",
+  "canonical_org": "Qwen",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "849378c8db0d4537b7c6731738147378729d8920",
+      "captured_at": "2026-12-04T06:48:25Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2dcf-vRmcD9ClwNdEK02ediEaPlOuoOE\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 2348,
+          "sha256": "5d76896964ae0c772979e2b81e46f0b3721c7a1c34339b0d96f2a933bac2279c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11544,
+          "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README-tokenizer.md",
+          "size": 7431,
+          "sha256": "2470b1f6cfb53ba6315270c97cf290e8cd5458a491cc5cd5a47c64709428df75",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 16298,
+          "sha256": "7703ae6c7d083ae929fdc70e014905f8b97b6417ca750bbeed2a71eca670a47e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 3831,
+          "sha256": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration.json",
+          "size": 29,
+          "sha256": "8fa209ef18ac53dea0c47cf8d6f4e92c907565a4971bee413c1772e314a251fa",
+          "kind": "snapshot"
+        },
+        {
+          "path": "encoding_qwen4.py",
+          "size": 32745,
+          "sha256": "65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 201,
+          "sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00033.safetensors",
+          "size": 3840087952,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00033.safetensors",
+          "size": 3840087968,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00033.safetensors",
+          "size": 3840087968,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00033.safetensors",
+          "size": 3840087968,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00033.safetensors",
+          "size": 3840087968,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00033.safetensors",
+          "size": 3840087968,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00033.safetensors",
+          "size": 3840087968,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00033.safetensors",
+          "size": 3840087968,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00033.safetensors",
+          "size": 3840087976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00033.safetensors",
+          "size": 3840087976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00033.safetensors",
+          "size": 3657863056,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00033.safetensors",
+          "size": 3758097088,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00016-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00017-of-00033.safetensors",
+          "size": 3221291720,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00018-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00019-of-00033.safetensors",
+          "size": 3238003400,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00020-of-00033.safetensors",
+          "size": 3223389032,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00021-of-00033.safetensors",
+          "size": 3225420512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00022-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00023-of-00033.safetensors",
+          "size": 3221242576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00024-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00025-of-00033.safetensors",
+          "size": 3222274752,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00026-of-00033.safetensors",
+          "size": 3221226048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00027-of-00033.safetensors",
+          "size": 3292529656,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00028-of-00033.safetensors",
+          "size": 3223323344,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00029-of-00033.safetensors",
+          "size": 3221291736,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00030-of-00033.safetensors",
+          "size": 3221242576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00031-of-00033.safetensors",
+          "size": 3990681344,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00032-of-00033.safetensors",
+          "size": 3983571640,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00033-of-00033.safetensors",
+          "size": 1775812056,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 150088,
+          "sha256": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 476,
+          "sha256": "87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing_qwen4.py",
+          "size": 31336,
+          "sha256": "8dc71255f89c3011b1b5ff58fc273b924c758a7cc08b80655a319d41b582bef8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 132,
+          "sha256": "7d9a7834fe6f1b1510142f99002d51cef1654761976925642f08997b4dc276af",
+          "kind": "snapshot"
+        },
+        {
+          "path": "qwen4_detector.py",
+          "size": 7781,
+          "sha256": "c2d6667ed07497bda43030ad7e5b971d5248dd36a1e95f85fa2d80c8f42c3e05",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tiktoken.model",
+          "size": 4827458,
+          "sha256": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenization_qwen4.py",
+          "size": 14766,
+          "sha256": "ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer-compat/chat_template.jinja",
+          "size": 11897,
+          "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer-compat/merges.txt",
+          "size": 3600846,
+          "sha256": "c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer-compat/tokenizer.json",
+          "size": 13305274,
+          "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer-compat/tokenizer_config.json",
+          "size": 8645,
+          "sha256": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer-compat/vocab.json",
+          "size": 6970804,
+          "sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 7334,
+          "sha256": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 471,
+          "sha256": "c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 113675734287,
+      "weight_bytes": 113646722552,
+      "snapshot_dir": "snapshots/Qwen/Qwen4-35B-A3B/849378c8db0d4537b7c6731738147378729d8920/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

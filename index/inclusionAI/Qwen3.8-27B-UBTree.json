@@ -1,0 +1,84 @@
+{
+  "repo_id": "inclusionAI/Qwen3.8-27B-UBTree",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "57a986e798cca8475581ebbb9e6e667c753b8776",
+      "captured_at": "2026-12-04T06:49:43Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/Qwen3.8-27B-UBTree?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"7ad-Ts5JbfGEaOnyIe1nbAup5KaaZpU\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "mit",
+        "file": "LICENSE",
+        "sha256": "474817ff0d848f0d44cea7f5ac0b488fe74f599f2a656476a94f215e5e4094c7",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "mit with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1582,
+          "sha256": "4c40d40601e179b78a63bcce7d7fd853960708fcee7b9994d1f83b82f3269bba",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1077,
+          "sha256": "474817ff0d848f0d44cea7f5ac0b488fe74f599f2a656476a94f215e5e4094c7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 5994,
+          "sha256": "c8300859fab1d1f9dbd3bf42afc8da0fc7310909429c5bbd4cf311c688d681fe",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/ubtree_pipeline.png",
+          "size": 230591,
+          "sha256": "3233e0c7a3d9be0edf8e93a303f662a97d0b5f6eb92fa4fe3857eca11a4225e7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2447,
+          "sha256": "1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 3683782908,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 3684024599,
+      "weight_bytes": 3683782908,
+      "snapshot_dir": "snapshots/inclusionAI/Qwen3.8-27B-UBTree/57a986e798cca8475581ebbb9e6e667c753b8776/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

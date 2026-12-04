@@ -1,0 +1,115 @@
+{
+  "schema_version": 2,
+  "stage": "pretrain",
+  "model_id": "Hy-Embodied-Apexio-1.0-nano-hy05",
+  "format_version": "4",
+  "pose_schema": "pose100_v1",
+  "backbone": {
+    "dim": 768,
+    "depth": 16,
+    "heads": 12,
+    "size": "nano"
+  },
+  "cognition_sys1": {
+    "kind": "hy",
+    "mode": "register",
+    "model_path": "tencent/HY-Embodied-0.5"
+  },
+  "init_requirements": {
+    "new_prefixes": [
+      "readout."
+    ],
+    "pretrain_cameras": [
+      {
+        "name": "head",
+        "merge": false
+      },
+      {
+        "name": "left_wrist",
+        "merge": true
+      },
+      {
+        "name": "right_wrist",
+        "merge": true
+      }
+    ]
+  },
+  "external_assets": [
+    {
+      "key": "cognition_sys1.model_path",
+      "hf_id": "tencent/HY-Embodied-0.5",
+      "role": "config_and_processor"
+    },
+    {
+      "key": "vision.model_path",
+      "hf_id": "facebook/dinov3-vitb16-pretrain-lvd1689m",
+      "role": "train_and_deploy"
+    },
+    {
+      "key": "readout.subgoal_teacher",
+      "hf_id": "Qwen/Qwen3-Embedding-0.6B",
+      "role": "train_only"
+    }
+  ],
+  "provenance": {
+    "source_step": 57330,
+    "created_at": "2026-12-03T03:32:16+08:00"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "size_bytes": 12171,
+      "sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a"
+    },
+    {
+      "path": "LICENSE_Tencent_HY",
+      "size_bytes": 16089,
+      "sha256": "421448e012c42b16e0f2bf8b26b77bc393380f45574c3813d6324f9d427e1c1b"
+    },
+    {
+      "path": "NOTICE",
+      "size_bytes": 201,
+      "sha256": "a85b661444dd5334a33daeffc08372657bda29346a65ae7e5f9917ba40c44aad"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7304,
+      "sha256": "da08d16fcb60fc3c231b8e85f4c1b7e8294a32931e61f722576c78e0efd4c944"
+    },
+    {
+      "path": "assets/architecture.png",
+      "size_bytes": 130079,
+      "sha256": "9a893c17c55b5f375896a2c5dfd5adc443f4fe12455e626aa13852e85d108b4a"
+    },
+    {
+      "path": "cognition_sys1_processor/chat_template.jinja",
+      "size_bytes": 6512,
+      "sha256": "c1bb404124c4b5b7ac4f4a6b6d2a5e8f3116d57aded58b9b38406384f1bafbfc"
+    },
+    {
+      "path": "cognition_sys1_processor/processor_config.json",
+      "size_bytes": 1335,
+      "sha256": "473560e3b3512ef9588cf3e2275caed3efe15dc8e058d520a3c07b52c6e0dc48"
+    },
+    {
+      "path": "cognition_sys1_processor/tokenizer.json",
+      "size_bytes": 9529846,
+      "sha256": "1ac285056de1f8bbc1145fac3078be7867c79d83a521c387335603da98244ed9"
+    },
+    {
+      "path": "cognition_sys1_processor/tokenizer_config.json",
+      "size_bytes": 1012,
+      "sha256": "4ea2aeae62d2761de6b4369efa855b926a5d38313043e55eb6e8b033e72f6dc2"
+    },
+    {
+      "path": "model/Hy-Embodied-Apexio-1.0-nano-hy05.yaml",
+      "size_bytes": 1851,
+      "sha256": "2cf91e643013176ee20223c9e27ba2e03a734efa795ef47404e5edd13ba83b75"
+    },
+    {
+      "path": "model.safetensors",
+      "size_bytes": 8392607744,
+      "sha256": "d1a9da8fc8b4c0ac5877f48ce3321cb1ce351ee1c55aa9b08462c0919380b12b"
+    }
+  ]
+}

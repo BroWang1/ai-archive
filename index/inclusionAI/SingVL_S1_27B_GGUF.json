@@ -1,0 +1,324 @@
+{
+  "repo_id": "inclusionAI/SingVL_S1_27B_GGUF",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "93e1e2ff1039d4c35c23abde62eb0d8d8b88de5a",
+      "captured_at": "2026-12-04T06:49:18Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/SingVL_S1_27B_GGUF?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"3877-2S83AgXWFgbDwY1WGWPg8h6+N5I\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": null,
+        "file": null,
+        "sha256": null,
+        "redistributable": false,
+        "obligations": [],
+        "freedom": "unlicensed",
+        "freedom_note": "No license tag and no file \u2014 cannot redistribute"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1841,
+          "sha256": "b0ed9bc4f2ab713fc08d109a475702debf3dcb52a5367b01efc6220c14976ca5",
+          "kind": "snapshot"
+        },
+        {
+          "path": ".gitignore",
+          "size": 106,
+          "sha256": "ad581e67bfe2490d1c71c5322ae6d920e96f25c4027a1b24d5b84bcb3e7cf310",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 6612,
+          "sha256": "b1a973507011d66e7ca5fa4704d92582d70e1d24f8dded02ce4110a5d2dd378b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/chat_template.jinja",
+          "size": 7764,
+          "sha256": "e84f32a23fdda27689f868aa4a1a5621f41133e51a48d7f3efcbea2839574259",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/config.json",
+          "size": 8856,
+          "sha256": "e1d13926be5414b62c3863daabd9e570d876bc38f176e083f5228ec394d7c93c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/generation_config.json",
+          "size": 205,
+          "sha256": "5bd40c925d712b8cacd823b1cb4eb42077050f79adb4844a416689874ad06063",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/processor_config.json",
+          "size": 1191,
+          "sha256": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/tokenizer.json",
+          "size": 19989325,
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/tokenizer_config.json",
+          "size": 1164,
+          "sha256": "7488550a894dcf741616126e322ea31d66cf9457b59ec5825f4c7efdced421f8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "docs/build.md",
+          "size": 4054,
+          "sha256": "973bb8b07daa20aa5cd910b4a03fcc75abb189d0e79bada75f67f3eacf7c9cbb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "docs/protocol.md",
+          "size": 5591,
+          "sha256": "96ce62bab225b4aa2fd907a81adf6d35ff01f96954895e6c11c299dd83c5abd6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/transformers-reference/PUBLIC_RESULTS.md",
+          "size": 57,
+          "sha256": "34492303b2bee04ddb33b2fcb4b2532e1b057734963ea5818a7a58ea95a8871e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/transformers-reference/comparison.json",
+          "size": 57,
+          "sha256": "f46cca2921bfe528a143926413ac592a84a6c74fdfc9855097523365fad0adde",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/transformers-reference/public_audit.json",
+          "size": 57,
+          "sha256": "f46cca2921bfe528a143926413ac592a84a6c74fdfc9855097523365fad0adde",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/images/blue.png",
+          "size": 851,
+          "sha256": "0d7a776c27ff08ec7b355d5db3e629b589f1dd153f367d71c1eb4e95f76e229a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/images/red.png",
+          "size": 851,
+          "sha256": "4f55763bbb5f30e77c6a573b1c56d42126c2febfa2686da24fc32e2e76d99ce0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/input_output.json",
+          "size": 889,
+          "sha256": "d3f4f37ba5a11c05a5da7a74511e1bd752b546ac7c5c8c996efec21e7e80bd9a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/llama_cpp/README.md",
+          "size": 821,
+          "sha256": "a5de79a9e89709e61dc03accddc1d2a0475b0ae78370d3f9eec68a6ce1575490",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/llama_cpp/build.py",
+          "size": 955,
+          "sha256": "66796399692c11f5071825df5bac097359255ef44d3cbdf7b315071661a19ecf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/llama_cpp/model.py",
+          "size": 4586,
+          "sha256": "eca73a2df6e8b49b50f291eb84a5e1944ae62271adb3b49b5dc10ea5e8a26707",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/llama_cpp/requirements.txt",
+          "size": 70,
+          "sha256": "8768f9fb568441f50b0fef7c0535f1986ca1e93b9b62d76a8f8fdee6123062cd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/llama_cpp/runner.cpp",
+          "size": 5538,
+          "sha256": "d7d786cd964d735753010bc874fdeab7e0d1525951dcdcbfcc51e8c4ae58b8eb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/llama_cpp/serve.py",
+          "size": 5536,
+          "sha256": "bebaba5064f32c352dec6d179b2eb3e0709e5de8f0ce15561270771144e2f27a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/request_text.json",
+          "size": 223,
+          "sha256": "d2d4b8dfdf0fa5faec684b6d4919b28852ef5cf436f3e5fd3834a6aa7be743c8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/request_text_readme.json",
+          "size": 533,
+          "sha256": "fc9a8824bfa32d34690ef0d039042f2bce3cfb56a4a2f36e72319cad93108043",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/request_two_images.json",
+          "size": 280,
+          "sha256": "7fbf962078bdcdae906f31eb9fccbc73375e944aa48f9ddf943b2b01436c401f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/requests.json",
+          "size": 1081,
+          "sha256": "7545699da9dd68c11bec823da121ef1e67a076644b507bdefc573c321d89de33",
+          "kind": "snapshot"
+        },
+        {
+          "path": "licenses/llama.cpp-LICENSE",
+          "size": 1078,
+          "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "manifest.json",
+          "size": 933,
+          "sha256": "9d057fa76d1e2f558d906258ba9766dd83e66f1003b3db58e3351018b1e48b2a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "models/SingVL-27B-BF16.gguf",
+          "size": 53808280928,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "models/SingVL-27B-Q4_K_M.gguf",
+          "size": 16547399008,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "models/SingVL-27B-Q8_0.gguf",
+          "size": 28595762528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "models/mmproj-SingVL-27B-F16.gguf",
+          "size": 927606816,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "processing/__init__.py",
+          "size": 82,
+          "sha256": "4371c3711a7d9f714245614bf526ef88c3feab2c344ddd9ccb4ed366956ae935",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing/processor.py",
+          "size": 4425,
+          "sha256": "20c3182cc7f0834cc32f0adfcd09eaa68fc0326aeefb385dfcb9ba08d1ff3bb7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing/protocol.py",
+          "size": 6358,
+          "sha256": "d4cddd01fe0bd274a597cd20a6781ed17b96c6a0bec4d77117cbb9184fc4dcfb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "release-manifest.json",
+          "size": 4624,
+          "sha256": "c1722810cf203ca43fc79fb9b20962526633c9eec6ba24726bb4e37ab2d315f5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements-processing.txt",
+          "size": 154,
+          "sha256": "293e40c10769bf390b233f4b648499e0fd2b6705119219d274048e3d6c6acc8a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/cases.py",
+          "size": 1342,
+          "sha256": "854a7fda0a5353403031ae5682a25fdbdf435acbb23745ffa1bb52df6d23af86",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/documentation_validation.json",
+          "size": 35,
+          "sha256": "a8193dc8e4d16e7b3f3a07488a24b5d1305896b3a33dc75b4b529de6917b96bd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/reference_bf16.jsonl",
+          "size": 57824,
+          "sha256": "931058765d8a22ba1b0d15453efcc04d7706a976710fb4bba2116de5df7dd1f0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/reference_q4_k_m.jsonl",
+          "size": 57802,
+          "sha256": "b4c13397ddface47a7bd8e36b3371fa903b406c56b6515fbe5f2c8b19f4c977e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/reference_q8_0.jsonl",
+          "size": 57823,
+          "sha256": "48155497718ddebc1af39f73fac5e7738043dbc1f8191486ba1135e8de4b97ae",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/release_validation.json",
+          "size": 114,
+          "sha256": "837da3dd3dc054d080bfa00e7af4e766fdb1e1ae61406dba4074bb747ae9803c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/validate_backend.py",
+          "size": 1605,
+          "sha256": "039d80a060a4f36e8b3819918bd4e2df00ce882cccc3cdc185c477344b5b4e6c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "validation/validate_processing.py",
+          "size": 1882,
+          "sha256": "9fc32244627021254979402804691a1c158fcc1164bceb5613757e5508410b6c",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 99899294455,
+      "weight_bytes": 99879049280,
+      "snapshot_dir": "snapshots/inclusionAI/SingVL_S1_27B_GGUF/93e1e2ff1039d4c35c23abde62eb0d8d8b88de5a/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

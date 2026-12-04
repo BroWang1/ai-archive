@@ -1,0 +1,114 @@
+{
+  "repo_id": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "424f968518e5e0a8db14eae0fc6f2088e65c2283",
+      "captured_at": "2026-12-04T06:49:09Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/Tencent-Yuanbao-Reranker-v1.5-2B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"1d07-C9GgamSCMSrzd5mmb8Cdk7s7Y0k\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "other",
+        "file": "LICENSE",
+        "sha256": "718f762d9cc0e270d2149688a1ae8f9ad9b8793791f0d4a7f0cda615e12aec65",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('other') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 184,
+          "sha256": "1c87677afeb73f403c64b93ca98525886307a07531b3b034c3ce4ebaceaf9e04",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 24571,
+          "sha256": "718f762d9cc0e270d2149688a1ae8f9ad9b8793791f0d4a7f0cda615e12aec65",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 7713,
+          "sha256": "5ac2693c09f615844304722d30a02a8f074a164152425cb1542e9f64402c53b1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "SHA256SUMS.txt",
+          "size": 802,
+          "sha256": "a7c5d174d5098c96c53d8d4dee552adb02c31c5c3dff38da931070736fc2a2ad",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 4168,
+          "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 1354,
+          "sha256": "74f24bf926064a155a4a81860a318ffbde08ed746a0e149bae7ef148f75381b0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 4740456304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 11422650,
+          "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1614,
+          "sha256": "fc337831bb79bc498955c023e197854c60168437ddeceaf852b90ec847f21587",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 4756368046,
+      "weight_bytes": 4740456304,
+      "snapshot_dir": "snapshots/tencent/Tencent-Yuanbao-Reranker-v1.5-2B/424f968518e5e0a8db14eae0fc6f2088e65c2283/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

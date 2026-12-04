@@ -1,0 +1,23 @@
+{
+  "backend": "tokenizers",
+  "bos_token": "<｜hy_begin▁of▁sentence｜>",
+  "clean_up_tokenization_spaces": true,
+  "eos_token": "<｜hy_place▁holder▁no▁2｜>",
+  "image_newline_token": "<｜hy_place▁holder▁no▁671｜>",
+  "image_token": "<｜hy_place▁holder▁no▁669｜>",
+  "is_local": true,
+  "model_max_length": 262144,
+  "model_specific_special_tokens": {
+    "image_newline_token": "<｜hy_place▁holder▁no▁671｜>",
+    "image_token": "<｜hy_place▁holder▁no▁669｜>",
+    "video_token": "<｜hy_place▁holder▁no▁670｜>",
+    "vision_end_token": "<｜hy_place▁holder▁no▁667｜>",
+    "vision_start_token": "<｜hy_place▁holder▁no▁666｜>"
+  },
+  "pad_token": "<｜hy_▁pad▁｜>",
+  "processor_class": "HunYuanVLMoTProcessor",
+  "tokenizer_class": "TokenizersBackend",
+  "video_token": "<｜hy_place▁holder▁no▁670｜>",
+  "vision_end_token": "<｜hy_place▁holder▁no▁667｜>",
+  "vision_start_token": "<｜hy_place▁holder▁no▁666｜>"
+}

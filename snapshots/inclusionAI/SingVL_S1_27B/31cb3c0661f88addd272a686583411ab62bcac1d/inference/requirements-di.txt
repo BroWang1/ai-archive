@@ -1,0 +1,3 @@
+# Install a hardware-compatible PyTorch/torchvision build matching requirements.txt.
+-r requirements.txt
+decision-index[vision,rebuild] @ git+https://github.com/apolinario/decision-index.git@f5a6e4fd85fed05e77878dfc4966d0568bfb45ec

@@ -1,0 +1,132 @@
+{
+  "repo_id": "tencent/Hy-Embodied-Apexio-1.0-nano-hy05",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "2931fc595bbaaf2fd4b3c1f2813f413c6198a8fc",
+      "captured_at": "2026-12-04T06:48:50Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/Hy-Embodied-Apexio-1.0-nano-hy05?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"a86-esNkG7Bk0uqahuHoVPBvBx+wuMA\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE_Tencent_HY",
+        "sha256": "421448e012c42b16e0f2bf8b26b77bc393380f45574c3813d6324f9d427e1c1b",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1626,
+          "sha256": "1ebf2d0bc12cdbd26a0fd8db3cae0c5b042f0d6f5864d1b61e44c98a02c3cf0d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 12171,
+          "sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_Tencent_HY",
+          "size": 16089,
+          "sha256": "421448e012c42b16e0f2bf8b26b77bc393380f45574c3813d6324f9d427e1c1b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "NOTICE",
+          "size": 201,
+          "sha256": "a85b661444dd5334a33daeffc08372657bda29346a65ae7e5f9917ba40c44aad",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 7304,
+          "sha256": "da08d16fcb60fc3c231b8e85f4c1b7e8294a32931e61f722576c78e0efd4c944",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/architecture.png",
+          "size": 130079,
+          "sha256": "9a893c17c55b5f375896a2c5dfd5adc443f4fe12455e626aa13852e85d108b4a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cognition_sys1_processor/chat_template.jinja",
+          "size": 6512,
+          "sha256": "c1bb404124c4b5b7ac4f4a6b6d2a5e8f3116d57aded58b9b38406384f1bafbfc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cognition_sys1_processor/processor_config.json",
+          "size": 1335,
+          "sha256": "473560e3b3512ef9588cf3e2275caed3efe15dc8e058d520a3c07b52c6e0dc48",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cognition_sys1_processor/tokenizer.json",
+          "size": 9529846,
+          "sha256": "1ac285056de1f8bbc1145fac3078be7867c79d83a521c387335603da98244ed9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cognition_sys1_processor/tokenizer_config.json",
+          "size": 1012,
+          "sha256": "4ea2aeae62d2761de6b4369efa855b926a5d38313043e55eb6e8b033e72f6dc2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "manifest.json",
+          "size": 3054,
+          "sha256": "7ffcf2b215aa2853b4fc619e2a908c557131d35c1fa2ee435e6f0e5c83f341d9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 8392607744,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model/Hy-Embodied-Apexio-1.0-nano-hy05.yaml",
+          "size": 1851,
+          "sha256": "2cf91e643013176ee20223c9e27ba2e03a734efa795ef47404e5edd13ba83b75",
+          "kind": "snapshot"
+        },
+        {
+          "path": "replay.mp4",
+          "size": 53104006,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        }
+      ],
+      "total_bytes": 8455422830,
+      "weight_bytes": 8392607744,
+      "snapshot_dir": "snapshots/tencent/Hy-Embodied-Apexio-1.0-nano-hy05/2931fc595bbaaf2fd4b3c1f2813f413c6198a8fc/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -1,0 +1,186 @@
+{
+  "repo_id": "inclusionAI/LemonDecider-4B-preview",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "bf2848bcf69eb63ff9eaa482434f476073f1b553",
+      "captured_at": "2026-12-04T06:49:36Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/LemonDecider-4B-preview?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2d7e-EYdV0qLRHruLyWaZ6L0mHKZ2ZZQ\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": null,
+        "file": "LICENSE.code",
+        "sha256": "bdb5d45a5736702104f43f47f0d7dd2fbdd52295e81d20951131b06a319c693b",
+        "redistributable": false,
+        "obligations": [],
+        "freedom": "unlicensed",
+        "freedom_note": "No license tag and no file \u2014 cannot redistribute"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 2555,
+          "sha256": "2ee64e6c57654813a34679c11380ce17db6d416acdac7fa6f309675f51f379de",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11343,
+          "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE.code",
+          "size": 1069,
+          "sha256": "bdb5d45a5736702104f43f47f0d7dd2fbdd52295e81d20951131b06a319c693b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "NOTICE",
+          "size": 604,
+          "sha256": "312bb5c656b18057372cffb7f2a699d9e3133577596c18a3c9c5c10e3db1bd9f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "QUICKSTART.md",
+          "size": 3899,
+          "sha256": "6b2da3cde3b536831ab44b1255a35026d58ba33319d998259f1802f4f18b8025",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 6413,
+          "sha256": "aea8da8bacbe342f64893dd33d8810f14dac402771816e9cffede68b3feead70",
+          "kind": "snapshot"
+        },
+        {
+          "path": "SHA256SUMS",
+          "size": 1769,
+          "sha256": "c0ebc6cf6a8070bd222dab0f005cf0f42d80d136fdfd100325a4f2084b8161c7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 8617,
+          "sha256": "e576baabefb3c1def8fa755ae60ca0eb993472d09d20f798e69b120e461be63e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_lemondecider.py",
+          "size": 2647,
+          "sha256": "a60949fab359c5585f04fefff1a18500c604a8545426b22d43a483800348eace",
+          "kind": "snapshot"
+        },
+        {
+          "path": "decision_config.json",
+          "size": 310,
+          "sha256": "dc279963121402d01c48ff8be230dc673deef683e7e603f81bd758641bad332c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "decision_runtime.py",
+          "size": 7676,
+          "sha256": "a762f22d571a8a584116e06d9cb4236da4d13d142498e6c5d5591d8dc37fd6e0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "example.json",
+          "size": 601,
+          "sha256": "e51ac8eb518f75ad85cb9c2fd52b86dc109b8f8bc0af43df8cc6e65492c89866",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "size": 4973336472,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "size": 4106591800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.py",
+          "size": 2866,
+          "sha256": "4fa9c3f46d01037e96254758157a8a65af90eb27c94acb9b340fa82da6348d35",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 68426,
+          "sha256": "36d3602491b49476adb37e188abe44d6ba161dc03970023683cfb4d9ff4d3dde",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_lemondecider.py",
+          "size": 5523,
+          "sha256": "aab77a819b29a5e91284001749596be6a18c440a20f0221bbac83cf66dbc1873",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 1189,
+          "sha256": "990d8466b2d193797665e4d84d30b8c25cba64a30a0c37b91e60f1b620db422e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 88,
+          "sha256": "814dfd792760b479cf0f2c576b0414da1de18a725603d4b93fe78f2e26f60e4e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989492,
+          "sha256": "6f32ce20dc35f57a7f9ad1eac03525bd7d30f9df8cea6507e958279cc3657706",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1164,
+          "sha256": "7488550a894dcf741616126e322ea31d66cf9457b59ec5825f4c7efdced421f8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "verify.py",
+          "size": 1469,
+          "sha256": "bcce5185620c3c2ed9d1953e8966d93e8be07d2e2135b03e769287e16d749f6a",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 9100053748,
+      "weight_bytes": 9079928272,
+      "snapshot_dir": "snapshots/inclusionAI/LemonDecider-4B-preview/bf2848bcf69eb63ff9eaa482434f476073f1b553/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

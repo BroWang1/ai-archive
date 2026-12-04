@@ -1,0 +1,17 @@
+{
+  "format": "lemonjev-text-v1",
+  "model_id": "lemonjev-4b-decision-20261202-v1",
+  "modalities": [
+    "text"
+  ],
+  "types": [
+    "choice",
+    "noul",
+    "score"
+  ],
+  "decision_protocol": "autojev-v1",
+  "readout": "last_token",
+  "temperature": 1.0,
+  "max_input_length": 8192,
+  "max_options": 255
+}

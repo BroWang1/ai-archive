@@ -1,0 +1,138 @@
+{
+  "repo_id": "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "d43c03e6aa2ad97b182c0688b731c5c00659b829",
+      "captured_at": "2026-12-04T06:49:00Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"b2f-a0bOlu1Snylw6+vSrcQAPnP9pVc\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE_Tencent_HY",
+        "sha256": "421448e012c42b16e0f2bf8b26b77bc393380f45574c3813d6324f9d427e1c1b",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1626,
+          "sha256": "1ebf2d0bc12cdbd26a0fd8db3cae0c5b042f0d6f5864d1b61e44c98a02c3cf0d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 12171,
+          "sha256": "f9793b3206ad54f64087e638abc9b5a50018288111c3a7fd2445ecc63c50ba1a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_Tencent_HY",
+          "size": 16089,
+          "sha256": "421448e012c42b16e0f2bf8b26b77bc393380f45574c3813d6324f9d427e1c1b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "NOTICE",
+          "size": 201,
+          "sha256": "a85b661444dd5334a33daeffc08372657bda29346a65ae7e5f9917ba40c44aad",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 7627,
+          "sha256": "4a2e55e2c4a704f86c7bc31eefb4ea1036764c22ad28b7e46d3a7fdba980bb7e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/architecture.png",
+          "size": 130079,
+          "sha256": "9a893c17c55b5f375896a2c5dfd5adc443f4fe12455e626aa13852e85d108b4a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "checkpoint_step_20000.safetensors",
+          "size": 13548057698,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "cognition_sys1_processor/chat_template.jinja",
+          "size": 6512,
+          "sha256": "c1bb404124c4b5b7ac4f4a6b6d2a5e8f3116d57aded58b9b38406384f1bafbfc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cognition_sys1_processor/processor_config.json",
+          "size": 1335,
+          "sha256": "473560e3b3512ef9588cf3e2275caed3efe15dc8e058d520a3c07b52c6e0dc48",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cognition_sys1_processor/tokenizer.json",
+          "size": 9529846,
+          "sha256": "1ac285056de1f8bbc1145fac3078be7867c79d83a521c387335603da98244ed9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cognition_sys1_processor/tokenizer_config.json",
+          "size": 1012,
+          "sha256": "4ea2aeae62d2761de6b4369efa855b926a5d38313043e55eb6e8b033e72f6dc2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.yaml",
+          "size": 4721,
+          "sha256": "fa2001400f4b5f3e5cd637bc77c894ec7c9f3cc0feae05eaed06af48e7dbdca4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2625,
+          "sha256": "b5d6136e596a5025cf686ad5f6fd500c1da05992f4fe0f013530f390c236d111",
+          "kind": "snapshot"
+        },
+        {
+          "path": "normalization_stats.safetensors",
+          "size": 888,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "replay.mp4",
+          "size": 53104006,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        }
+      ],
+      "total_bytes": 13610876436,
+      "weight_bytes": 13548058586,
+      "snapshot_dir": "snapshots/tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin/d43c03e6aa2ad97b182c0688b731c5c00659b829/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}
