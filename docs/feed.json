@@ -6,280 +6,280 @@
  "description": "Captures, mirrors, takedown alerts and radar signals for open-weight AI models",
  "items": [
   {
-   "id": "2026-12-02T00:10:24Z-889573840",
+   "id": "2026-12-02T00:10:24Z-3863682588",
    "title": "Captured tencent/WeMM-Ecom-0.8B-FP8 \u2014 1 GB manifested, license: unclassified",
    "date_published": "2026-12-02T00:10:24Z",
    "url": "https://huggingface.co/tencent/WeMM-Ecom-0.8B-FP8",
    "content_text": "Captured tencent/WeMM-Ecom-0.8B-FP8 \u2014 1 GB manifested, license: unclassified"
   },
   {
-   "id": "2026-12-02T00:00:19Z-3969967582",
+   "id": "2026-12-02T00:00:19Z-1716632378",
    "title": "Captured tencent/WeMM-Ecom-0.8B-GPTQ \u2014 1 GB manifested, license: unclassified",
    "date_published": "2026-12-02T00:00:19Z",
    "url": "https://huggingface.co/tencent/WeMM-Ecom-0.8B-GPTQ",
    "content_text": "Captured tencent/WeMM-Ecom-0.8B-GPTQ \u2014 1 GB manifested, license: unclassified"
   },
   {
-   "id": "2026-12-02T00:00:17Z-2537150829",
+   "id": "2026-12-02T00:00:17Z-948516728",
    "title": "Captured tencent/WeMM-Ecom-0.8B-GGUF \u2014 1 GB manifested, license: unclassified",
    "date_published": "2026-12-02T00:00:17Z",
    "url": "https://huggingface.co/tencent/WeMM-Ecom-0.8B-GGUF",
    "content_text": "Captured tencent/WeMM-Ecom-0.8B-GGUF \u2014 1 GB manifested, license: unclassified"
   },
   {
-   "id": "2026-12-01T07:36:57Z-3796683129",
+   "id": "2026-12-01T07:36:57Z-3735161548",
    "title": "Tencent published the Hy-MT3 translation family in 1.8B, 7B, and 30B-A3B sizes, with GGUF and FP8 builds for each, plus MLX versions of WePocketModel1.0 at 2B and 4B. inclusionAI added ZwZ2-27B-Qwen3.8 and a GGUF build of it, alongside Ling-3.1-flash and DeepSeek-V4.1-Flash singprobe variants. A HN front-page post (195 points) discusses \"NariQ: BF16-level Qwen3.8-27B in a 10 GB file.\"",
    "date_published": "2026-12-01T07:36:57Z",
    "url": "https://github.com/BroWang1/ai-archive/issues",
    "content_text": "Tencent published the Hy-MT3 translation family in 1.8B, 7B, and 30B-A3B sizes, with GGUF and FP8 builds for each, plus MLX versions of WePocketModel1.0 at 2B and 4B. inclusionAI added ZwZ2-27B-Qwen3.8 and a GGUF build of it, alongside Ling-3.1-flash and DeepSeek-V4.1-Flash singprobe variants. A HN front-page post (195 points) discusses \"NariQ: BF16-level Qwen3.8-27B in a 10 GB file.\""
   },
   {
-   "id": "2026-11-30T20:31:16Z-3952998064",
+   "id": "2026-11-30T20:31:16Z-3201163859",
    "title": "New paper mentioning DeepSeek: ProofVMM: A Maturity Model for Auditing Lean Proofs",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37742",
    "content_text": "New paper mentioning DeepSeek: ProofVMM: A Maturity Model for Auditing Lean Proofs"
   },
   {
-   "id": "2026-11-30T20:31:16Z-106969489",
+   "id": "2026-11-30T20:31:16Z-518134801",
    "title": "New paper mentioning DeepSeek: AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37610",
    "content_text": "New paper mentioning DeepSeek: AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?"
   },
   {
-   "id": "2026-11-30T20:31:16Z-3827781118",
+   "id": "2026-11-30T20:31:16Z-1490834042",
    "title": "New paper mentioning DeepSeek: Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.36974",
    "content_text": "New paper mentioning DeepSeek: Lightweight Tool Probing: Showing LLM Agents What Their Tools Return"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2777310535",
+   "id": "2026-11-30T20:31:16Z-1785080927",
    "title": "New paper mentioning DeepSeek: DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.36888",
    "content_text": "New paper mentioning DeepSeek: DSArena: Evaluating LLMs as Data Science Agents through Human Preferences"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2169674211",
+   "id": "2026-11-30T20:31:16Z-1153514329",
    "title": "New paper mentioning DeepSeek: How Good Are Coding Agents at Automatic Algorithm Design?",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.36339",
    "content_text": "New paper mentioning DeepSeek: How Good Are Coding Agents at Automatic Algorithm Design?"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2128767164",
+   "id": "2026-11-30T20:31:16Z-2769497673",
    "title": "New paper mentioning Qwen: MatExtractBench: An Entity-Conditioned Document-Level Parameter Extraction Benchmark for Materials Science Literature",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37366",
    "content_text": "New paper mentioning Qwen: MatExtractBench: An Entity-Conditioned Document-Level Parameter Extraction Benchmark for Materials Science Literature"
   },
   {
-   "id": "2026-11-30T20:31:16Z-3791291583",
+   "id": "2026-11-30T20:31:16Z-4136136268",
    "title": "New paper mentioning Qwen: Linguistic Features of Local Geometry in Language Models",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37257",
    "content_text": "New paper mentioning Qwen: Linguistic Features of Local Geometry in Language Models"
   },
   {
-   "id": "2026-11-30T20:31:16Z-3580272052",
+   "id": "2026-11-30T20:31:16Z-3509485391",
    "title": "New paper mentioning Qwen: EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37129",
    "content_text": "New paper mentioning Qwen: EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization"
   },
   {
-   "id": "2026-11-30T20:31:16Z-690578472",
+   "id": "2026-11-30T20:31:16Z-3283120163",
    "title": "New paper mentioning Qwen: Fake-X-RayVerse: Detecting Subtle Anomalies and Fine-Grained Deepfakes in Medical Radiographs",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37000",
    "content_text": "New paper mentioning Qwen: Fake-X-RayVerse: Detecting Subtle Anomalies and Fine-Grained Deepfakes in Medical Radiographs"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2711094211",
+   "id": "2026-11-30T20:31:16Z-3254756185",
    "title": "New paper mentioning Qwen: Beyond Majority Vote: Judge-Guided Test-Time Reinforcement Learning for Vision-Language Models",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.36766",
    "content_text": "New paper mentioning Qwen: Beyond Majority Vote: Judge-Guided Test-Time Reinforcement Learning for Vision-Language Models"
   },
   {
-   "id": "2026-11-30T20:31:16Z-1433166573",
+   "id": "2026-11-30T20:31:16Z-3756153782",
    "title": "HN front-page (67 pts): Tech Lost Its Dream Job Status",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50702056",
    "content_text": "HN front-page (67 pts): Tech Lost Its Dream Job Status"
   },
   {
-   "id": "2026-11-30T20:31:16Z-3114156552",
+   "id": "2026-11-30T20:31:16Z-347010805",
    "title": "HN front-page (190 pts): Kimi for Science: More scientific ideas, made possible",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50665920",
    "content_text": "HN front-page (190 pts): Kimi for Science: More scientific ideas, made possible"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2329462233",
+   "id": "2026-11-30T20:31:16Z-4254340327",
    "title": "New paper mentioning GLM-: Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.35941",
    "content_text": "New paper mentioning GLM-: Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search"
   },
   {
-   "id": "2026-11-30T20:31:16Z-1508602754",
+   "id": "2026-11-30T20:31:16Z-950864813",
    "title": "New paper mentioning GLM-: Alphabet-Sequence Analogical Reasoning Across Large Language Models",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.35158",
    "content_text": "New paper mentioning GLM-: Alphabet-Sequence Analogical Reasoning Across Large Language Models"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2563548878",
+   "id": "2026-11-30T20:31:16Z-2182385242",
    "title": "HN front-page (94 pts): DoorDash reduced LLM search costs by 98% without losing accuracy",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50703563",
    "content_text": "HN front-page (94 pts): DoorDash reduced LLM search costs by 98% without losing accuracy"
   },
   {
-   "id": "2026-11-30T20:31:16Z-764581119",
+   "id": "2026-11-30T20:31:16Z-319573794",
    "title": "HN front-page (79 pts): Valve's Proton 11.0-3 Brings 15 More Games to Linux",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50699328",
    "content_text": "HN front-page (79 pts): Valve's Proton 11.0-3 Brings 15 More Games to Linux"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2570903032",
+   "id": "2026-11-30T20:31:16Z-3944929954",
    "title": "HN front-page (421 pts): I built an LLM where Gemini 4 wrote the initial weights as code",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50699217",
    "content_text": "HN front-page (421 pts): I built an LLM where Gemini 4 wrote the initial weights as code"
   },
   {
-   "id": "2026-11-30T20:31:16Z-1505863752",
+   "id": "2026-11-30T20:31:16Z-4215297882",
    "title": "HN front-page (52 pts): Google CEO promises to review Gemini-related Google account bans",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50695970",
    "content_text": "HN front-page (52 pts): Google CEO promises to review Gemini-related Google account bans"
   },
   {
-   "id": "2026-11-30T20:31:16Z-3038002240",
+   "id": "2026-11-30T20:31:16Z-1335949836",
    "title": "HN front-page (271 pts): Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50694304",
    "content_text": "HN front-page (271 pts): Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4"
   },
   {
-   "id": "2026-11-30T20:31:16Z-465548448",
+   "id": "2026-11-30T20:31:16Z-149889743",
    "title": "New paper mentioning MiniMax: Local stochastic gradient descent for nonparametric estimation of time-varying parameters",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37731",
    "content_text": "New paper mentioning MiniMax: Local stochastic gradient descent for nonparametric estimation of time-varying parameters"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2389750336",
+   "id": "2026-11-30T20:31:16Z-1902607667",
    "title": "New paper mentioning MiniMax: Minimax rates for estimating optimal transport distances with vanishing separation",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37713",
    "content_text": "New paper mentioning MiniMax: Minimax rates for estimating optimal transport distances with vanishing separation"
   },
   {
-   "id": "2026-11-30T20:31:16Z-1306867130",
+   "id": "2026-11-30T20:31:16Z-2895565388",
    "title": "New paper mentioning MiniMax: SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37711",
    "content_text": "New paper mentioning MiniMax: SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation"
   },
   {
-   "id": "2026-11-30T20:31:16Z-1562398440",
+   "id": "2026-11-30T20:31:16Z-1976081095",
    "title": "New paper mentioning MiniMax: A Sharp Threshold for Exact Label Recovery in Incomplete Binary Latent Class Models",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37683",
    "content_text": "New paper mentioning MiniMax: A Sharp Threshold for Exact Label Recovery in Incomplete Binary Latent Class Models"
   },
   {
-   "id": "2026-11-30T20:31:16Z-1664726688",
+   "id": "2026-11-30T20:31:16Z-3028508403",
    "title": "New paper mentioning MiniMax: Policy Learning via Active Preference Collection with Applications to AI Prompt Routing",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "http://arxiv.org/abs/2611.37600",
    "content_text": "New paper mentioning MiniMax: Policy Learning via Active Preference Collection with Applications to AI Prompt Routing"
   },
   {
-   "id": "2026-11-30T20:31:16Z-3384256154",
+   "id": "2026-11-30T20:31:16Z-1763572428",
    "title": "HN front-page (129 pts): Show HN: Olumino, a Markdown notes and spaced repetition app",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50651099",
    "content_text": "HN front-page (129 pts): Show HN: Olumino, a Markdown notes and spaced repetition app"
   },
   {
-   "id": "2026-11-30T20:31:16Z-2473610921",
+   "id": "2026-11-30T20:31:16Z-3924733246",
    "title": "HN front-page (154 pts): Show HN: Archive95, an independent archive of the early web",
    "date_published": "2026-11-30T20:31:16Z",
    "url": "https://news.ycombinator.com/item?id=50682132",
    "content_text": "HN front-page (154 pts): Show HN: Archive95, an independent archive of the early web"
   },
   {
-   "id": "2026-11-30T20:31:05Z-2463284213",
+   "id": "2026-11-30T20:31:05Z-1697294785",
    "title": "Trending outside tracked labs: kandinskylab/Kandinsky-ImageSR-2.0 (2,958 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
    "content_text": "Trending outside tracked labs: kandinskylab/Kandinsky-ImageSR-2.0 (2,958 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-2774384365",
+   "id": "2026-11-30T20:31:05Z-1434424063",
    "title": "Trending outside tracked labs: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (171,591 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
    "content_text": "Trending outside tracked labs: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (171,591 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-3325173175",
+   "id": "2026-11-30T20:31:05Z-3290890344",
    "title": "Trending outside tracked labs: nvidia/Nemotron-Labs-Image-30B-A3B (2,688 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
    "content_text": "Trending outside tracked labs: nvidia/Nemotron-Labs-Image-30B-A3B (2,688 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-912943176",
+   "id": "2026-11-30T20:31:05Z-1764804890",
    "title": "Trending outside tracked labs: llamaindex/OCRia-nano-1 (14,857 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
    "content_text": "Trending outside tracked labs: llamaindex/OCRia-nano-1 (14,857 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-317041836",
+   "id": "2026-11-30T20:31:05Z-967439803",
    "title": "Trending outside tracked labs: KRAFTON/Raon-1-mini (2,593 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
    "content_text": "Trending outside tracked labs: KRAFTON/Raon-1-mini (2,593 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-1619138055",
+   "id": "2026-11-30T20:31:05Z-3060974380",
    "title": "Trending outside tracked labs: XingChen-AGI/Xing4.1-Preview-NVFP4 (1,592 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4",
    "content_text": "Trending outside tracked labs: XingChen-AGI/Xing4.1-Preview-NVFP4 (1,592 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-4243011842",
+   "id": "2026-11-30T20:31:05Z-4084527493",
    "title": "Trending outside tracked labs: ai-sage/GigaChat4-708B-A41B (1,138 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
    "content_text": "Trending outside tracked labs: ai-sage/GigaChat4-708B-A41B (1,138 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-3774303526",
+   "id": "2026-11-30T20:31:05Z-229493747",
    "title": "Trending outside tracked labs: Aleph-Alpha/Kolibri-1.1 (2,697 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1",
    "content_text": "Trending outside tracked labs: Aleph-Alpha/Kolibri-1.1 (2,697 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-1356495232",
+   "id": "2026-11-30T20:31:05Z-3645737881",
    "title": "Trending outside tracked labs: llamaindex/OCRia-1 (22,326 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/llamaindex/OCRia-1",
    "content_text": "Trending outside tracked labs: llamaindex/OCRia-1 (22,326 downloads)"
   },
   {
-   "id": "2026-11-30T20:31:05Z-3308148681",
+   "id": "2026-11-30T20:31:05Z-908779603",
    "title": "Trending outside tracked labs: ai-sage/GigaChat4-37B-A4B (1,314 downloads)",
    "date_published": "2026-11-30T20:31:05Z",
    "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
