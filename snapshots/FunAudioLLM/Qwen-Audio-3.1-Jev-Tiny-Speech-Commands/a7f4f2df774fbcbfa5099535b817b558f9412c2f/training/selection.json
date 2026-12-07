@@ -1,0 +1,15 @@
+{
+  "best_epoch": 3,
+  "final_epoch": 3,
+  "selection": "lowest validation loss as recorded by FunASR",
+  "best_sha256": "195c491b1e4b2d244275f4cbf189abb87e4ab505721b6bf04cccf5f2c83a2f7b",
+  "val_loss_step_or_epoch": {
+    "model.pt.ep1": 0.3992200606834899,
+    "model.pt.ep2": 0.3638218376540105,
+    "model.pt.ep3": 0.35272268692303516
+  },
+  "val_acc_step_or_epoch": {},
+  "saved_ckpts": {
+    "model.pt.ep3": 0.35272268692303516
+  }
+}

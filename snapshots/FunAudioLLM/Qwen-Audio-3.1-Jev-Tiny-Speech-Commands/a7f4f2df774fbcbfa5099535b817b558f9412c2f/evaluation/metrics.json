@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.9020449897750511,
+  "macro_f1": 0.8920764238587542,
+  "macro_f1_classes": [
+    "down",
+    "go",
+    "left",
+    "no",
+    "off",
+    "on",
+    "right",
+    "silence",
+    "stop",
+    "unknown",
+    "up",
+    "yes"
+  ],
+  "gold_class_counts": {
+    "silence": 408,
+    "unknown": 408,
+    "down": 406,
+    "go": 402,
+    "left": 412,
+    "no": 405,
+    "off": 402,
+    "on": 396,
+    "right": 396,
+    "stop": 411,
+    "up": 425,
+    "yes": 419
+  },
+  "records": 4890,
+  "decisions": 4890,
+  "primitive": "choice",
+  "streaming": false,
+  "units": "fractions; normalized Score errors in [0,1]",
+  "status": "EVALUATED",
+  "data_sha256": "a854ba9818d68487552938f8ba3d9c78900a760a70e68de7e73961804e3bf25c",
+  "predictions_sha256": "f4d5be1561707980bf70c3ec30cc4427033b6d19ed826ea1a03e690258525f75"
+}

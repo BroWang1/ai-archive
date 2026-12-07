@@ -1,0 +1,232 @@
+{
+  "count": 4890,
+  "original": {
+    "correct": 4046,
+    "count": 4890,
+    "accuracy": 0.8274028629856851,
+    "macro_f1": 0.7850163240302932,
+    "named_correct": 3897,
+    "named_count": 4074,
+    "false_named": {
+      "silence": 265,
+      "unknown": 389
+    },
+    "per_class": {
+      "down": {
+        "n": 406,
+        "correct": 380,
+        "selected": 435,
+        "recall": 0.9359605911330049,
+        "f1": 0.9036860879904876
+      },
+      "go": {
+        "n": 402,
+        "correct": 395,
+        "selected": 527,
+        "recall": 0.9825870646766169,
+        "f1": 0.8503767491926802
+      },
+      "left": {
+        "n": 412,
+        "correct": 396,
+        "selected": 458,
+        "recall": 0.9611650485436893,
+        "f1": 0.9103448275862069
+      },
+      "no": {
+        "n": 405,
+        "correct": 387,
+        "selected": 489,
+        "recall": 0.9555555555555556,
+        "f1": 0.8657718120805369
+      },
+      "off": {
+        "n": 402,
+        "correct": 341,
+        "selected": 452,
+        "recall": 0.8482587064676617,
+        "f1": 0.7985948477751756
+      },
+      "on": {
+        "n": 396,
+        "correct": 390,
+        "selected": 446,
+        "recall": 0.9848484848484849,
+        "f1": 0.9263657957244655
+      },
+      "right": {
+        "n": 396,
+        "correct": 385,
+        "selected": 414,
+        "recall": 0.9722222222222222,
+        "f1": 0.9506172839506173
+      },
+      "stop": {
+        "n": 411,
+        "correct": 405,
+        "selected": 449,
+        "recall": 0.9854014598540146,
+        "f1": 0.9418604651162791
+      },
+      "up": {
+        "n": 425,
+        "correct": 402,
+        "selected": 590,
+        "recall": 0.9458823529411765,
+        "f1": 0.7921182266009852
+      },
+      "yes": {
+        "n": 419,
+        "correct": 416,
+        "selected": 452,
+        "recall": 0.9928400954653938,
+        "f1": 0.9552238805970149
+      },
+      "silence": {
+        "n": 408,
+        "correct": 143,
+        "selected": 168,
+        "recall": 0.35049019607843135,
+        "f1": 0.4965277777777778
+      },
+      "unknown": {
+        "n": 408,
+        "correct": 6,
+        "selected": 10,
+        "recall": 0.014705882352941176,
+        "f1": 0.028708133971291867
+      }
+    },
+    "predictions_sha256": "87d642a076039e0b58a1bb98e8309979726ab73f756a8e1a2c0670959eadbe79"
+  },
+  "fine_tuned": {
+    "correct": 4411,
+    "count": 4890,
+    "accuracy": 0.9020449897750511,
+    "macro_f1": 0.8920764238587542,
+    "named_correct": 3900,
+    "named_count": 4074,
+    "false_named": {
+      "silence": 24,
+      "unknown": 188
+    },
+    "per_class": {
+      "down": {
+        "n": 406,
+        "correct": 380,
+        "selected": 406,
+        "recall": 0.9359605911330049,
+        "f1": 0.9359605911330049
+      },
+      "go": {
+        "n": 402,
+        "correct": 395,
+        "selected": 417,
+        "recall": 0.9825870646766169,
+        "f1": 0.9645909645909646
+      },
+      "left": {
+        "n": 412,
+        "correct": 398,
+        "selected": 428,
+        "recall": 0.9660194174757282,
+        "f1": 0.9476190476190476
+      },
+      "no": {
+        "n": 405,
+        "correct": 393,
+        "selected": 482,
+        "recall": 0.9703703703703703,
+        "f1": 0.8861330326944757
+      },
+      "off": {
+        "n": 402,
+        "correct": 351,
+        "selected": 371,
+        "recall": 0.8731343283582089,
+        "f1": 0.908150064683053
+      },
+      "on": {
+        "n": 396,
+        "correct": 382,
+        "selected": 398,
+        "recall": 0.9646464646464646,
+        "f1": 0.9622166246851386
+      },
+      "right": {
+        "n": 396,
+        "correct": 385,
+        "selected": 392,
+        "recall": 0.9722222222222222,
+        "f1": 0.9771573604060914
+      },
+      "stop": {
+        "n": 411,
+        "correct": 404,
+        "selected": 404,
+        "recall": 0.9829683698296837,
+        "f1": 0.9914110429447853
+      },
+      "up": {
+        "n": 425,
+        "correct": 398,
+        "selected": 477,
+        "recall": 0.9364705882352942,
+        "f1": 0.8824833702882483
+      },
+      "yes": {
+        "n": 419,
+        "correct": 414,
+        "selected": 421,
+        "recall": 0.9880668257756563,
+        "f1": 0.9857142857142858
+      },
+      "silence": {
+        "n": 408,
+        "correct": 384,
+        "selected": 524,
+        "recall": 0.9411764705882353,
+        "f1": 0.8240343347639485
+      },
+      "unknown": {
+        "n": 408,
+        "correct": 127,
+        "selected": 170,
+        "recall": 0.3112745098039216,
+        "f1": 0.43944636678200694
+      }
+    },
+    "predictions_sha256": "f4d5be1561707980bf70c3ec30cc4427033b6d19ed826ea1a03e690258525f75"
+  },
+  "paired_by_reference": {
+    "all": {
+      "both_wrong": 454,
+      "corrected": 390,
+      "both_correct": 4021,
+      "regressed": 25
+    },
+    "named": {
+      "both_correct": 3872,
+      "both_wrong": 149,
+      "corrected": 28,
+      "regressed": 25
+    },
+    "silence": {
+      "both_wrong": 24,
+      "corrected": 241,
+      "both_correct": 143
+    },
+    "unknown": {
+      "corrected": 121,
+      "both_wrong": 281,
+      "both_correct": 6
+    }
+  },
+  "gold_manifest_sha256": "a854ba9818d68487552938f8ba3d9c78900a760a70e68de7e73961804e3bf25c",
+  "prediction_ids": "paths within speech_commands_test_set_v0.02.tar.gz, sorted in the table",
+  "descriptive_exact_mcnemar": {
+    "two_sided_p": 2.2000565319707242e-85,
+    "unit": "official test file path",
+    "note": "Some test paths have the same waveform or speaker. This comparison describes the dedicated test archive."
+  }
+}

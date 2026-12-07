@@ -1,0 +1,210 @@
+{
+  "repo_id": "FunAudioLLM/Search-ASR",
+  "canonical_org": "FunAudioLLM",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "dec595b122d4031ca83e5562eafc9a3e917ffecf",
+      "captured_at": "2026-12-07T21:00:53Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/Search-ASR?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"3223-4/fHNOq6N1BNBgIMvr+MrVrzRhs\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1742,
+          "sha256": "ab84a6fe22a0f37d0efe4c63c2fcf794b06a1fa1190233b6ada8a6c745a6fafa",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 2921,
+          "sha256": "2bd690dd848f234f7399c185cb85368eb20c2c3913af58069844823bccfa0c64",
+          "kind": "snapshot"
+        },
+        {
+          "path": "args.json",
+          "size": 735,
+          "sha256": "45138ff804976ae6763dc0cd29362c9361bbe36344f280fafdcda2145a43b6df",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/figure1.png",
+          "size": 677904,
+          "sha256": "dd82b06edc1459b1d50c8ecf6b46906dc34713b513ac0f00532624d17a35e51e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/table1.png",
+          "size": 315252,
+          "sha256": "098798d3b5bbba99207aba72f9401b9c40f7bcacb99c17618b37d5f2e57d57d9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/trajectory-demo.gif",
+          "size": 271251,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 6519,
+          "sha256": "45777d2e798aae1d1ce6844e69edcb23fc0c710009554711c78efab9044da2c8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 11733,
+          "sha256": "85495d9feaad507e79fa62c0238c1ed575853fd877c1c88dbff01174c712b97f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00013.safetensors",
+          "size": 4997903800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00013.safetensors",
+          "size": 4997754192,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00013.safetensors",
+          "size": 4997754192,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00013.safetensors",
+          "size": 4997755616,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00013.safetensors",
+          "size": 4997755768,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00013.safetensors",
+          "size": 4997755768,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00013.safetensors",
+          "size": 4997755768,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00013.safetensors",
+          "size": 4997755768,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00013.safetensors",
+          "size": 4997755776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00013.safetensors",
+          "size": 4997755776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00013.safetensors",
+          "size": 4997755776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00013.safetensors",
+          "size": 4997755776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00013.safetensors",
+          "size": 3467785392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 1928753,
+          "sha256": "f0943e792bba42a6ee77b55c7a7cbe5a47a5926b926cfb442418aa1451e3893f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 603,
+          "sha256": "b10e27fd4542cf89ec7145942b87f3e65408d4e9f9d031a29acdd293c15fb3fc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 2356,
+          "sha256": "c72bd6e0a91b84eea5af48fee17b63a8e7f4a37fd5b8293dd5c32710cb1b98ad",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 11424262,
+          "sha256": "a7d41145c408f3062e824f965be1c29854cd809e111cdf8170aa8b0bcd5d1fab",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1002,
+          "sha256": "76018e5aa3ffaa524828341ef5168323de0c02bede65fbf76e0eaaf35818fc3b",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 63455655758,
+      "weight_bytes": 63440999368,
+      "snapshot_dir": "snapshots/FunAudioLLM/Search-ASR/dec595b122d4031ca83e5562eafc9a3e917ffecf/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

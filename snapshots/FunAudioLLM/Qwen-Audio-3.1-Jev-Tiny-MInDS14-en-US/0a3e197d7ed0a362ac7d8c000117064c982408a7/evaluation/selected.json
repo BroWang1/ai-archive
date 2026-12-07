@@ -1,0 +1,17 @@
+{
+  "epoch": 3,
+  "losses": {
+    "model.pt.ep1": 0.5748147610750285,
+    "model.pt.ep2": 0.5185615038811313,
+    "model.pt.ep3": 0.4876759316525366
+  },
+  "state_sha256": "1955f28b6c0d78cffbf4beb082fe0877a4f9ac7b0baff581827a73055cd729d6",
+  "state_keys": [
+    "jev.jev_decision_head.choice.weight",
+    "jev.jev_decision_head.choice.bias",
+    "jev.jev_decision_head.noul.weight",
+    "jev.jev_decision_head.noul.bias",
+    "jev.jev_decision_head.score.weight",
+    "jev.jev_decision_head.score.bias"
+  ]
+}

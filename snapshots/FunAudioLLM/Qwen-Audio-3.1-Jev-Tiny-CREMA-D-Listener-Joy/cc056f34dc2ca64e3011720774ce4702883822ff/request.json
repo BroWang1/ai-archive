@@ -1,0 +1,15 @@
+{
+  "task": "noul",
+  "question_id": "listener_vote",
+  "question": "Would a listener hearing only audio_0 describe the delivery as happy?",
+  "criteria": [
+    0,
+    1
+  ],
+  "audio_roles": [
+    "input"
+  ],
+  "audio": [
+    "recording.wav"
+  ]
+}

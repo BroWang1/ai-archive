@@ -1,0 +1,90 @@
+{
+  "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy",
+  "canonical_org": "FunAudioLLM",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "cc056f34dc2ca64e3011720774ce4702883822ff",
+      "captured_at": "2026-12-07T21:00:34Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"730-liHTyr6qGd/TT4TT4QkDPdSV5KU\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "cc-by-nc-sa-4.0",
+        "file": "LICENSE",
+        "sha256": "89de2c42e1c563c30c86966d6dd3d22b53472e7d47e005e6f0739156496e7de2",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('cc-by-nc-sa-4.0') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1694,
+          "sha256": "89de2c42e1c563c30c86966d6dd3d22b53472e7d47e005e6f0739156496e7de2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 9741,
+          "sha256": "c28def7ee80a985f1ecf2a7ddb47b4eed5ac9c33baa321d39655d8114b0e4561",
+          "kind": "snapshot"
+        },
+        {
+          "path": "decision-head.json",
+          "size": 232,
+          "sha256": "ea362f122cf5ef07d429011241627406fec928f3c172093ce58cb7488025f8af",
+          "kind": "snapshot"
+        },
+        {
+          "path": "noul-head.safetensors",
+          "size": 2234,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "request.json",
+          "size": 250,
+          "sha256": "319af2320926aee7907d9170661170a74d66c79afeee84d55263522e8b7341c2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "score_joy.py",
+          "size": 3623,
+          "sha256": "0eef8f3ef33189b04aea4f02d5168042ad3bbc21d8107e223cffd1e3c9e72812",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 19293,
+      "weight_bytes": 2234,
+      "snapshot_dir": "snapshots/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy/cc056f34dc2ca64e3011720774ce4702883822ff/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

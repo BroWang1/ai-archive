@@ -1,0 +1,66 @@
+{
+  "HF_EXPORT_COMPLETE.json": {
+    "git_sha1": "a49bf3e08782d64e360856923b053f4d99563c3a",
+    "size": 2651
+  },
+  "LICENSE": {
+    "git_sha1": "4b97944f5c3029cb030c8e68248a4dc7aba5db5b",
+    "size": 544
+  },
+  "LICENSE_CODE.txt": {
+    "git_sha1": "946b2615c6d9c3917a8a18d9a5d6830cf63c1874",
+    "size": 1084
+  },
+  "LICENSE_MEGATRON.txt": {
+    "git_sha1": "b4193aff5025430b3352e6c601777be0e7565d6b",
+    "size": 14845
+  },
+  "THIRD_PARTY_NOTICES.md": {
+    "git_sha1": "5b5e0e252bfe96177b61af0d86a2967c8aabf189",
+    "size": 1049
+  },
+  "audio_jev.py": {
+    "git_sha1": "1b31828573424f0477167272d248458686f477d9",
+    "size": 8436
+  },
+  "config.json": {
+    "git_sha1": "d74bb9c39f04d38ab1678a690bd5c5ba87e8ca27",
+    "size": 2771
+  },
+  "configuration_jev.py": {
+    "git_sha1": "7a2534ed1a88a28b62159b7b937c640172d782b9",
+    "size": 3592
+  },
+  "mel_filters.npz": {
+    "sha256": "7450ae70723a5ef9d341e3cee628c7cb0177f36ce42c44b7ed2bf3325f0f6d4c",
+    "size": 4271
+  },
+  "merges.txt": {
+    "git_sha1": "a494e019ca1502219fd0128658b979e5f05ae8e8",
+    "size": 3353259
+  },
+  "model.safetensors.index.json": {
+    "git_sha1": "260d744342c6ed396a02ddb161cde0b03695b457",
+    "size": 31690
+  },
+  "modeling_jev.py": {
+    "git_sha1": "4269c7d185abcc0d05cf5a6381bcf1cbb6683ae0",
+    "size": 8161
+  },
+  "part-00001.safetensors": {
+    "sha256": "72fbe9eac8c61e70bbb814a6cce835de8ce0e4f0a2b98d03f414bd2166f17560",
+    "size": 1853884046
+  },
+  "tokenizer.json": {
+    "sha256": "d9f50ddc4e4b0dc458598306ceb6964dd005183bfefdb8ebdae58564267b84a0",
+    "size": 19987627
+  },
+  "tokenizer_config.json": {
+    "git_sha1": "6d6e47c04ba97362732cc21e6d1135096b0c9c5c",
+    "size": 15178
+  },
+  "vocab.json": {
+    "git_sha1": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176",
+    "size": 6722759
+  }
+}

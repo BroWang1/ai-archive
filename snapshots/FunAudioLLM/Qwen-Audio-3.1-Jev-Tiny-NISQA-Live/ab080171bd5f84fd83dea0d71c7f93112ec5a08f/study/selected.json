@@ -1,0 +1,16 @@
+{
+  "epoch": 1,
+  "validation_loss_by_epoch": {
+    "model.pt.ep1": 0.903792312387377,
+    "model.pt.ep2": 0.9182654873747379,
+    "model.pt.ep3": 0.9060311214160174
+  },
+  "learned_tensors": [
+    "jev.jev_decision_head.choice.weight",
+    "jev.jev_decision_head.choice.bias",
+    "jev.jev_decision_head.noul.weight",
+    "jev.jev_decision_head.noul.bias",
+    "jev.jev_decision_head.score.weight",
+    "jev.jev_decision_head.score.bias"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_v0.02.tar.gz",
+      "sha256": "af14739ee7dc311471de98f5f9d2c9191b18aedfe957f4a6ff791c709868ff58"
+    },
+    {
+      "url": "https://storage.googleapis.com/download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz",
+      "sha256": "cc2a00c1147c2254e9be3fa0f779d8c17421dc349b86366567a8edfa9acd51df"
+    }
+  ],
+  "speech_license": "CC-BY-4.0",
+  "speech_attribution": "Pete Warden and the Speech Commands contributors",
+  "seed": 42,
+  "per_class": {
+    "train": 64,
+    "validation": 16
+  },
+  "request": {
+    "task": "choice",
+    "question_id": "speech_command",
+    "question": "Which command word is spoken? Choose silence if no speech is present, or unknown for a word outside the ten target commands.",
+    "criteria": {
+      "down": null,
+      "go": null,
+      "left": null,
+      "no": null,
+      "off": null,
+      "on": null,
+      "right": null,
+      "stop": null,
+      "up": null,
+      "yes": null,
+      "silence": null,
+      "unknown": null
+    }
+  },
+  "split_list_sha256": {
+    "validation_list.txt": "5747407275538b4056e823982f0db1fc993776ab532048196a19be701bdc87d2",
+    "testing_list.txt": "2d17c6b3faf63be43eda93cfeb0c747cfd79b7b236282039dbac65a2cb5f1df5"
+  },
+  "excluded_test_speakers": 250,
+  "official_validation_speakers": 256,
+  "pcm_identity": "SHA-256 of mono PCM16 samples padded with trailing zeros to 16000 frames",
+  "silence": "Script-generated white, low-pass, hum and band-pass noise with split-specific seeds. No recorded backgrounds are used. These synthetic backgrounds differ from the test distribution.",
+  "splits": {
+    "train": {
+      "rows": 768,
+      "manifest_sha256": "482a06a36a35ed615778ee61b6686cd2f337be96c1c6e173de8d7494709c3ea5",
+      "speakers": 538,
+      "unknown_words": {
+        "backward": 2,
+        "bed": 2,
+        "bird": 2,
+        "cat": 2,
+        "dog": 3,
+        "eight": 3,
+        "five": 3,
+        "follow": 2,
+        "forward": 3,
+        "four": 2,
+        "happy": 3,
+        "house": 2,
+        "learn": 3,
+        "marvin": 3,
+        "nine": 3,
+        "one": 2,
+        "seven": 3,
+        "sheila": 2,
+        "six": 3,
+        "three": 2,
+        "tree": 3,
+        "two": 3,
+        "visual": 2,
+        "wow": 3,
+        "zero": 3
+      }
+    },
+    "validation": {
+      "rows": 192,
+      "manifest_sha256": "4b6d8ea3a012089383df92ce95d1926b4f6f7b5c96fa701c2748f083b6d571f8",
+      "speakers": 105,
+      "unknown_words": {
+        "bed": 1,
+        "dog": 1,
+        "eight": 1,
+        "five": 1,
+        "follow": 1,
+        "forward": 1,
+        "four": 1,
+        "happy": 1,
+        "house": 1,
+        "marvin": 1,
+        "one": 1,
+        "seven": 1,
+        "sheila": 1,
+        "tree": 1,
+        "two": 1,
+        "visual": 1
+      }
+    }
+  }
+}

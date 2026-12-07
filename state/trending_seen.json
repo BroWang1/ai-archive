@@ -309,9 +309,28 @@
     "Ekam/Libra-TTS",
     "nokeepai/Inkling-2-Mini-Unbound-GGUF",
     "ibm-granite/granite-docling-v2-500m",
-    "Amazon-FMR/Ergo-dspark"
+    "Amazon-FMR/Ergo-dspark",
+    "unsloth/Qwen4-35B-A3B-GGUF",
+    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "black-forest-labs/flung-8b",
+    "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+    "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+    "strata-engine/Qwen4-35B-A3B-Strata",
+    "SC117/Qwen4-35B-A3B-abliterated-Strata",
+    "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+    "PaddlePaddle/PaddleOCR-VL-1.8",
+    "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+    "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+    "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+    "PramaLLC/BEN3",
+    "jesdga/Qwen4-35B-A3B-Basalt",
+    "RecursiveSI/flint-v1.1",
+    "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+    "HikariDawn/CodecOPSD-H3-Ref2VA",
+    "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF"
   ],
-  "last_run": "2026-12-04T06:50:07Z",
+  "last_run": "2026-12-07T21:00:57Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -1672,6 +1691,101 @@
       "id": "Amazon-FMR/Ergo-dspark",
       "at": "2026-12-04T06:50:07Z",
       "downloads": 1941
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 14430809
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 3389710
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 491350
+    },
+    {
+      "id": "black-forest-labs/flung-8b",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 2217
+    },
+    {
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 260664
+    },
+    {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 6679
+    },
+    {
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 831680
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 255666
+    },
+    {
+      "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 119254
+    },
+    {
+      "id": "PaddlePaddle/PaddleOCR-VL-1.8",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 29840
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 1578002
+    },
+    {
+      "id": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 413131
+    },
+    {
+      "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 5226
+    },
+    {
+      "id": "PramaLLC/BEN3",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 1517
+    },
+    {
+      "id": "jesdga/Qwen4-35B-A3B-Basalt",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 1956279
+    },
+    {
+      "id": "RecursiveSI/flint-v1.1",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 3290
+    },
+    {
+      "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 3217016
+    },
+    {
+      "id": "HikariDawn/CodecOPSD-H3-Ref2VA",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 14168
+    },
+    {
+      "id": "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+      "at": "2026-12-07T21:00:57Z",
+      "downloads": 2675
     }
   ]
 }

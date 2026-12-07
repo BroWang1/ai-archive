@@ -1,0 +1,44 @@
+{
+  "train_median": 2.2,
+  "affine_slope": 0.6707363144367131,
+  "affine_intercept": -0.5434150973665686,
+  "test": {
+    "original": {
+      "n": 232,
+      "mae": 1.7475762183243342,
+      "rmse": 1.9158023277390626,
+      "mean_signed_error": 1.722618859982306,
+      "file_spearman": 0.3275630904842926,
+      "condition_spearman": 0.5605389445250878
+    },
+    "constant": {
+      "n": 232,
+      "mae": 0.8908764367816092,
+      "rmse": 1.0928327434573022,
+      "mean_signed_error": -0.5593390804597699,
+      "file_spearman": null,
+      "condition_spearman": null
+    },
+    "affine": {
+      "n": 232,
+      "mae": 0.6591138577881032,
+      "rmse": 0.8620130912905353,
+      "mean_signed_error": -0.2949030523899374,
+      "file_spearman": 0.3275581187379376,
+      "condition_spearman": 0.5605389445250878
+    },
+    "tuned": {
+      "n": 232,
+      "mae": 0.4383273489852724,
+      "rmse": 0.5636681925140685,
+      "mean_signed_error": -0.06268488921266621,
+      "file_spearman": 0.7821274056645691,
+      "condition_spearman": 0.8640334690934401
+    }
+  },
+  "absolute_error_change": {
+    "closer": 213,
+    "further": 19,
+    "equal": 0
+  }
+}

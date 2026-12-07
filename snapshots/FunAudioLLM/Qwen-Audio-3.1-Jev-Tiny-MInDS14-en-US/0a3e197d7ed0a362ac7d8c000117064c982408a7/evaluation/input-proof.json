@@ -1,0 +1,24 @@
+{
+  "source_revision": "40ce77cb32a384e4d50a568e1ec39ac804019d33",
+  "shards": {
+    "en-US": "37004471dc896ce20771b3fdda0ee8fb33ec7a030fb4e2fd047c561ec0a1ee30",
+    "en-GB": "52c988dc66991be64109bb7043fd3acb8c00a7cfc1006670ee0b3906868a9b00",
+    "en-AU": "74476455327528992aa23a321ca3f1de3037c863a7d76b56e2a05df19cba4bab"
+  },
+  "counts": {
+    "train": {
+      "en-US": 397
+    },
+    "validation": {
+      "en-US": 83
+    },
+    "test": {
+      "en-US": 83,
+      "en-GB": 592,
+      "en-AU": 654
+    }
+  },
+  "unique_ids": 1809,
+  "unique_decoded_waveforms": 1809,
+  "split_index_sha256": "90872b11a689e0bb42d5eafcae0f6157fd25ebf396bde6222fef31c0c2bf490b"
+}

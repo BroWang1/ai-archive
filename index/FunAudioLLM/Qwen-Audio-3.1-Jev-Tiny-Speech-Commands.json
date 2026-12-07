@@ -1,0 +1,282 @@
+{
+  "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
+  "canonical_org": "FunAudioLLM",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "a7f4f2df774fbcbfa5099535b817b558f9412c2f",
+      "captured_at": "2026-12-07T21:00:41Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"3906-CqJBLCX9ZX7XJrWuYxvUhy79x1Y\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "cc-by-nc-sa-4.0",
+        "file": "training/source/LICENSE",
+        "sha256": "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('cc-by-nc-sa-4.0') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1696,
+          "sha256": "0d16d0910019f6cd511d931b126a926ff3530ee91e0a9092c05e59a31fe793d9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 544,
+          "sha256": "ab48a536b75a08119c983ae5401ebebb3b06557bc030193fcd5b46f31b4aa07c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_CODE.txt",
+          "size": 1084,
+          "sha256": "6b81cb28ec8c398f816beb5247d89befab53fbfd59998d2af9c11adec493797f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_MEGATRON.txt",
+          "size": 14845,
+          "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 14123,
+          "sha256": "db8ed800bd9f4e72b90f6f5757bc6eec3f8fcbb579612ceb8383cb89c907eedd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 1049,
+          "sha256": "0dd2f2d17a378d3d95bc9028d3c81b9bbbd3c8a7746f16d54ccde98c84a9b6a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "adapters/choice.safetensors",
+          "size": 131344,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "adapters/decision-head.json",
+          "size": 231,
+          "sha256": "1103e98928bd45e456411cb0eba32c0b92cf8864ac28d6d17bd6b1aa897e12e7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "audio_jev.py",
+          "size": 8436,
+          "sha256": "cbed8a1e811d20019c44f572d5fc3340cc152213f93fb99bd29c3da4be60fb3b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 5526,
+          "sha256": "43cdaebf1efaed724c52c5348917c942dee964f05b1bde3ae15b259f45cf8869",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_jev.py",
+          "size": 3592,
+          "sha256": "872151f48b25d943287e93eaff0d7f079a2b5372fb40dbaa10866175995bca5a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/by-clip.csv",
+          "size": 281900,
+          "sha256": "52d25e50dd5843be8fafedbd9cceb8bbe68cb4a72d935ca45b77cf0e518b8390",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/calibration.json",
+          "size": 11511,
+          "sha256": "0d3a79f9c7cc38f81deff935e48093c92de8b6eec89091b88500d007058e3f55",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/metrics.json",
+          "size": 817,
+          "sha256": "9d05914f3b347ce8f73a48236413c7ecf0c3c94164c8b9a341a8e7c0e033b6af",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/onnx/metrics.json",
+          "size": 11172,
+          "sha256": "011fd01c95a9a17efbf33b2efb115a63633dfef414ac723dca2ff627cb783412",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/onnx/original-two-threads.jsonl",
+          "size": 1916687,
+          "sha256": "160de0a5722db66b194c98a700f2400ac9eeebee662a3a7f22925c30049acadd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/onnx/paired-predictions.jsonl",
+          "size": 3867231,
+          "sha256": "2a42f9bd6f47ff13583e1f14f7b86071b9d522eebb8ccc1f0e1ab1d5354d7d23",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/paired.json",
+          "size": 5570,
+          "sha256": "363d58a56819e44a3088c0ec71cba4eed645e812a9b05e7c92950747a8b8569d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/predictions.jsonl",
+          "size": 2592788,
+          "sha256": "f4d5be1561707980bf70c3ec30cc4427033b6d19ed826ea1a03e690258525f75",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/predictions.run.json",
+          "size": 607,
+          "sha256": "fd0b4be147119a178ca3949f26e89da10c3b0d71fb90707cfb8e747fb228b5aa",
+          "kind": "snapshot"
+        },
+        {
+          "path": "feature_extraction_speech_command.py",
+          "size": 1671,
+          "sha256": "1359c573dd12f9a68953a1f2c71f096107da7f5e29668e03489a5ce5418201f1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "media/reliability.png",
+          "size": 139675,
+          "sha256": "b4d24103c138649981759c2406b4a558b50c10450e0382c27ad8ea15d3dae153",
+          "kind": "snapshot"
+        },
+        {
+          "path": "media/speech-command-review.mp4",
+          "size": 182066,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "mel_filters.npz",
+          "size": 4271,
+          "sha256": "7450ae70723a5ef9d341e3cee628c7cb0177f36ce42c44b7ed2bf3325f0f6d4c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 1853884046,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "modeling_jev.py",
+          "size": 10200,
+          "sha256": "db9b96ac06b3daa7e185f87c0ecb74334018ec58a40d6f63c817d1b84b2f0b8c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 291,
+          "sha256": "979d3375a792c1a5ac8c200daa5bb694c81987a7ba6cfc1bb2c63553f383ad71",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19987627,
+          "sha256": "d9f50ddc4e4b0dc458598306ceb6964dd005183bfefdb8ebdae58564267b84a0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 15178,
+          "sha256": "e0be9699be16540242c865ab88ce97b74627eb9112c1d257a14009133d204960",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/native-export.json",
+          "size": 1606,
+          "sha256": "a8a45d999c6a9d52e45d96c7a4fb423eb8d83349745c887351d14a3997e640ab",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/protocol.json",
+          "size": 2884,
+          "sha256": "611473ca054d4769e393f2e9f9e2bfd11860a714a115885a5fa66c2069eaf4ba",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/run-protocol.json",
+          "size": 2103,
+          "sha256": "9ba28af6656d785ead7c689f54dc2b809cf028b62aa9279ebfaeb5cc2357d9df",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/selection.json",
+          "size": 440,
+          "sha256": "3b9733a50a17d4a6172a7466752840be11fb9564d32e014f54926edfd9a8dd1c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/source/LICENSE",
+          "size": 18651,
+          "sha256": "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/source/README.md",
+          "size": 8093,
+          "sha256": "b415da1f2d880bcce33b2958fcba9bba46013c1bc5592fa4aaa85759d9308b6f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/train.jsonl",
+          "size": 637578,
+          "sha256": "482a06a36a35ed615778ee61b6686cd2f337be96c1c6e173de8d7494709c3ea5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "training/validation.jsonl",
+          "size": 160524,
+          "sha256": "4b6d8ea3a012089383df92ce95d1926b4f6f7b5c96fa701c2748f083b6d571f8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1894003675,
+      "weight_bytes": 1854015390,
+      "snapshot_dir": "snapshots/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands/a7f4f2df774fbcbfa5099535b817b558f9412c2f/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

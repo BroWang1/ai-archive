@@ -1,0 +1,10 @@
+{
+  "feature_extractor_type": "JevESC10FeatureExtractor",
+  "auto_map": {
+    "AutoFeatureExtractor": "feature_extraction_esc10.JevESC10FeatureExtractor"
+  },
+  "feature_size": 128,
+  "sampling_rate": 16000,
+  "padding_value": 0.0,
+  "return_attention_mask": true
+}

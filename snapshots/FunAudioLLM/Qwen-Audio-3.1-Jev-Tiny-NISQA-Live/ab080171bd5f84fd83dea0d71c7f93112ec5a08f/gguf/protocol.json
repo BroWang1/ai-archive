@@ -1,0 +1,117 @@
+{
+  "source_weights": {
+    "repo": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+    "revision": "63057b786f90c0faf5a98ffaa285e05c9bb76a5d"
+  },
+  "original_community_gguf": {
+    "repo": "audio-cpp/Audio-Decision",
+    "revision": "0912796a3ac31e46cea04c4ac5ebbfeb3003a9fb",
+    "path": "qwen-audio-jev/qwen-audio-3.1-jev-tiny-q8_0.gguf"
+  },
+  "head_revision": "44048dff53a161e25160577a0824bc8c2974e3dd",
+  "decision_head": {
+    "task": "score",
+    "weights": "score.safetensors",
+    "sha256": "ec3f5b3d01cb94d9dd961200f5996d574e8259b18f2b2e6edfb3cf3d59f11ffe",
+    "base_receipt_sha256": "06272070fb934bd781090aa51eb609f36605557d20a7a0ff9f4a4bd1129ee520"
+  },
+  "audio_cpp": {
+    "repository": "https://github.com/0xShug0/audio.cpp",
+    "revision": "6f2aa494b0a129401d0b853b51b318d697c8e9b3",
+    "backend": "CPU",
+    "threads": 4,
+    "platform": "Apple M4, Darwin arm64",
+    "compiler": "Apple Clang 21.0.0.21000101"
+  },
+  "set": "NISQA_TEST_LIVETALK (all 232 files, eight German speakers, 58 conditions, 24 ratings per file)",
+  "question": {
+    "task": "score",
+    "question_id": "quality",
+    "question": "Rate the overall perceptual speech quality from 1 to 5.",
+    "criteria": [
+      "Very poor (1)",
+      "Poor (2)",
+      "Fair (3)",
+      "Good (4)",
+      "Excellent (5)"
+    ],
+    "score_values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "quantization": "q8_0",
+  "files": {
+    "tuned": {
+      "file_sha256": "10f8df1bd947bcce6f4f5c09c5044ee7d2f9cd003d57d8a5f50dc2df11f73579",
+      "total_bytes": 1259887872,
+      "tensor_count": 390,
+      "types": {
+        "BF16": 163,
+        "Q8_0": 226,
+        "F16": 1
+      }
+    },
+    "matched": {
+      "file_sha256": "4b66af271745be741443eddfae503ded0c0104a1a9621634dbfe629c661dcf13",
+      "total_bytes": 1259948928,
+      "tensor_count": 390,
+      "types": {
+        "BF16": 163,
+        "Q8_0": 226,
+        "F16": 1
+      }
+    },
+    "community": {
+      "file_sha256": "14c2c22fdcb52592e4d417bc1f3ce30814d4263d201e22b063945b0c2779a4be",
+      "total_bytes": 1259948768,
+      "tensor_count": 390,
+      "types": {
+        "BF16": 163,
+        "Q8_0": 226,
+        "F16": 1
+      }
+    }
+  },
+  "matched_vs_tuned_changed_tensors": [
+    "jev_decision_head.score.bias",
+    "jev_decision_head.score.weight"
+  ],
+  "community_vs_tuned_changed_tensors": [
+    "jev_decision_head.score.bias",
+    "jev_decision_head.score.weight",
+    "language_model.layers.0.linear_attn.in_proj_qkv.weight"
+  ],
+  "linux_tuned_q8": {
+    "platform": "Intel Xeon Platinum 8558, Linux x86_64",
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "build_type": "Release",
+    "cmake": "cmake version 3.31.6",
+    "cxx_flags": "-O3 -DNDEBUG",
+    "cpu_features": [
+      "avx2",
+      "avx512f",
+      "avx512_bf16",
+      "avx512_fp16",
+      "amx_bf16",
+      "amx_int8",
+      "amx_tile",
+      "fma"
+    ],
+    "threads": 4,
+    "backend": "CPU",
+    "audio_cpp_revision": "6f2aa494b0a129401d0b853b51b318d697c8e9b3",
+    "model_revision": "2ab230d58a2dc33c8bf1a539052a38f0f34e4082",
+    "gguf_sha256": "10f8df1bd947bcce6f4f5c09c5044ee7d2f9cd003d57d8a5f50dc2df11f73579",
+    "binary_sha256": "46cd7836fe63d05f1f034e9d5abda6e6f45138ba39f560b348da15cdf8d9dc33",
+    "predictions_sha256_before_join": "aa4a1e819b3d638c92dd454032e05f032db1856d30424cb95d17c5a6f5d562c9",
+    "heldout_wavs_sha256_verified": 232,
+    "score_script_sha256": "4fbf0892fc587052e7b76d1152a0c706b0b51de7c907dedc9de22068da0ca909",
+    "repeat": "Both reference examples were scored in fresh processes as well as in the complete batch.",
+    "same_most_probable_level_as_mac": 225,
+    "max_absolute_probability_difference": 0.099445099799545
+  }
+}

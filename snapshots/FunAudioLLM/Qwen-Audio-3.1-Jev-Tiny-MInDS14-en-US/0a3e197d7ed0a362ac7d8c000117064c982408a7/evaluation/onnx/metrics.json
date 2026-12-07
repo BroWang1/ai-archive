@@ -1,0 +1,486 @@
+{
+  "en-US": {
+    "n": 83,
+    "original": {
+      "correct": 61,
+      "macro_f1": 0.7450569271997843,
+      "top1_matches_native_bf16": 78,
+      "mean_abs_probability_diff_from_native_bf16": 0.005639392519589526,
+      "max_abs_probability_diff_from_native_bf16": 0.6225196480237365,
+      "log_loss": 0.8948973548064423
+    },
+    "adapted": {
+      "correct": 71,
+      "macro_f1": 0.8667013542013542,
+      "top1_matches_native_bf16": 83,
+      "mean_abs_probability_diff_from_native_bf16": 0.004834390302516745,
+      "max_abs_probability_diff_from_native_bf16": 0.3172862001385882,
+      "log_loss": 0.566594525242249
+    },
+    "per_intent": {
+      "abroad": {
+        "support": 5,
+        "original_correct": 5,
+        "adapted_correct": 5,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "address": {
+        "support": 5,
+        "original_correct": 4,
+        "adapted_correct": 5,
+        "corrected": 1,
+        "regressed": 0
+      },
+      "app_error": {
+        "support": 6,
+        "original_correct": 4,
+        "adapted_correct": 5,
+        "corrected": 1,
+        "regressed": 0
+      },
+      "atm_limit": {
+        "support": 6,
+        "original_correct": 3,
+        "adapted_correct": 6,
+        "corrected": 3,
+        "regressed": 0
+      },
+      "balance": {
+        "support": 6,
+        "original_correct": 5,
+        "adapted_correct": 5,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "business_loan": {
+        "support": 6,
+        "original_correct": 6,
+        "adapted_correct": 6,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "card_issues": {
+        "support": 7,
+        "original_correct": 4,
+        "adapted_correct": 4,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "cash_deposit": {
+        "support": 7,
+        "original_correct": 3,
+        "adapted_correct": 7,
+        "corrected": 4,
+        "regressed": 0
+      },
+      "direct_debit": {
+        "support": 5,
+        "original_correct": 4,
+        "adapted_correct": 4,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "freeze": {
+        "support": 7,
+        "original_correct": 4,
+        "adapted_correct": 4,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "high_value_payment": {
+        "support": 6,
+        "original_correct": 4,
+        "adapted_correct": 4,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "joint_account": {
+        "support": 6,
+        "original_correct": 6,
+        "adapted_correct": 6,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "latest_transactions": {
+        "support": 5,
+        "original_correct": 5,
+        "adapted_correct": 5,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "pay_bill": {
+        "support": 6,
+        "original_correct": 4,
+        "adapted_correct": 5,
+        "corrected": 1,
+        "regressed": 0
+      }
+    },
+    "corrected": 10,
+    "regressed": 0
+  },
+  "all": {
+    "n": 1329,
+    "original": {
+      "correct": 953,
+      "macro_f1": 0.7064281720209421,
+      "top1_matches_native_bf16": 1262,
+      "mean_abs_probability_diff_from_native_bf16": 0.005732829812524725,
+      "max_abs_probability_diff_from_native_bf16": 0.6225196480237365,
+      "log_loss": 1.034579576380776
+    },
+    "adapted": {
+      "correct": 1088,
+      "macro_f1": 0.8166343727407332,
+      "top1_matches_native_bf16": 1281,
+      "mean_abs_probability_diff_from_native_bf16": 0.005435746713986199,
+      "max_abs_probability_diff_from_native_bf16": 0.4200094322060104,
+      "log_loss": 0.6646315390493549
+    },
+    "per_intent": {
+      "abroad": {
+        "support": 86,
+        "original_correct": 55,
+        "adapted_correct": 66,
+        "corrected": 11,
+        "regressed": 0
+      },
+      "address": {
+        "support": 102,
+        "original_correct": 90,
+        "adapted_correct": 94,
+        "corrected": 4,
+        "regressed": 0
+      },
+      "app_error": {
+        "support": 89,
+        "original_correct": 44,
+        "adapted_correct": 64,
+        "corrected": 20,
+        "regressed": 0
+      },
+      "atm_limit": {
+        "support": 102,
+        "original_correct": 44,
+        "adapted_correct": 70,
+        "corrected": 26,
+        "regressed": 0
+      },
+      "balance": {
+        "support": 96,
+        "original_correct": 74,
+        "adapted_correct": 86,
+        "corrected": 12,
+        "regressed": 0
+      },
+      "business_loan": {
+        "support": 97,
+        "original_correct": 95,
+        "adapted_correct": 94,
+        "corrected": 0,
+        "regressed": 1
+      },
+      "card_issues": {
+        "support": 99,
+        "original_correct": 86,
+        "adapted_correct": 88,
+        "corrected": 3,
+        "regressed": 1
+      },
+      "cash_deposit": {
+        "support": 94,
+        "original_correct": 31,
+        "adapted_correct": 61,
+        "corrected": 30,
+        "regressed": 0
+      },
+      "direct_debit": {
+        "support": 94,
+        "original_correct": 89,
+        "adapted_correct": 85,
+        "corrected": 0,
+        "regressed": 4
+      },
+      "freeze": {
+        "support": 90,
+        "original_correct": 54,
+        "adapted_correct": 65,
+        "corrected": 11,
+        "regressed": 0
+      },
+      "high_value_payment": {
+        "support": 92,
+        "original_correct": 43,
+        "adapted_correct": 62,
+        "corrected": 19,
+        "regressed": 0
+      },
+      "joint_account": {
+        "support": 93,
+        "original_correct": 91,
+        "adapted_correct": 90,
+        "corrected": 0,
+        "regressed": 1
+      },
+      "latest_transactions": {
+        "support": 100,
+        "original_correct": 89,
+        "adapted_correct": 82,
+        "corrected": 0,
+        "regressed": 7
+      },
+      "pay_bill": {
+        "support": 95,
+        "original_correct": 68,
+        "adapted_correct": 81,
+        "corrected": 13,
+        "regressed": 0
+      }
+    },
+    "corrected": 149,
+    "regressed": 14
+  },
+  "en-GB": {
+    "n": 592,
+    "original": {
+      "correct": 413,
+      "macro_f1": 0.6853488543339592,
+      "top1_matches_native_bf16": 559,
+      "mean_abs_probability_diff_from_native_bf16": 0.005999563000772769,
+      "max_abs_probability_diff_from_native_bf16": 0.3168216993072941,
+      "log_loss": 1.0949403580566959
+    },
+    "adapted": {
+      "correct": 472,
+      "macro_f1": 0.7952270406505325,
+      "top1_matches_native_bf16": 572,
+      "mean_abs_probability_diff_from_native_bf16": 0.005830194846716466,
+      "max_abs_probability_diff_from_native_bf16": 0.30537055928407186,
+      "log_loss": 0.7065825761244338
+    },
+    "per_intent": {
+      "abroad": {
+        "support": 46,
+        "original_correct": 32,
+        "adapted_correct": 37,
+        "corrected": 5,
+        "regressed": 0
+      },
+      "address": {
+        "support": 45,
+        "original_correct": 37,
+        "adapted_correct": 39,
+        "corrected": 2,
+        "regressed": 0
+      },
+      "app_error": {
+        "support": 41,
+        "original_correct": 11,
+        "adapted_correct": 24,
+        "corrected": 13,
+        "regressed": 0
+      },
+      "atm_limit": {
+        "support": 46,
+        "original_correct": 19,
+        "adapted_correct": 30,
+        "corrected": 11,
+        "regressed": 0
+      },
+      "balance": {
+        "support": 42,
+        "original_correct": 34,
+        "adapted_correct": 38,
+        "corrected": 4,
+        "regressed": 0
+      },
+      "business_loan": {
+        "support": 45,
+        "original_correct": 44,
+        "adapted_correct": 43,
+        "corrected": 0,
+        "regressed": 1
+      },
+      "card_issues": {
+        "support": 44,
+        "original_correct": 38,
+        "adapted_correct": 39,
+        "corrected": 2,
+        "regressed": 1
+      },
+      "cash_deposit": {
+        "support": 44,
+        "original_correct": 16,
+        "adapted_correct": 29,
+        "corrected": 13,
+        "regressed": 0
+      },
+      "direct_debit": {
+        "support": 42,
+        "original_correct": 39,
+        "adapted_correct": 37,
+        "corrected": 0,
+        "regressed": 2
+      },
+      "freeze": {
+        "support": 36,
+        "original_correct": 20,
+        "adapted_correct": 24,
+        "corrected": 4,
+        "regressed": 0
+      },
+      "high_value_payment": {
+        "support": 41,
+        "original_correct": 19,
+        "adapted_correct": 28,
+        "corrected": 9,
+        "regressed": 0
+      },
+      "joint_account": {
+        "support": 38,
+        "original_correct": 37,
+        "adapted_correct": 37,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "latest_transactions": {
+        "support": 42,
+        "original_correct": 35,
+        "adapted_correct": 32,
+        "corrected": 0,
+        "regressed": 3
+      },
+      "pay_bill": {
+        "support": 40,
+        "original_correct": 32,
+        "adapted_correct": 35,
+        "corrected": 3,
+        "regressed": 0
+      }
+    },
+    "corrected": 66,
+    "regressed": 7
+  },
+  "en-AU": {
+    "n": 654,
+    "original": {
+      "correct": 479,
+      "macro_f1": 0.7138662807604831,
+      "top1_matches_native_bf16": 625,
+      "mean_abs_probability_diff_from_native_bf16": 0.005503241506516741,
+      "max_abs_probability_diff_from_native_bf16": 0.27345816162365444,
+      "log_loss": 0.9976683250635348
+    },
+    "adapted": {
+      "correct": 545,
+      "macro_f1": 0.8274462928178905,
+      "top1_matches_native_bf16": 626,
+      "mean_abs_probability_diff_from_native_bf16": 0.005155011679698196,
+      "max_abs_probability_diff_from_native_bf16": 0.4200094322060104,
+      "log_loss": 0.6390995179446787
+    },
+    "per_intent": {
+      "abroad": {
+        "support": 35,
+        "original_correct": 18,
+        "adapted_correct": 24,
+        "corrected": 6,
+        "regressed": 0
+      },
+      "address": {
+        "support": 52,
+        "original_correct": 49,
+        "adapted_correct": 50,
+        "corrected": 1,
+        "regressed": 0
+      },
+      "app_error": {
+        "support": 42,
+        "original_correct": 29,
+        "adapted_correct": 35,
+        "corrected": 6,
+        "regressed": 0
+      },
+      "atm_limit": {
+        "support": 50,
+        "original_correct": 22,
+        "adapted_correct": 34,
+        "corrected": 12,
+        "regressed": 0
+      },
+      "balance": {
+        "support": 48,
+        "original_correct": 35,
+        "adapted_correct": 43,
+        "corrected": 8,
+        "regressed": 0
+      },
+      "business_loan": {
+        "support": 46,
+        "original_correct": 45,
+        "adapted_correct": 45,
+        "corrected": 0,
+        "regressed": 0
+      },
+      "card_issues": {
+        "support": 48,
+        "original_correct": 44,
+        "adapted_correct": 45,
+        "corrected": 1,
+        "regressed": 0
+      },
+      "cash_deposit": {
+        "support": 43,
+        "original_correct": 12,
+        "adapted_correct": 25,
+        "corrected": 13,
+        "regressed": 0
+      },
+      "direct_debit": {
+        "support": 47,
+        "original_correct": 46,
+        "adapted_correct": 44,
+        "corrected": 0,
+        "regressed": 2
+      },
+      "freeze": {
+        "support": 47,
+        "original_correct": 30,
+        "adapted_correct": 37,
+        "corrected": 7,
+        "regressed": 0
+      },
+      "high_value_payment": {
+        "support": 45,
+        "original_correct": 20,
+        "adapted_correct": 30,
+        "corrected": 10,
+        "regressed": 0
+      },
+      "joint_account": {
+        "support": 49,
+        "original_correct": 48,
+        "adapted_correct": 47,
+        "corrected": 0,
+        "regressed": 1
+      },
+      "latest_transactions": {
+        "support": 53,
+        "original_correct": 49,
+        "adapted_correct": 45,
+        "corrected": 0,
+        "regressed": 4
+      },
+      "pay_bill": {
+        "support": 49,
+        "original_correct": 32,
+        "adapted_correct": 41,
+        "corrected": 9,
+        "regressed": 0
+      }
+    },
+    "corrected": 73,
+    "regressed": 7
+  }
+}

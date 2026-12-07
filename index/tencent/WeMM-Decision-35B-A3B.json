@@ -1,0 +1,390 @@
+{
+  "repo_id": "tencent/WeMM-Decision-35B-A3B",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "0879af1a9aa4531d5c5cf6c54c6d5d0b27c8b783",
+      "captured_at": "2026-12-07T21:00:10Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/WeMM-Decision-35B-A3B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"45f7-2Nz6Igu/AhcMOu+3I6uP+GW0qTw\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "71022a5b10dcbfa8612e1fcfcb0eead493e361b1139df8849650c6d0f92b7a44",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1754,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 24704,
+          "sha256": "71022a5b10dcbfa8612e1fcfcb0eead493e361b1139df8849650c6d0f92b7a44",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 5879,
+          "sha256": "9f9515da9b563c19695a16e7b58945666d5f18d1888f48c9bc7cdce0cce4ca92",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7764,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 4512,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "decision_config.json",
+          "size": 5574,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 202,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/README.md",
+          "size": 8234,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/assets/sample_invoice.png",
+          "size": 24739,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/examples/expected_outputs.json",
+          "size": 371,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/examples/sample_requests.jsonl",
+          "size": 1290,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/quickstart.sh",
+          "size": 4424,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/run_infer.py",
+          "size": 18853,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/setup_ocr.sh",
+          "size": 1576,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "inference/verify_loop.py",
+          "size": 13437,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "model-00001-of-00014.safetensors",
+          "size": 5274801136,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00014.safetensors",
+          "size": 5043302408,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00014.safetensors",
+          "size": 5043302408,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00014.safetensors",
+          "size": 5056212784,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00014.safetensors",
+          "size": 5043302512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00014.safetensors",
+          "size": 5043302464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00014.safetensors",
+          "size": 5043302464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00014.safetensors",
+          "size": 5056212800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00014.safetensors",
+          "size": 5043302512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00014.safetensors",
+          "size": 5043302464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00014.safetensors",
+          "size": 5043302464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00014.safetensors",
+          "size": 5056212800,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00014.safetensors",
+          "size": 5043302512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00014.safetensors",
+          "size": 3364206904,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 90672,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "modeling_wemm_decision.py",
+          "size": 12067,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "ocr_models/PP-OCRv6_small_det_safetensors/config.json",
+          "size": 1096,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "ocr_models/PP-OCRv6_small_det_safetensors/model.safetensors",
+          "size": 9938124,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "ocr_models/PP-OCRv6_small_det_safetensors/preprocessor_config.json",
+          "size": 838,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "ocr_models/PP-OCRv6_small_rec_safetensors/config.json",
+          "size": 1083,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "ocr_models/PP-OCRv6_small_rec_safetensors/model.safetensors",
+          "size": 21204736,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "ocr_models/PP-OCRv6_small_rec_safetensors/preprocessor_config.json",
+          "size": 206177,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "ocr_models/verified-models.json",
+          "size": 960,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "pipeline_wemm_decision.py",
+          "size": 3421,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "prepare_ocr_models.py",
+          "size": 3153,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 386,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 1220,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "readout.safetensors",
+          "size": 2089040,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 1100,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "run_submission_eval.sh",
+          "size": 18244,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989325,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1165,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "wemm_decision_engine.py",
+          "size": 10281,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "wemm_decision_fast.py",
+          "size": 22674,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "wemm_decision_format.py",
+          "size": 11462,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "wemm_decision_kernels.py",
+          "size": 16140,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "wemm_decision_ocr.py",
+          "size": 19529,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "wemm_decision_runtime.py",
+          "size": 120473,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "wemm_decision_server.py",
+          "size": 20266,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        }
+      ],
+      "total_bytes": 69261351980,
+      "weight_bytes": 69230600532,
+      "snapshot_dir": "snapshots/tencent/WeMM-Decision-35B-A3B/0879af1a9aa4531d5c5cf6c54c6d5d0b27c8b783/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

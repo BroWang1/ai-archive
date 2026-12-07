@@ -1,0 +1,61 @@
+{
+  "rows": 232,
+  "conditions": 58,
+  "methods": {
+    "native_original": {
+      "mae": 1.7475762183243342,
+      "rmse": 1.9158023277390626,
+      "mean_signed_error": 1.722618859982306,
+      "recording_spearman": 0.3275630904842926,
+      "condition_spearman": 0.5605389445250878
+    },
+    "native_tuned": {
+      "mae": 0.4383273489852724,
+      "rmse": 0.5636681925140685,
+      "mean_signed_error": -0.06268488921266621,
+      "recording_spearman": 0.7821274056645691,
+      "condition_spearman": 0.8640334690934401
+    },
+    "community_q8": {
+      "mae": 1.7668650353090014,
+      "rmse": 1.9319597322415127,
+      "mean_signed_error": 1.7420316921069148,
+      "recording_spearman": 0.33082247732026854,
+      "condition_spearman": 0.5470653380218505
+    },
+    "matched_q8": {
+      "mae": 1.7668650353090014,
+      "rmse": 1.9319597322415127,
+      "mean_signed_error": 1.7420316921069148,
+      "recording_spearman": 0.33082247732026854,
+      "condition_spearman": 0.5470653380218505
+    },
+    "tuned_q8": {
+      "mae": 0.4308385860036392,
+      "rmse": 0.5572260079807183,
+      "mean_signed_error": -0.05687437116242774,
+      "recording_spearman": 0.7838724415833878,
+      "condition_spearman": 0.8650178421713022
+    },
+    "linux_tuned_q8": {
+      "mae": 0.4301812822536207,
+      "rmse": 0.5554101119305948,
+      "mean_signed_error": -0.0546861860157088,
+      "recording_spearman": 0.7831299242342897,
+      "condition_spearman": 0.8683401013090867
+    }
+  },
+  "closer": 213,
+  "further": 19,
+  "equal": 0,
+  "native_to_q8_tuned": {
+    "mean_absolute_difference": 0.04738302282752025,
+    "max_absolute_difference": 0.32900069454886793,
+    "max_file": "c27_m4.wav"
+  },
+  "macos_linux_tuned": {
+    "mean_absolute_difference": 0.021111775196102106,
+    "max_absolute_difference": 0.09987275203164048,
+    "max_file": "c12_m1.wav"
+  }
+}

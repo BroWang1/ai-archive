@@ -201,7 +201,8 @@
       "Tencent-Hunyuan/HyBioBench",
       "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
       "Tencent-Hunyuan/RiRoPE",
-      "Tencent-Hunyuan/SODA"
+      "Tencent-Hunyuan/SODA",
+      "Tencent-Hunyuan/InfraDev"
     ],
     "Wan-Video": [
       "Wan-Video/Wan-Animate-2",
@@ -250,7 +251,9 @@
       "MiniMax-AI/MiniMax-H3-Image",
       "MiniMax-AI/Research",
       "MiniMax-AI/Cyber",
-      "MiniMax-AI/MiniMax-M4"
+      "MiniMax-AI/MiniMax-M4",
+      "MiniMax-AI/MFlashKV",
+      "MiniMax-AI/Finance-Last-Exam"
     ],
     "InternLM": [
       "InternLM/SciDocBench",
@@ -1244,8 +1247,23 @@
       "id": "stepfun-ai/mobius-disjointness",
       "at": "2026-12-04T06:50:07Z",
       "desc": ""
+    },
+    {
+      "id": "Tencent-Hunyuan/InfraDev",
+      "at": "2026-12-07T21:00:57Z",
+      "desc": "InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell? A benchmark of 36 real pull requests from Megatron-LM, vLLM and "
+    },
+    {
+      "id": "MiniMax-AI/MFlashKV",
+      "at": "2026-12-07T21:00:57Z",
+      "desc": ""
+    },
+    {
+      "id": "MiniMax-AI/Finance-Last-Exam",
+      "at": "2026-12-07T21:00:57Z",
+      "desc": ""
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-04T06:50:07Z"
+  "last_run": "2026-12-07T21:00:57Z"
 }

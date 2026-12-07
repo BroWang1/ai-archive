@@ -6,284 +6,284 @@
  "description": "Captures, mirrors, takedown alerts and radar signals for open-weight AI models",
  "items": [
   {
-   "id": "2026-12-04T06:50:18Z-2907001789",
-   "title": "New paper mentioning DeepSeek: MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06157",
-   "content_text": "New paper mentioning DeepSeek: MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs"
+   "id": "2026-12-07T21:01:07Z-1226715516",
+   "title": "New paper mentioning DeepSeek: Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07862",
+   "content_text": "New paper mentioning DeepSeek: Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1005299477",
-   "title": "New paper mentioning DeepSeek: XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05921",
-   "content_text": "New paper mentioning DeepSeek: XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving"
+   "id": "2026-12-07T21:01:07Z-1321928688",
+   "title": "New paper mentioning DeepSeek: CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07503",
+   "content_text": "New paper mentioning DeepSeek: CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents"
   },
   {
-   "id": "2026-12-04T06:50:18Z-84294180",
-   "title": "New paper mentioning DeepSeek: HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05885",
-   "content_text": "New paper mentioning DeepSeek: HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training"
+   "id": "2026-12-07T21:01:07Z-73551160",
+   "title": "New paper mentioning DeepSeek: Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07398",
+   "content_text": "New paper mentioning DeepSeek: Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1740731172",
-   "title": "New paper mentioning DeepSeek: TensorLean: Formal Verification of Production GPU Kernels",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05654",
-   "content_text": "New paper mentioning DeepSeek: TensorLean: Formal Verification of Production GPU Kernels"
+   "id": "2026-12-07T21:01:07Z-3477221004",
+   "title": "New paper mentioning DeepSeek: Learning Token-Population Geometry for Sparse Mixture-of-Experts",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07026",
+   "content_text": "New paper mentioning DeepSeek: Learning Token-Population Geometry for Sparse Mixture-of-Experts"
   },
   {
-   "id": "2026-12-04T06:50:18Z-652452402",
-   "title": "New paper mentioning DeepSeek: VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05507",
-   "content_text": "New paper mentioning DeepSeek: VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training"
+   "id": "2026-12-07T21:01:07Z-95943756",
+   "title": "New paper mentioning DeepSeek: Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.06884",
+   "content_text": "New paper mentioning DeepSeek: Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3923988620",
-   "title": "HN front-page (286 pts): Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50751970",
-   "content_text": "HN front-page (286 pts): Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+   "id": "2026-12-07T21:01:07Z-2645471244",
+   "title": "HN front-page (105 pts): Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50792703",
+   "content_text": "HN front-page (105 pts): Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s"
   },
   {
-   "id": "2026-12-04T06:50:18Z-334117797",
-   "title": "New paper mentioning Qwen: Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06021",
-   "content_text": "New paper mentioning Qwen: Fast-RUA: Post-Training a Real-Time Robot-Use Agent"
+   "id": "2026-12-07T21:01:07Z-1276849157",
+   "title": "New paper mentioning Qwen: Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07830",
+   "content_text": "New paper mentioning Qwen: Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3752692522",
-   "title": "New paper mentioning Qwen: LayersAsFrames: Image Layer Decomposition as Video Generation",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06004",
-   "content_text": "New paper mentioning Qwen: LayersAsFrames: Image Layer Decomposition as Video Generation"
+   "id": "2026-12-07T21:01:07Z-3882921479",
+   "title": "New paper mentioning Qwen: InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07510",
+   "content_text": "New paper mentioning Qwen: InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2222019564",
-   "title": "New paper mentioning Qwen: The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05783",
-   "content_text": "New paper mentioning Qwen: The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions"
+   "id": "2026-12-07T21:01:07Z-4082906239",
+   "title": "New paper mentioning Qwen: MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07271",
+   "content_text": "New paper mentioning Qwen: MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1523902437",
-   "title": "New paper mentioning Qwen: Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05682",
-   "content_text": "New paper mentioning Qwen: Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks"
+   "id": "2026-12-07T21:01:07Z-605381245",
+   "title": "New paper mentioning Qwen: RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07010",
+   "content_text": "New paper mentioning Qwen: RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition"
   },
   {
-   "id": "2026-12-04T06:50:18Z-842979102",
-   "title": "New paper mentioning Qwen: MedScope: Structured Clinical Optimization through Preference Estimation",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05235",
-   "content_text": "New paper mentioning Qwen: MedScope: Structured Clinical Optimization through Preference Estimation"
+   "id": "2026-12-07T21:01:07Z-3473570433",
+   "title": "New paper mentioning Qwen: EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.06967",
+   "content_text": "New paper mentioning Qwen: EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3976206081",
-   "title": "HN front-page (493 pts): Qwen4-35B-A3B",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50755448",
-   "content_text": "HN front-page (493 pts): Qwen4-35B-A3B"
+   "id": "2026-12-07T21:01:07Z-1951283206",
+   "title": "HN front-page (733 pts): Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50787332",
+   "content_text": "HN front-page (733 pts): Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2614518810",
-   "title": "HN front-page (226 pts): Transferring Human Thoughts into Qwen",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50745210",
-   "content_text": "HN front-page (226 pts): Transferring Human Thoughts into Qwen"
+   "id": "2026-12-07T21:01:07Z-3838626013",
+   "title": "HN front-page (337 pts): Got PQC?",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50759568",
+   "content_text": "HN front-page (337 pts): Got PQC?"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3122443218",
-   "title": "New paper mentioning GLM-: Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06263",
-   "content_text": "New paper mentioning GLM-: Entropy-conservative DGSEM for the multi-fluid 5-moment Vlasov-Maxwell-GLM equations"
+   "id": "2026-12-07T21:01:07Z-3428443268",
+   "title": "New paper mentioning GLM-: Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07814",
+   "content_text": "New paper mentioning GLM-: Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1320257288",
-   "title": "New paper mentioning GLM-: PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06106",
-   "content_text": "New paper mentioning GLM-: PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?"
+   "id": "2026-12-07T21:01:07Z-1793911730",
+   "title": "New paper mentioning GLM-: Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07703",
+   "content_text": "New paper mentioning GLM-: Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models"
   },
   {
-   "id": "2026-12-04T06:50:18Z-549359478",
-   "title": "New paper mentioning GLM-: Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05444",
-   "content_text": "New paper mentioning GLM-: Robust Inference Under Generalized Linear Models with Missing Gaussian Mixture Covariates: Application to Logistic Regression"
+   "id": "2026-12-07T21:01:07Z-3418896095",
+   "title": "New paper mentioning GLM-: RednoteMT:Technical Report",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.06874",
+   "content_text": "New paper mentioning GLM-: RednoteMT:Technical Report"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3508022289",
-   "title": "New paper mentioning GLM-: What Survives Preregistered Testing in Multi-Agent Handoffs?",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.04274",
-   "content_text": "New paper mentioning GLM-: What Survives Preregistered Testing in Multi-Agent Handoffs?"
+   "id": "2026-12-07T21:01:07Z-1757825516",
+   "title": "HN front-page (191 pts): Little Snitch 7 is available",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50797207",
+   "content_text": "HN front-page (191 pts): Little Snitch 7 is available"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2131998719",
-   "title": "New paper mentioning GLM-: Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.03791",
-   "content_text": "New paper mentioning GLM-: Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks"
+   "id": "2026-12-07T21:01:07Z-2060349773",
+   "title": "HN front-page (61 pts): Hisense smart TVs fingerprint what you watch every 2.7 seconds",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50791344",
+   "content_text": "HN front-page (61 pts): Hisense smart TVs fingerprint what you watch every 2.7 seconds"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3569648921",
-   "title": "HN front-page (398 pts): I quit big tech to build with AI",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50754860",
-   "content_text": "HN front-page (398 pts): I quit big tech to build with AI"
+   "id": "2026-12-07T21:01:07Z-1130264780",
+   "title": "HN front-page (564 pts): Claude now burns your own tokens preparing bug reports for Anthropic",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50788769",
+   "content_text": "HN front-page (564 pts): Claude now burns your own tokens preparing bug reports for Anthropic"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2662204219",
-   "title": "HN front-page (91 pts): Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50744619",
-   "content_text": "HN front-page (91 pts): Show HN: HyScribe \u2013 A drop-in replacement for WordPress, written in Rust"
+   "id": "2026-12-07T21:01:07Z-423498789",
+   "title": "HN front-page (115 pts): Learnings from running an LLM honeypot network",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50787125",
+   "content_text": "HN front-page (115 pts): Learnings from running an LLM honeypot network"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3684498929",
-   "title": "HN front-page (84 pts): NPM crossed 1T monthly downloads in September",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50733695",
-   "content_text": "HN front-page (84 pts): NPM crossed 1T monthly downloads in September"
+   "id": "2026-12-07T21:01:07Z-2930619051",
+   "title": "HN front-page (99 pts): Mid-conversation system instructions in the Gemini API",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50785466",
+   "content_text": "HN front-page (99 pts): Mid-conversation system instructions in the Gemini API"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3443926709",
-   "title": "HN front-page (256 pts): Amber Eye: a Slay the Spire engine approaching top-level play",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50733552",
-   "content_text": "HN front-page (256 pts): Amber Eye: a Slay the Spire engine approaching top-level play"
+   "id": "2026-12-07T21:01:07Z-2309457937",
+   "title": "New paper mentioning MiniMax: Logarithmic Interventions Suffice for Nonlinear Causal Representation Learning",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07642",
+   "content_text": "New paper mentioning MiniMax: Logarithmic Interventions Suffice for Nonlinear Causal Representation Learning"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2633594178",
-   "title": "HN front-page (132 pts): Gemini 4 Live and Gemini 4 Live Translate",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50732125",
-   "content_text": "HN front-page (132 pts): Gemini 4 Live and Gemini 4 Live Translate"
+   "id": "2026-12-07T21:01:07Z-687001058",
+   "title": "New paper mentioning MiniMax: Observational equivalence and the limits of simulation: risk and confidence sets along parameter",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07522",
+   "content_text": "New paper mentioning MiniMax: Observational equivalence and the limits of simulation: risk and confidence sets along parameter"
   },
   {
-   "id": "2026-12-04T06:50:18Z-571157979",
-   "title": "New paper mentioning MiniMax: Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06278",
-   "content_text": "New paper mentioning MiniMax: Hypodifferential Descent for Strongly Convex Max-Functions: Constant Stepsize, Two-Phase Rates, and Metric Scaling"
+   "id": "2026-12-07T21:01:07Z-2742693623",
+   "title": "New paper mentioning MiniMax: Minimax Estimation of Semantic Entropy Under Additive Answer-Level Judge Propensities",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07448",
+   "content_text": "New paper mentioning MiniMax: Minimax Estimation of Semantic Entropy Under Additive Answer-Level Judge Propensities"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1191348174",
-   "title": "New paper mentioning MiniMax: Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06230",
-   "content_text": "New paper mentioning MiniMax: Interaction and Minimax Rates in Differentially Private Vertical Federated Linear Regression"
+   "id": "2026-12-07T21:01:07Z-3330046339",
+   "title": "New paper mentioning MiniMax: MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07395",
+   "content_text": "New paper mentioning MiniMax: MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2497102168",
-   "title": "New paper mentioning MiniMax: Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06183",
-   "content_text": "New paper mentioning MiniMax: Class-Conditional Coverage from Label Proportions: PAC Calibration without Instance Labels"
+   "id": "2026-12-07T21:01:07Z-994367274",
+   "title": "New paper mentioning MiniMax: Quantum Kernel Methods for Functional Data",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07237",
+   "content_text": "New paper mentioning MiniMax: Quantum Kernel Methods for Functional Data"
   },
   {
-   "id": "2026-12-04T06:50:18Z-284112951",
-   "title": "New paper mentioning MiniMax: MMD-DRO Bridges Distributional and Contamination Robustness",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.06064",
-   "content_text": "New paper mentioning MiniMax: MMD-DRO Bridges Distributional and Contamination Robustness"
+   "id": "2026-12-07T21:01:07Z-3151399213",
+   "title": "HN front-page (76 pts): Minimax M4 Benchmarks on Artificial Analysis",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50766453",
+   "content_text": "HN front-page (76 pts): Minimax M4 Benchmarks on Artificial Analysis"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1689749278",
-   "title": "New paper mentioning MiniMax: Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05470",
-   "content_text": "New paper mentioning MiniMax: Minimax-Optimal Kernel Two-sample Testing in Sub-quadratic Time"
+   "id": "2026-12-07T21:01:07Z-2678715867",
+   "title": "New paper mentioning Hunyuan: HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07616",
+   "content_text": "New paper mentioning Hunyuan: HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1720079895",
-   "title": "HN front-page (468 pts): MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50747624",
-   "content_text": "HN front-page (468 pts): MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
+   "id": "2026-12-07T21:01:07Z-987548772",
+   "title": "New paper mentioning MiniCPM: Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "http://arxiv.org/abs/2612.07578",
+   "content_text": "New paper mentioning MiniCPM: Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech"
   },
   {
-   "id": "2026-12-04T06:50:18Z-3840000087",
-   "title": "HN front-page (71 pts): Minimal dark mode styles for Hacker News",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50726147",
-   "content_text": "HN front-page (71 pts): Minimal dark mode styles for Hacker News"
+   "id": "2026-12-07T21:01:07Z-1864901793",
+   "title": "HN front-page (436 pts): No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50793627",
+   "content_text": "HN front-page (436 pts): No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1967351028",
-   "title": "HN front-page (127 pts): Show HN: Understanding FAT16 \u2013 an interactive filesystem explainer",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50678938",
-   "content_text": "HN front-page (127 pts): Show HN: Understanding FAT16 \u2013 an interactive filesystem explainer"
+   "id": "2026-12-07T21:01:07Z-851274632",
+   "title": "HN front-page (216 pts): Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50767641",
+   "content_text": "HN front-page (216 pts): Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2993444386",
-   "title": "New paper mentioning Hunyuan: LiveSeed: Attention Entropy Knows Which Seeds to Keep",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.00114",
-   "content_text": "New paper mentioning Hunyuan: LiveSeed: Attention Entropy Knows Which Seeds to Keep"
+   "id": "2026-12-07T21:01:07Z-1755875116",
+   "title": "HN front-page (63 pts): OpenAI trails internal targets in year-end push to increase revenue",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50759372",
+   "content_text": "HN front-page (63 pts): OpenAI trails internal targets in year-end push to increase revenue"
   },
   {
-   "id": "2026-12-04T06:50:18Z-2208263230",
-   "title": "New paper mentioning Hunyuan: Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2611.39147",
-   "content_text": "New paper mentioning Hunyuan: Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)"
+   "id": "2026-12-07T21:01:07Z-4090298806",
+   "title": "HN front-page (52 pts): Show HN: ArkType 3.0 \u2013 Set-theoretic precompiled TS validator",
+   "date_published": "2026-12-07T21:01:07Z",
+   "url": "https://news.ycombinator.com/item?id=50749041",
+   "content_text": "HN front-page (52 pts): Show HN: ArkType 3.0 \u2013 Set-theoretic precompiled TS validator"
   },
   {
-   "id": "2026-12-04T06:50:18Z-1224433925",
-   "title": "New paper mentioning MiniCPM: PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "http://arxiv.org/abs/2612.05855",
-   "content_text": "New paper mentioning MiniCPM: PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs"
+   "id": "2026-12-07T21:00:57Z-3820712890",
+   "title": "Trending outside tracked labs: unsloth/Qwen4-35B-A3B-GGUF (14,430,809 downloads)",
+   "date_published": "2026-12-07T21:00:57Z",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "content_text": "Trending outside tracked labs: unsloth/Qwen4-35B-A3B-GGUF (14,430,809 downloads)"
   },
   {
-   "id": "2026-12-04T06:50:18Z-350661098",
-   "title": "HN front-page (862 pts): Anthropic and OpenAI should release their secret internal models",
-   "date_published": "2026-12-04T06:50:18Z",
-   "url": "https://news.ycombinator.com/item?id=50735572",
-   "content_text": "HN front-page (862 pts): Anthropic and OpenAI should release their secret internal models"
+   "id": "2026-12-07T21:00:57Z-3777404125",
+   "title": "Trending outside tracked labs: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (3,389,710 downloads)",
+   "date_published": "2026-12-07T21:00:57Z",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "content_text": "Trending outside tracked labs: AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (3,389,710 downloads)"
   },
   {
-   "id": "2026-12-04T06:50:07Z-2739431691",
-   "title": "Trending outside tracked labs: Amazon-FMR/Ergo (10,312 downloads)",
-   "date_published": "2026-12-04T06:50:07Z",
-   "url": "https://huggingface.co/Amazon-FMR/Ergo",
-   "content_text": "Trending outside tracked labs: Amazon-FMR/Ergo (10,312 downloads)"
+   "id": "2026-12-07T21:00:57Z-1551134686",
+   "title": "Trending outside tracked labs: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (491,350 downloads)",
+   "date_published": "2026-12-07T21:00:57Z",
+   "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "content_text": "Trending outside tracked labs: ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (491,350 downloads)"
   },
   {
-   "id": "2026-12-04T06:50:07Z-1002825773",
-   "title": "Trending outside tracked labs: baidu/Unlimited-SVG (20,060 downloads)",
-   "date_published": "2026-12-04T06:50:07Z",
-   "url": "https://huggingface.co/baidu/Unlimited-SVG",
-   "content_text": "Trending outside tracked labs: baidu/Unlimited-SVG (20,060 downloads)"
+   "id": "2026-12-07T21:00:57Z-1870578709",
+   "title": "Trending outside tracked labs: black-forest-labs/flung-8b (2,217 downloads)",
+   "date_published": "2026-12-07T21:00:57Z",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "content_text": "Trending outside tracked labs: black-forest-labs/flung-8b (2,217 downloads)"
   },
   {
-   "id": "2026-12-04T06:50:07Z-38562487",
-   "title": "Trending outside tracked labs: ibm-granite/granite-docling-v2-2b (6,054 downloads)",
-   "date_published": "2026-12-04T06:50:07Z",
-   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-   "content_text": "Trending outside tracked labs: ibm-granite/granite-docling-v2-2b (6,054 downloads)"
+   "id": "2026-12-07T21:00:57Z-2985212291",
+   "title": "Trending outside tracked labs: orcarouter/Qwen4-35B-A3B-abliterated-GGUF (260,664 downloads)",
+   "date_published": "2026-12-07T21:00:57Z",
+   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "content_text": "Trending outside tracked labs: orcarouter/Qwen4-35B-A3B-abliterated-GGUF (260,664 downloads)"
   },
   {
-   "id": "2026-12-04T06:50:07Z-1631727189",
-   "title": "Trending outside tracked labs: LumineResearch/Lumine2 (1,208 downloads)",
-   "date_published": "2026-12-04T06:50:07Z",
-   "url": "https://huggingface.co/LumineResearch/Lumine2",
-   "content_text": "Trending outside tracked labs: LumineResearch/Lumine2 (1,208 downloads)"
+   "id": "2026-12-07T21:00:57Z-2459866041",
+   "title": "Trending outside tracked labs: OpenUncensored/Qwen4-35B-A3B-Uncensored (6,679 downloads)",
+   "date_published": "2026-12-07T21:00:57Z",
+   "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+   "content_text": "Trending outside tracked labs: OpenUncensored/Qwen4-35B-A3B-Uncensored (6,679 downloads)"
   },
   {
-   "id": "2026-12-04T06:50:07Z-3902727874",
-   "title": "Trending outside tracked labs: caveman-so/caveling-2-mini (1,409 downloads)",
-   "date_published": "2026-12-04T06:50:07Z",
-   "url": "https://huggingface.co/caveman-so/caveling-2-mini",
-   "content_text": "Trending outside tracked labs: caveman-so/caveling-2-mini (1,409 downloads)"
+   "id": "2026-12-07T21:00:57Z-3079161645",
+   "title": "Trending outside tracked labs: strata-engine/Qwen4-35B-A3B-Strata (831,680 downloads)",
+   "date_published": "2026-12-07T21:00:57Z",
+   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+   "content_text": "Trending outside tracked labs: strata-engine/Qwen4-35B-A3B-Strata (831,680 downloads)"
   }
  ]
 }

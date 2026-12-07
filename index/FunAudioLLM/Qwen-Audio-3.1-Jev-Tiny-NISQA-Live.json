@@ -1,0 +1,306 @@
+{
+  "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live",
+  "canonical_org": "FunAudioLLM",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "ab080171bd5f84fd83dea0d71c7f93112ec5a08f",
+      "captured_at": "2026-12-07T21:00:28Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"167f-EAmHrYkReiInXP+xo9et0uvXcZA\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "cc-by-nc-sa-4.0",
+        "file": "gguf/LICENSE_MEGATRON.txt",
+        "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('cc-by-nc-sa-4.0') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1653,
+          "sha256": "65291d3ed6e8af067ce6de02f4b3b57fb9b3d2b305bb39a75cdd08c26c366495",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 544,
+          "sha256": "ab48a536b75a08119c983ae5401ebebb3b06557bc030193fcd5b46f31b4aa07c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_AUDIO.txt",
+          "size": 19047,
+          "sha256": "d6239afa918961b465b07bf7411cbe34ff6685854f58553db7966f4881a0211f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_CODE.txt",
+          "size": 1084,
+          "sha256": "6b81cb28ec8c398f816beb5247d89befab53fbfd59998d2af9c11adec493797f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 7134,
+          "sha256": "0bac6493cbd3e638f8150923a92c7b5135c69de1b86714743ac208b408b84452",
+          "kind": "snapshot"
+        },
+        {
+          "path": "decision-head.json",
+          "size": 229,
+          "sha256": "8e225eee00acb2f4855debdfbb1ac6cd858cf02fa47a1d5cf91e56c205c8da29",
+          "kind": "snapshot"
+        },
+        {
+          "path": "example.wav",
+          "size": 913982,
+          "sha256": "f3840d09ae70ee57c427e3c69e5dc09677350d2cec475fd5510bd3805aebd35f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/LICENSE_MEGATRON.txt",
+          "size": 14845,
+          "sha256": "9ae2a6f38b8760969b6ce3b5f8a291cbf462dcd1cd3ba787f6233b5e350e3d8a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/README.md",
+          "size": 6762,
+          "sha256": "2c1991686ed1821efe1099e0939ca3fe95f521defb13a4160c18e2dffd3950af",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/THIRD_PARTY_NOTICES.md",
+          "size": 1049,
+          "sha256": "0dd2f2d17a378d3d95bc9028d3c81b9bbbd3c8a7746f16d54ccde98c84a9b6a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/analyze.py",
+          "size": 3361,
+          "sha256": "68a28d2336a9d8816e90165453916fd3e749b153ecd8c61238394bd7b4b6462e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/by-file.csv",
+          "size": 32235,
+          "sha256": "76808add6b062fcb929f11fab777823463d9ba5779c07c7097160a91f733cd85",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/convert_head.py",
+          "size": 3504,
+          "sha256": "d2adf960f1b9b8ef214406158b5a634fd189624d7ec782d0e63f6649c9c1a7f0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/extract_calls.py",
+          "size": 1724,
+          "sha256": "01f68ac8262da155135afcb9711360ac4265911032332334ffd63395c7b61e79",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/metrics.json",
+          "size": 1868,
+          "sha256": "8945426a0f4cfab17e446657643d86ae59c82acd49c9c3fdb08220e587060546",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/predictions.jsonl",
+          "size": 487084,
+          "sha256": "c09e7e5f5f3d847ae3886e458e25a2f0628345285589bc5c3cd46551e8d2f888",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/protocol.json",
+          "size": 3713,
+          "sha256": "a777a2fb4c60bbd1c07a943f1541c5cc089629243bdfe9e4d35ddd2c00278f59",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/qwen-audio-3.1-jev-tiny-nisqa-live-q8_0.gguf",
+          "size": 1259887872,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "gguf/score.sh",
+          "size": 772,
+          "sha256": "4fbf0892fc587052e7b76d1152a0c706b0b51de7c907dedc9de22068da0ca909",
+          "kind": "snapshot"
+        },
+        {
+          "path": "nisqa-live-score.zip",
+          "size": 16716,
+          "sha256": "581b5d9a315c138666abfde76795a39690dddab5715977b5467b1e4055423a70",
+          "kind": "snapshot"
+        },
+        {
+          "path": "request.json",
+          "size": 328,
+          "sha256": "6d122a7378da4bb3b9303645bc75ec0214982bf421a29ba33aaa4ff8ec7bf0dc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "score.safetensors",
+          "size": 20692,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "study/README.md",
+          "size": 3624,
+          "sha256": "231839590b3c4259553ce71a1dad3fdd1d2632a2af35713639af98653a8c34d4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/base-blobs.json",
+          "size": 1792,
+          "sha256": "61cfe3736f49771fe82d353a5aff2b8280e5051c438edd29325b32e716b51753",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/by-file.csv",
+          "size": 20559,
+          "sha256": "f9d4524665302edebfc5ae7b6a1e1b4f8b1437195eb9f09ff5a1392b86c20d00",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/environment.json",
+          "size": 140,
+          "sha256": "8f287bf3202785d8db27405da11b043253008fcf762b765a7aeba4ebb2348a57",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/experiment.py",
+          "size": 4063,
+          "sha256": "5aa38f32b035e85b8a9e61da7eeff842a1ed46c6e9909edfebfaa5947cf37a90",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/extract.py",
+          "size": 2045,
+          "sha256": "e7d04b3eada5f717eb71fa4181d9dabac8424f4dd1e5976bdefa759c4d168203",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/input-proof.json",
+          "size": 496,
+          "sha256": "33661b8b06bf322260a21a63106676e867c8dfa184092b68a507a292d5179069",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/metrics.json",
+          "size": 1160,
+          "sha256": "36c9dcba2202d7c896768e229b581f29fc6124fa934f6cdff789e1ba0a2a8f50",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/metrics.py",
+          "size": 4659,
+          "sha256": "1a86001772614accf81ce6b1d322b026db633c0ecc35d25d3dcfce4013c9b435",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/paired.jsonl",
+          "size": 113140,
+          "sha256": "b98c90e5786950b5d796ec9c95820809d09463673df965bb87867acd3da5ec26",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/prepare.py",
+          "size": 3946,
+          "sha256": "cddf55291a144221f5f8ce425f09f47fcc64f5bced5a71953e8d7612f16dcf4a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/protocol.json",
+          "size": 2226,
+          "sha256": "416ca58f5405754128e9295dd1437fb35225074fdc7eb1484b73cd47325df1e5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/selected.json",
+          "size": 445,
+          "sha256": "aeeb504506569ea0b85fa77d551172fedc96b81e425f813bcdefd0359fcf90dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/source-verification.json",
+          "size": 246,
+          "sha256": "a92f314598e64c6d41e62227e5079e0d91d80dce6e6f2f4af5f99a98404221a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/split-index.csv",
+          "size": 308642,
+          "sha256": "41cfe2000225f399980b5f8c80868938aae6433cfc1dd875dd9fbf266fdb3e33",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/strata.json",
+          "size": 417,
+          "sha256": "058b4ba822dbee3ca2f5eeabea3962c5b6bea8abaedbda9c9ccc7a9a035971c9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/tensor-changes.json",
+          "size": 541,
+          "sha256": "c92b7f07c6b1a89b2383269a0c51d805a89234af0114b2137db0f0e8bc21a884",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/tensor_audit.py",
+          "size": 1507,
+          "sha256": "8689d58dabd93234835530494b3a6ca2a0086e71ec555bf2cffdc2fc2ba5c950",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/test-original.jsonl",
+          "size": 130694,
+          "sha256": "eae1b2cc337feaf859bcf4d552a58409fa948404e4a1c9049798f86d43a1f37f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/test-tuned.jsonl",
+          "size": 130584,
+          "sha256": "ad70349d1ebee5a4bb05287cc3d030ad62cf2da72793af40630d76d46edbc4e2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "study/train-original.jsonl",
+          "size": 623570,
+          "sha256": "c8486d1a5bb4b8b77f5e7255b6ec8a56b578fb13a4af561347ef5abd5fd3a18a",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1262780694,
+      "weight_bytes": 1259908564,
+      "snapshot_dir": "snapshots/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live/ab080171bd5f84fd83dea0d71c7f93112ec5a08f/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

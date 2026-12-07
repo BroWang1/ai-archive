@@ -1,0 +1,8 @@
+{
+  "checked_publisher_rows": 1452,
+  "test_wav_sha256_checked": 232,
+  "baseline_probabilities_compared": 1160,
+  "baseline_max_delta_vs_previous_l20z": 0.0,
+  "baseline_mean_delta_vs_previous_l20z": 0.0,
+  "test_listener_votes_checked": 5568
+}

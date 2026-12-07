@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE",
+  "records": 4890,
+  "data_sha256": "a854ba9818d68487552938f8ba3d9c78900a760a70e68de7e73961804e3bf25c",
+  "checkpoint": {
+    "format": "huggingface-safetensors",
+    "shards": 1,
+    "variant": "qwen-audio-3.1-jev-tiny",
+    "tensors": 390,
+    "stat_sha256": "99557cc993772f424f9753d3da9111f1e3901dfdc33e6a6ae1489b4dc8b2d8fc"
+  },
+  "elapsed_seconds": 470.41123004164547,
+  "seq_length": 2048,
+  "device": "cuda:0",
+  "dtype": "torch.bfloat16",
+  "torch": "2.8.0a0+5228986c39.nv25.06",
+  "transformers": "5.3.0",
+  "python": "3.12.3 (main, Feb  4 2025, 14:48:35) [GCC 13.3.0]"
+}

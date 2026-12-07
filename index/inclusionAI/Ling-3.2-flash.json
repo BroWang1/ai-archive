@@ -1,0 +1,474 @@
+{
+  "repo_id": "inclusionAI/Ling-3.2-flash",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "2c2bc8b2842ac6668912601b190fd2e3416519e8",
+      "captured_at": "2026-12-07T21:00:24Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/Ling-3.2-flash?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"9619-3LvGLTiDEAmOf6P5H5MRXBg30yE\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "mit",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "mit declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1584,
+          "sha256": "c96667522371c060c119874628058a5d62f0277ab322a30f717a42b20c92204b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 7878,
+          "sha256": "72c79aa670f2ec96a8ab556678136be0a9bcc6624746120b2922d5f2a298db57",
+          "kind": "snapshot"
+        },
+        {
+          "path": "bailingmm_utils.py",
+          "size": 19139,
+          "sha256": "6b2ad6f64ec44fe2703f381ce01c12495aefc51d49a0d5061f8db5cd7d735792",
+          "kind": "snapshot"
+        },
+        {
+          "path": "bailingmm_utils_video.py",
+          "size": 26869,
+          "sha256": "1aeddd5dd416b8a95c5a3c95b4ebb04afd7fb3559fa806f9d5e3fb11c8c6bb2e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 8667,
+          "sha256": "3f0d3cb22b37ffe44b03317f1124d531386f9983a5c7ef41f127f314596d78b5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 8922,
+          "sha256": "89928926dad988661c68cb24cf4b5e4e5090fc00ca11449d76afa6892e4d62cf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_bailing_moe_v3_vl.py",
+          "size": 8874,
+          "sha256": "7a0d4c326a7ee01ba18636f4c307c7427c5a4c208bcb179ba9764703e8b92373",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 178,
+          "sha256": "cb4256a3513dc362a0c36a454fe20f716873cf462adcd5ac394f43aec165c395",
+          "kind": "snapshot"
+        },
+        {
+          "path": "image_processing_bailingmm2.py",
+          "size": 33161,
+          "sha256": "8a9d98a542b8173cb5cf35922e0724cb9cc40a4094b3cae170e3c48508bdc051",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00054.safetensors",
+          "size": 10704585765,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00054.safetensors",
+          "size": 10672356167,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00054.safetensors",
+          "size": 10698613146,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00054.safetensors",
+          "size": 10698613146,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00054.safetensors",
+          "size": 10698612486,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00054.safetensors",
+          "size": 10698613146,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00054.safetensors",
+          "size": 10698616074,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00054.safetensors",
+          "size": 10698616566,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00054.safetensors",
+          "size": 10698616566,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00054.safetensors",
+          "size": 10698616566,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00016-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00017-of-00054.safetensors",
+          "size": 10698616566,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00018-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00019-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00020-of-00054.safetensors",
+          "size": 10698616566,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00021-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00022-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00023-of-00054.safetensors",
+          "size": 10698616566,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00024-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00025-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00026-of-00054.safetensors",
+          "size": 10698616590,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00027-of-00054.safetensors",
+          "size": 10698617202,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00028-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00029-of-00054.safetensors",
+          "size": 10698616638,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00030-of-00054.safetensors",
+          "size": 10698617154,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00031-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00032-of-00054.safetensors",
+          "size": 10698616686,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00033-of-00054.safetensors",
+          "size": 10698617106,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00034-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00035-of-00054.safetensors",
+          "size": 10698616734,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00036-of-00054.safetensors",
+          "size": 10698617058,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00037-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00038-of-00054.safetensors",
+          "size": 10698616782,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00039-of-00054.safetensors",
+          "size": 10698617010,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00040-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00041-of-00054.safetensors",
+          "size": 10698616830,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00042-of-00054.safetensors",
+          "size": 10698616962,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00043-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00044-of-00054.safetensors",
+          "size": 10698616878,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00045-of-00054.safetensors",
+          "size": 10698616914,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00046-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00047-of-00054.safetensors",
+          "size": 10698616926,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00048-of-00054.safetensors",
+          "size": 10698616866,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00049-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00050-of-00054.safetensors",
+          "size": 10698616974,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00051-of-00054.safetensors",
+          "size": 10698616818,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00052-of-00054.safetensors",
+          "size": 10698617226,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00053-of-00054.safetensors",
+          "size": 10698617022,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00054-of-00054.safetensors",
+          "size": 7677830591,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 20564028,
+          "sha256": "46a6a6a82accec4ee1e84ee0297d5af8aa3ba042056c5d9528672d6f184d71d1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_bailing_moe_v3_vl.py",
+          "size": 107292,
+          "sha256": "7f6599cc435175ec768569d638fe9b75c0fe1cf6641e6f58eda6bcd3c1fab69d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 696,
+          "sha256": "0fdc784342f69c14842adfe84db08347ee2d195232dca6ae54286fcce52fd59f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing_bailingmm2.py",
+          "size": 29411,
+          "sha256": "97c1ace460a3178b81a9224d9a57959f89ad5a0eec7bfd9897e65ac3b4219cae",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 456,
+          "sha256": "2c91e1d7a5d6bed30d67a5beb0300f329e527290f75e26ac7a4141ef93b08d36",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenization_bailing.py",
+          "size": 43938,
+          "sha256": "9475171491f0c6ebfd65c3097f9aa6dc57f377cba4fdb502c1ddd36248c8d439",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 7668416,
+          "sha256": "e4089d45b9ad65634649f4d15733bd7c50cff78b8e2b42dbc150f2d60bebe050",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 9652,
+          "sha256": "3d602f0df2c84027494469b21fbed457b9427729d2da1e2baaf170ee74a66f0b",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 574712761974,
+      "weight_bytes": 574684222813,
+      "snapshot_dir": "snapshots/inclusionAI/Ling-3.2-flash/2c2bc8b2842ac6668912601b190fd2e3416519e8/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

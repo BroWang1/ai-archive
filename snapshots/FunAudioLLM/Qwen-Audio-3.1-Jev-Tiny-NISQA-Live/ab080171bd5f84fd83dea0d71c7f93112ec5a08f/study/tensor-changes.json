@@ -1,0 +1,26 @@
+{
+  "jev_decision_head.choice.weight": {
+    "elements": 65536,
+    "changed_elements": 0
+  },
+  "jev_decision_head.choice.bias": {
+    "elements": 64,
+    "changed_elements": 0
+  },
+  "jev_decision_head.noul.weight": {
+    "elements": 1024,
+    "changed_elements": 0
+  },
+  "jev_decision_head.noul.bias": {
+    "elements": 1,
+    "changed_elements": 0
+  },
+  "jev_decision_head.score.weight": {
+    "elements": 10240,
+    "changed_elements": 4947
+  },
+  "jev_decision_head.score.bias": {
+    "elements": 10,
+    "changed_elements": 5
+  }
+}

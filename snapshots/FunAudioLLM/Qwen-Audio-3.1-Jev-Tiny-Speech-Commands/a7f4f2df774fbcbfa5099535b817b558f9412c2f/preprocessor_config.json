@@ -1,0 +1,10 @@
+{
+  "feature_extractor_type": "JevSpeechCommandFeatureExtractor",
+  "auto_map": {
+    "AutoFeatureExtractor": "feature_extraction_speech_command.JevSpeechCommandFeatureExtractor"
+  },
+  "feature_size": 128,
+  "sampling_rate": 16000,
+  "padding_value": 0.0,
+  "return_attention_mask": true
+}

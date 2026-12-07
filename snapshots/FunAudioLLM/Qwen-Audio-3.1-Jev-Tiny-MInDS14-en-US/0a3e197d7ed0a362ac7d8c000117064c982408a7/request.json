@@ -1,0 +1,21 @@
+{
+  "task": "choice",
+  "question_id": "banking_intent",
+  "question": "Which banking intent does the caller express in audio_0?",
+  "criteria": {
+    "abroad": null,
+    "address": null,
+    "app_error": null,
+    "atm_limit": null,
+    "balance": null,
+    "business_loan": null,
+    "card_issues": null,
+    "cash_deposit": null,
+    "direct_debit": null,
+    "freeze": null,
+    "high_value_payment": null,
+    "joint_account": null,
+    "latest_transactions": null,
+    "pay_bill": null
+  }
+}

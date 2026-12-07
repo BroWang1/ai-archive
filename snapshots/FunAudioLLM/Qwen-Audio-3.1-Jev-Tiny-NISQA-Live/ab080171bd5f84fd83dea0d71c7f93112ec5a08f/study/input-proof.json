@@ -1,0 +1,31 @@
+{
+  "splits": {
+    "train": [
+      "NISQA_TRAIN_LIVE",
+      1020
+    ],
+    "validation": [
+      "NISQA_VAL_LIVE",
+      200
+    ],
+    "test": [
+      "NISQA_TEST_LIVETALK",
+      232
+    ]
+  },
+  "different_audio_hashes": {
+    "train": 1020,
+    "validation": 200,
+    "test": 232
+  },
+  "train_validation_readers": [
+    486,
+    102
+  ],
+  "train_validation_reference_clips": [
+    495,
+    102
+  ],
+  "training_and_validation_reader_overlap": 0,
+  "waveform_overlap_across_splits": 0
+}

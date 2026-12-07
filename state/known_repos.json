@@ -948,6 +948,10 @@
       "tencent/WeDLM-7B-Instruct",
       "tencent/WeDLM-8B-Base",
       "tencent/WeDLM-8B-Instruct",
+      "tencent/WeMM-Decision-27B",
+      "tencent/WeMM-Decision-35B-A3B",
+      "tencent/WeMM-Decision-4B",
+      "tencent/WeMM-Decision-9B",
       "tencent/WeMM-Ecom-0.8B",
       "tencent/WeMM-Ecom-0.8B-FP8",
       "tencent/WeMM-Ecom-0.8B-GGUF",
@@ -1411,6 +1415,7 @@
       "inclusionAI/Ling-3.1-flash-1019-singprobe",
       "inclusionAI/Ling-3.1-flash-base",
       "inclusionAI/Ling-3.2-air",
+      "inclusionAI/Ling-3.2-flash",
       "inclusionAI/Ling-Coder-lite",
       "inclusionAI/Ling-Coder-lite-GPTQ-Int8",
       "inclusionAI/Ling-Coder-lite-base",
@@ -2033,6 +2038,13 @@
       "FunAudioLLM/PrismAudio",
       "FunAudioLLM/Qwen-Audio-3.1-Jev",
       "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+      "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-CREMA-D-Listener-Joy",
+      "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10",
+      "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10-GGUF",
+      "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-MInDS14-en-US",
+      "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-NISQA-Live",
+      "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-Speech-Commands",
+      "FunAudioLLM/Search-ASR",
       "FunAudioLLM/SenseVoiceSmall",
       "FunAudioLLM/SenseVoiceSmall-GGUF",
       "FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp",
@@ -2275,5 +2287,5 @@
     ]
   },
   "first_run_done": true,
-  "last_run": "2026-12-04T06:48:15Z"
+  "last_run": "2026-12-07T21:00:08Z"
 }

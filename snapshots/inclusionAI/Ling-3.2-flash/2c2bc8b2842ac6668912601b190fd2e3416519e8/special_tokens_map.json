@@ -1,0 +1,22 @@
+{
+  "additional_special_tokens": [
+    "<role>",
+    "</role>",
+    "<|role_end|>",
+    "<tool_call>",
+    "</tool_call>",
+    "<tool_response>",
+    "</tool_response>",
+    "<|vision_start|>",
+    "<|vision_end|>",
+    "<|image_pad|>",
+    "<|video_start|>",
+    "<|video_end|>",
+    "<|video_pad|>"
+  ],
+  "bos_token": "<|startoftext|>",
+  "cls_token": "[CLS]",
+  "eos_token": "<|role_end|>",
+  "gmask_token": "[gMASK]",
+  "pad_token": "<|endoftext|>"
+}

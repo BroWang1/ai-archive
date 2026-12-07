@@ -1,0 +1,72 @@
+{
+  "repo_id": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10-GGUF",
+  "canonical_org": "FunAudioLLM",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "d1fce93c13f7d45198b5f006f9d01572ce1526bd",
+      "captured_at": "2026-12-07T21:00:51Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10-GGUF?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"5f5-ov5/qZ9NEqMPlDXGY7v+4TAfVsY\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "cc-by-nc-sa-4.0",
+        "file": "LICENSE",
+        "sha256": "ab48a536b75a08119c983ae5401ebebb3b06557bc030193fcd5b46f31b4aa07c",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('cc-by-nc-sa-4.0') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1595,
+          "sha256": "0af10988bc5ad5f62dbd3e785c5188c4907fd24ef1a5fb355c03ec8ec0398b75",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 544,
+          "sha256": "ab48a536b75a08119c983ae5401ebebb3b06557bc030193fcd5b46f31b4aa07c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 6001,
+          "sha256": "12890dc801febb4845154c433363819a587c7769c0e6d475fe8e84d3215f318d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "qwen-audio-3.1-jev-tiny-esc10-q8_0.gguf",
+          "size": 1259913952,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 1259922092,
+      "weight_bytes": 1259913952,
+      "snapshot_dir": "snapshots/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny-ESC10-GGUF/d1fce93c13f7d45198b5f006f9d01572ce1526bd/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

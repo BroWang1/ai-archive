@@ -1,0 +1,61 @@
+{
+  "corpus": "https://zenodo.org/records/4728081",
+  "archive_md5": "c4997a873e9397dd6d1fa787d70c3106",
+  "base": "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
+  "base_revision": "63057b786f90c0faf5a98ffaa285e05c9bb76a5d",
+  "sdk_revision": "6dfc5d75b87f6128a3ad528db5fdb7e3d7a234bb",
+  "funasr_revision": "4b967b149c597d7ae898288e0f50bb11453bb400",
+  "question": {
+    "task": "score",
+    "question_id": "quality",
+    "question": "Rate the overall perceptual speech quality from 1 to 5.",
+    "criteria": [
+      "Very poor (1)",
+      "Poor (2)",
+      "Fair (3)",
+      "Good (4)",
+      "Excellent (5)"
+    ],
+    "score_values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "splits": {
+    "train": [
+      "NISQA_TRAIN_LIVE",
+      1020
+    ],
+    "validation": [
+      "NISQA_VAL_LIVE",
+      200
+    ],
+    "test": [
+      "NISQA_TEST_LIVETALK",
+      232
+    ]
+  },
+  "audio": "Original degraded WAV for each published file row. No reference audio or transcripts. Check waveform hashes and partition overlaps.",
+  "target": "Published file MOS minus one, in the zero-based ordinal index used by the trainer. Model expected rating mapped back to 1..5.",
+  "trainable": "score readout only; encoder, adaptor, LM and other decision heads frozen",
+  "epochs": 3,
+  "learning_rate": 0.0001,
+  "seed": 42,
+  "seq_length": 2048,
+  "selection": "lowest FunASR validation loss, across the three fixed epochs; no test labels used to choose an epoch, filter clips or fit a baseline",
+  "metrics": [
+    "MAE (primary), RMSE, mean signed error on the 1\u20135 scale",
+    "file and condition-level Spearman using average ranks",
+    "all 232 per-file before/after rating distributions and human mean",
+    "portion closer/further/equal by absolute error"
+  ],
+  "controls": [
+    "Original same Tiny pipeline BF16 on L20Z",
+    "Train-only median(corpus MOS) as a constant MAE baseline",
+    "Train-only least-squares affine function of original Tiny mapped MOS, clipped to [1,5]; parameters fitted on the 1,020 train pairs"
+  ],
+  "publication": "Report all controls and test outcomes regardless of whether tuning beats them; English audiobook-derived training and callable German held-out speech differ in domain."
+}

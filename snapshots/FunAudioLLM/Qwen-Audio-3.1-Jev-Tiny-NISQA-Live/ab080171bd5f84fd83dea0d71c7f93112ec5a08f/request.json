@@ -1,0 +1,22 @@
+{
+  "task": "score",
+  "question_id": "quality",
+  "question": "Rate the overall perceptual speech quality from 1 to 5.",
+  "criteria": [
+    "Very poor (1)",
+    "Poor (2)",
+    "Fair (3)",
+    "Good (4)",
+    "Excellent (5)"
+  ],
+  "score_values": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "audio": [
+    "example.wav"
+  ]
+}

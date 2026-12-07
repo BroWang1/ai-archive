@@ -1,0 +1,28 @@
+{
+  "recordings": 80,
+  "classes": [
+    "chainsaw",
+    "clock tick",
+    "crackling fire",
+    "crying baby",
+    "dog",
+    "helicopter",
+    "rain",
+    "rooster",
+    "sea waves",
+    "sneezing"
+  ],
+  "changed_winners": 0,
+  "sft": {
+    "correct": 76,
+    "accuracy": 0.95,
+    "top_label_ece": 0.031602009385824206,
+    "multiclass_brier": 0.07137439478339402
+  },
+  "rlcd": {
+    "correct": 76,
+    "accuracy": 0.95,
+    "top_label_ece": 0.035308530926704405,
+    "multiclass_brier": 0.07272796171570092
+  }
+}
