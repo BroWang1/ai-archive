@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-09T19:06:37Z",
+  "kind": "capture",
+  "text": "Captured tencent/WeMM-Ecom-0.8B-GGUF \u2014 1 GB manifested, license: unclassified",
+  "url": "https://huggingface.co/tencent/WeMM-Ecom-0.8B-GGUF",
+  "action": "view / download"
+ },
+ {
   "at": "2026-12-08T05:45:33Z",
   "kind": "digest",
   "text": "This week aiarchive.info captured 34 open-weight models, led by tencent's Hy-Embodied-Apexio-1.0 line (nano, s, and m sizes across hy05, rynn1.1, and umt5 variants) and its WeMM-Decision models at 4B, 9B, 27B, and 35B-A3B. inclusionAI contributed SingVL_S1_27B (plus a GGUF build), Ling-3.2-flash, and LemonDecider-4B-preview, while Qwen released Qwen4-35B-A3B and an FP8 version and openbmb posted MiniCPM5-15B-A2.5B with SFT and Midtrain checkpoints. No mirrors or alerts were recorded; radar signals included a HN front-page post on running an unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
@@ -270,13 +277,6 @@
   "kind": "trending",
   "text": "Trending outside tracked labs: orcarouter/Qwen4-35B-A3B-abliterated-GGUF (260,664 downloads)",
   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-  "action": "view"
- },
- {
-  "at": "2026-12-07T21:00:57Z",
-  "kind": "trending",
-  "text": "Trending outside tracked labs: OpenUncensored/Qwen4-35B-A3B-Uncensored (6,679 downloads)",
-  "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
   "action": "view"
  }
 ]
