@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-10T21:00:29Z",
+  "kind": "capture",
+  "text": "Captured tencent/Hy-Embodied-Apexio-1.0-nano-umt5 \u2014 1 GB manifested, license: unclassified",
+  "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
+  "action": "view / download"
+ },
+ {
   "at": "2026-12-09T19:06:37Z",
   "kind": "capture",
   "text": "Captured tencent/WeMM-Ecom-0.8B-GGUF \u2014 1 GB manifested, license: unclassified",
@@ -270,13 +277,6 @@
   "kind": "trending",
   "text": "Trending outside tracked labs: black-forest-labs/flung-8b (2,217 downloads)",
   "url": "https://huggingface.co/black-forest-labs/flung-8b",
-  "action": "view"
- },
- {
-  "at": "2026-12-07T21:00:57Z",
-  "kind": "trending",
-  "text": "Trending outside tracked labs: orcarouter/Qwen4-35B-A3B-abliterated-GGUF (260,664 downloads)",
-  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
   "action": "view"
  }
 ]
