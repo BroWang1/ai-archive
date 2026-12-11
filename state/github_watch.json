@@ -79,7 +79,8 @@
       "QwenLM/BlenderWorld",
       "QwenLM/BabelArena",
       "QwenLM/Qwen-Live-Delivery-Plugin",
-      "QwenLM/Qwen4"
+      "QwenLM/Qwen4",
+      "QwenLM/Qwen-SVG"
     ],
     "zai-org": [
       "zai-org/zcode-plugins",
@@ -202,7 +203,8 @@
       "Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
       "Tencent-Hunyuan/RiRoPE",
       "Tencent-Hunyuan/SODA",
-      "Tencent-Hunyuan/InfraDev"
+      "Tencent-Hunyuan/InfraDev",
+      "Tencent-Hunyuan/UniVOE"
     ],
     "Wan-Video": [
       "Wan-Video/Wan-Animate-2",
@@ -1262,8 +1264,18 @@
       "id": "MiniMax-AI/Finance-Last-Exam",
       "at": "2026-12-07T21:00:57Z",
       "desc": ""
+    },
+    {
+      "id": "QwenLM/Qwen-SVG",
+      "at": "2026-12-11T00:41:38Z",
+      "desc": ""
+    },
+    {
+      "id": "Tencent-Hunyuan/UniVOE",
+      "at": "2026-12-11T00:41:38Z",
+      "desc": ""
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-07T21:00:57Z"
+  "last_run": "2026-12-11T00:41:38Z"
 }

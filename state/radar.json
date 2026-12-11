@@ -438,7 +438,28 @@
     "http://arxiv.org/abs/2612.07395",
     "http://arxiv.org/abs/2612.07237",
     "http://arxiv.org/abs/2612.07616",
-    "http://arxiv.org/abs/2612.07578"
+    "http://arxiv.org/abs/2612.07578",
+    "http://arxiv.org/abs/2612.15434",
+    "http://arxiv.org/abs/2612.15230",
+    "http://arxiv.org/abs/2612.14773",
+    "http://arxiv.org/abs/2612.14434",
+    "http://arxiv.org/abs/2612.14213",
+    "http://arxiv.org/abs/2612.15428",
+    "http://arxiv.org/abs/2612.15395",
+    "http://arxiv.org/abs/2612.15254",
+    "http://arxiv.org/abs/2612.14957",
+    "http://arxiv.org/abs/2612.14930",
+    "http://arxiv.org/abs/2612.14239",
+    "http://arxiv.org/abs/2612.13402",
+    "http://arxiv.org/abs/2612.09708",
+    "http://arxiv.org/abs/2612.09625",
+    "http://arxiv.org/abs/2612.15305",
+    "http://arxiv.org/abs/2612.15049",
+    "http://arxiv.org/abs/2612.14959",
+    "http://arxiv.org/abs/2612.14948",
+    "http://arxiv.org/abs/2612.14777",
+    "http://arxiv.org/abs/2612.12571",
+    "http://arxiv.org/abs/2612.08495"
   ],
   "hn_seen": [
     "49735410",
@@ -783,7 +804,21 @@
     "50793627",
     "50767641",
     "50759372",
-    "50749041"
+    "50749041",
+    "50842707",
+    "50837516",
+    "50770858",
+    "50826435",
+    "50841026",
+    "50837498",
+    "50826406",
+    "50822944",
+    "50816784",
+    "50807502",
+    "50774390",
+    "50838361",
+    "50826306",
+    "50816582"
   ],
   "log": [
     {
@@ -5069,8 +5104,218 @@
       "at": "2026-12-07T21:01:07Z",
       "text": "HN front-page (52 pts): Show HN: ArkType 3.0 \u2013 Set-theoretic precompiled TS validator",
       "url": "https://news.ycombinator.com/item?id=50749041"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning DeepSeek: Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+      "url": "http://arxiv.org/abs/2612.15434"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning DeepSeek: Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.15230"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning DeepSeek: A2SI: Designing Agent-to-Software Interfaces",
+      "url": "http://arxiv.org/abs/2612.14773"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning DeepSeek: SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders",
+      "url": "http://arxiv.org/abs/2612.14434"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning DeepSeek: TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+      "url": "http://arxiv.org/abs/2612.14213"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (329 pts): DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "url": "https://news.ycombinator.com/item?id=50842707"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning Qwen: $\u03c0^2$-Flow: Analyzing and Improving $\u03c0$-Flow",
+      "url": "http://arxiv.org/abs/2612.15428"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning Qwen: Coding Agents Can Hide and Restore Facts in Model Weights",
+      "url": "http://arxiv.org/abs/2612.15395"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning Qwen: A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
+      "url": "http://arxiv.org/abs/2612.15254"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning Qwen: Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
+      "url": "http://arxiv.org/abs/2612.14957"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning Qwen: ChartEvidence: When a Chart No Longer Determines the Answer",
+      "url": "http://arxiv.org/abs/2612.14930"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (630 pts): Qwen-SVG",
+      "url": "https://news.ycombinator.com/item?id=50837516"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (57 pts): Qwen 4 Is Looped?",
+      "url": "https://news.ycombinator.com/item?id=50770858"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (451 pts): Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://news.ycombinator.com/item?id=50826435"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning GLM-: Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "url": "http://arxiv.org/abs/2612.14239"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning GLM-: What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
+      "url": "http://arxiv.org/abs/2612.13402"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning GLM-: ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "url": "http://arxiv.org/abs/2612.09708"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning GLM-: AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
+      "url": "http://arxiv.org/abs/2612.09625"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (401 pts): Gemini Transcribe 1",
+      "url": "https://news.ycombinator.com/item?id=50841026"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (171 pts): Programming Vehicles in Games",
+      "url": "https://news.ycombinator.com/item?id=50837498"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (241 pts): Proofs for Free",
+      "url": "https://news.ycombinator.com/item?id=50826406"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (839 pts): Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (307 pts): GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://news.ycombinator.com/item?id=50816784"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning MiniMax: A GPU-Mirror-Prox Solver for Continuous Network Routing and Design",
+      "url": "http://arxiv.org/abs/2612.15305"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning MiniMax: KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+      "url": "http://arxiv.org/abs/2612.15049"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning MiniMax: Nested Learning as a Clocked Neural ODE: Convergence and Sparse Updates",
+      "url": "http://arxiv.org/abs/2612.14959"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning MiniMax: Robust bounds on variance products under restricted unitary control",
+      "url": "http://arxiv.org/abs/2612.14948"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning MiniMax: Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "url": "http://arxiv.org/abs/2612.14777"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (54 pts): Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+      "url": "https://news.ycombinator.com/item?id=50807502"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (77 pts): Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "url": "https://news.ycombinator.com/item?id=50774390"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning MiniCPM: Query-Aware Layer Pruning for On-Device Video VLMs",
+      "url": "http://arxiv.org/abs/2612.12571"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "New paper mentioning MiniCPM: Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+      "url": "http://arxiv.org/abs/2612.08495"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (265 pts): AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://news.ycombinator.com/item?id=50838361"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (1271 pts): The internet needs new locks. Don't let NSA pick them",
+      "url": "https://news.ycombinator.com/item?id=50826306"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-11T00:41:49Z",
+      "text": "HN front-page (111 pts): Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
+      "url": "https://news.ycombinator.com/item?id=50816582"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-07T21:01:07Z"
+  "last_run": "2026-12-11T00:41:49Z"
 }

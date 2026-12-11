@@ -1,0 +1,174 @@
+{
+  "repo_id": "tencent/WeMM-Embedding-Omni-9B-GGUF",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "f547de9e6f956c815ced105d6e63416f7b3b5087",
+      "captured_at": "2026-12-11T00:40:51Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/WeMM-Embedding-Omni-9B-GGUF?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"30c4-9DIwE5MpFBq1P0Tl9MLQ6plfYqU\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "b11527fe7f4001d1e9391cfe7824a05f7c194fa25e28714a4b382dfd9a4c909b",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 217,
+          "sha256": "a27f354aeb853c684c21e2301c72d688e445a271999152de0435d4cb5fa15502",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 21584,
+          "sha256": "b11527fe7f4001d1e9391cfe7824a05f7c194fa25e28714a4b382dfd9a4c909b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 8525,
+          "sha256": "418a2f97bd0344381172a24f1b9d89079902855260acdbd137a82c4db3fc1b77",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/omni-performance-overview.png",
+          "size": 1195456,
+          "sha256": "f55634b9ffe605a07e01cd91a5de3d104c7d3dc57edd03f0d97f59399b6ff4de",
+          "kind": "snapshot"
+        },
+        {
+          "path": "audio.gguf",
+          "size": 2158930752,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 6106,
+          "sha256": "d513128f8d3b0a46451e85f0096f6bbef70aa65bd8508518d1bd4892eddc866e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_qwen3_5.py",
+          "size": 36293,
+          "sha256": "8583e29bd0995afbd81b4844431968bb587b475cf9c520387035a002195cdc62",
+          "kind": "snapshot"
+        },
+        {
+          "path": "frontend.safetensors",
+          "size": 3069705464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "h5_modeling_bert.py",
+          "size": 50135,
+          "sha256": "3f62ed4924fab1acb9baacb0c27676b1dd59731218be28e7f2c6d49c3361955f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "h5_modeling_whisper.py",
+          "size": 69750,
+          "sha256": "30fb87637df9d2080af1843a2ee28c5403e08c85d931949610b6cbc093c0f3f8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "language-Q4_K_M.gguf",
+          "size": 9146322240,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "language-Q6_K.gguf",
+          "size": 10184412480,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "language-Q8_0.gguf",
+          "size": 11354623296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "mmproj.gguf",
+          "size": 918165600,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "modeling_qwen3_5.py",
+          "size": 103150,
+          "sha256": "0b478e7199ef477fb60eacf7ae5e7ba1c7a8aaffe912842810b67b8739c11911",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 54,
+          "sha256": "056c34558725ca72861854dc772e26da07abf23ebd8570217e62213edcd37505",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19990182,
+          "sha256": "4773b760be4a316c71d9718cc4cd5299a876b326b7ab665d1184a9aeebb8b05b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1129,
+          "sha256": "1fc5c245a8105b366e6bb103d448e462fda0e1177405f02678aa0c7b3f1dbeb3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 36853650944,
+      "weight_bytes": 36832159832,
+      "snapshot_dir": "snapshots/tencent/WeMM-Embedding-Omni-9B-GGUF/f547de9e6f956c815ced105d6e63416f7b3b5087/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -1,0 +1,6 @@
+{
+  "processor_class": "WeMMEmbeddingOmniProcessor",
+  "auto_map": {
+    "AutoProcessor": "processing_wemm_embedding.WeMMEmbeddingOmniProcessor"
+  }
+}

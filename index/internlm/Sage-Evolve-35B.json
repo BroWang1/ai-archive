@@ -1,0 +1,288 @@
+{
+  "repo_id": "internlm/Sage-Evolve-35B",
+  "canonical_org": "internlm",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "c411848dbe0badadb89ba2107dbf560996252d28",
+      "captured_at": "2026-12-11T00:41:31Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/internlm/Sage-Evolve-35B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"4260-obq/2uTxpbhhV+y9tGCOVrMQG2g\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "mit",
+        "file": "LICENSE",
+        "sha256": "493d4b4b6e1abaed9294db9e92f0b22e7f336db108123bf3c434790541e73ed5",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "mit with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1570,
+          "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1111,
+          "sha256": "493d4b4b6e1abaed9294db9e92f0b22e7f336db108123bf3c434790541e73ed5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 15173,
+          "sha256": "8de23ed345f3ee873f3bac04bad0ef10a402c62e951a736f44ba10ca777d8297",
+          "kind": "snapshot"
+        },
+        {
+          "path": "added_tokens.json",
+          "size": 904,
+          "sha256": "e5f9bfb644ead13bd36dd6cfc41553a93b7c264c0a2e1ac67d033aa8250c8538",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/framework_overview.png",
+          "size": 499846,
+          "sha256": "2757c76a1886a2d136090fd6aec6078861759520dc1ace625cb71646bdc10eda",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/sageevolve-banner.gif",
+          "size": 2762484,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 3544,
+          "sha256": "5e4d7f74fec2f360eb9cfbfcd6ec0c4c76e684d3a11caaed259d9fd9bfbc7944",
+          "kind": "snapshot"
+        },
+        {
+          "path": "deployment_guide.md",
+          "size": 4338,
+          "sha256": "42faaa19a3925bc136b37f4e703591eb27baf14e6397eddbfef2a0a37d0a37c5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 77,
+          "sha256": "617cbeb11cb0554070c8bd024eadad6793cfa56b45b2604a96a4ac909d810652",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353273,
+          "sha256": "3bd640ba6d8da8f5844f3548b7e2184fc664dd670e1447e425a48dbaaad1ef43",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00022.safetensors",
+          "size": 2877988472,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00022.safetensors",
+          "size": 3357898752,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00022.safetensors",
+          "size": 3370809400,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00022.safetensors",
+          "size": 3357898720,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00022.safetensors",
+          "size": 3370809400,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00022.safetensors",
+          "size": 3357898672,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00022.safetensors",
+          "size": 3370809432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00022.safetensors",
+          "size": 3357898760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00022.safetensors",
+          "size": 3370809432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00022.safetensors",
+          "size": 3357898760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00022.safetensors",
+          "size": 3370809432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00022.safetensors",
+          "size": 3357898760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00022.safetensors",
+          "size": 3370809432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00022.safetensors",
+          "size": 3357898760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00022.safetensors",
+          "size": 3370809432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00016-of-00022.safetensors",
+          "size": 3357898760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00017-of-00022.safetensors",
+          "size": 3370809432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00018-of-00022.safetensors",
+          "size": 3357898760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00019-of-00022.safetensors",
+          "size": 3370809432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00020-of-00022.safetensors",
+          "size": 3357898760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00021-of-00022.safetensors",
+          "size": 4276330552,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00022-of-00022.safetensors",
+          "size": 833287864,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 165732,
+          "sha256": "0509d614486a7e2475658a9fd82f3e4bc27e1ea95fd00b3c2aab2e2a056c8172",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 878,
+          "sha256": "af6a1e2821487ccec92953372e16838b0961d6f40a076e2b9051bed8918b421d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989325,
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1126,
+          "sha256": "353c083805d863719e54973335a38e252a92e1ac64d32b83bb0b333cc1644ef2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 386,
+          "sha256": "d039cd7d88b3502a99edd455496b75b44ecf7dd3b3669748bafac37e6cecc085",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 5234494,
+          "sha256": "4ab0d5c096294054b66444a116a20baf6e29998fc1fae410ffe4b6fadbc56b5c",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 71935921583,
+      "weight_bytes": 71903879176,
+      "snapshot_dir": "snapshots/internlm/Sage-Evolve-35B/c411848dbe0badadb89ba2107dbf560996252d28/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -1,0 +1,31 @@
+{
+  "format": "wepm-mlx-1",
+  "source_checkpoint": "tencent/WePocketModel1.0-2B-MLX",
+  "source_hidden_size": 2048,
+  "backbone": {
+    "sharded": true,
+    "shards": 2,
+    "dtype": "uint32",
+    "quantization": {
+      "bits": 4,
+      "group_size": 64,
+      "mode": "affine",
+      "embedding_bits": 4
+    }
+  },
+  "norm_weights": "baked",
+  "task_modules": "task_modules.safetensors",
+  "text_assets": [
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "chat_template.jinja",
+    "processor_config.json"
+  ],
+  "quantization": {
+    "bits": 4,
+    "group_size": 64,
+    "mode": "affine",
+    "embedding_bits": 4,
+    "scope": "backbone linear weights and the token embedding matrix (also the tied output head); norm gains, conv1d, patch embedding and task heads stay bf16"
+  }
+}

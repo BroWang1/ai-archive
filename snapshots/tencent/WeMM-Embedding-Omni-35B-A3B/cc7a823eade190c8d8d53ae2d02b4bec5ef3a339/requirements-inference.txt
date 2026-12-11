@@ -1,0 +1,8 @@
+transformers==5.11.0
+qwen-vl-utils==0.0.14
+soundfile==0.13.1
+av==13.1.0
+# Tested with PyTorch 2.10.0 and FFmpeg shared libraries.
+torchcodec==0.10.0
+flash-linear-attention==0.5.2
+causal-conv1d==1.7.0

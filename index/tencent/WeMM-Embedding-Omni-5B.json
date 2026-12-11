@@ -1,0 +1,234 @@
+{
+  "repo_id": "tencent/WeMM-Embedding-Omni-5B",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "2c9dcd54df5ceb9dfa7a078d45a990a6bd95efc4",
+      "captured_at": "2026-12-11T00:39:31Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/WeMM-Embedding-Omni-5B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"34cc-JG0rKzNTK1QUbemJUN5lZtuL4QA\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "b11527fe7f4001d1e9391cfe7824a05f7c194fa25e28714a4b382dfd9a4c909b",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 174,
+          "sha256": "925a182c8c5765b97cb8a1b5ac0b684f25e5097e24e05c192ce10210626c932e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 21584,
+          "sha256": "b11527fe7f4001d1e9391cfe7824a05f7c194fa25e28714a4b382dfd9a4c909b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 7361,
+          "sha256": "14f4dc8be96a89c908e3b8ae0abbabda3bf4866cd8e827dd180934acaa2fc1ae",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/omni-performance-overview.png",
+          "size": 1195456,
+          "sha256": "f55634b9ffe605a07e01cd91a5de3d104c7d3dc57edd03f0d97f59399b6ff4de",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 6305,
+          "sha256": "deed51f57083845b5a66ded30cc2cc7d50702e9246dd2a3c92bc951c51b6ff65",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config_sentence_transformers.json",
+          "size": 184,
+          "sha256": "e6b3f196dca5c86a1d19bf9b60c1171793bd383ce2b4587701228ac8c0d37e87",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_qwen3_5.py",
+          "size": 36347,
+          "sha256": "8241706dd5719024ded7dd5aa800e8706558bb943f06a1a6b5ea9443368d8540",
+          "kind": "snapshot"
+        },
+        {
+          "path": "decode_worker.py",
+          "size": 18836,
+          "sha256": "ee93d6876c85b1c532b904be7fe6c889bdb38a0fa3fa2e428368dc51b6254275",
+          "kind": "snapshot"
+        },
+        {
+          "path": "embedding_output.py",
+          "size": 7360,
+          "sha256": "a5378a7385ac9229ed9253fd53a8a5d70ed21720c9ab5e7fcf212461842e4b5c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 116,
+          "sha256": "ed633939ca4a9fe5de319ba3223fb768e79640b10e832eb4289fa47641d00f77",
+          "kind": "snapshot"
+        },
+        {
+          "path": "h5_modeling_bert.py",
+          "size": 50135,
+          "sha256": "3f62ed4924fab1acb9baacb0c27676b1dd59731218be28e7f2c6d49c3361955f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "h5_modeling_whisper.py",
+          "size": 69750,
+          "sha256": "30fb87637df9d2080af1843a2ee28c5403e08c85d931949610b6cbc093c0f3f8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference.py",
+          "size": 3043,
+          "sha256": "ffab153f87a4439f9fcdfc43efb02b029b4f091b6ec5d2d282e1eb2368a66f59",
+          "kind": "snapshot"
+        },
+        {
+          "path": "media_loader.py",
+          "size": 35875,
+          "sha256": "691b5d5d6f79960850589ec741597fe1a7b65dceacb17e1e9536c1550c95ec75",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00003.safetensors",
+          "size": 4985268898,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00003.safetensors",
+          "size": 4997788976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00003.safetensors",
+          "size": 1239359352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 114021,
+          "sha256": "9a95fa3849c4fb50787a8f6391c8379a48ceee32a0cc7f74a2bacb5982ed5d7c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_qwen3_5.py",
+          "size": 102901,
+          "sha256": "16f68fbccbd5f81fdddf6a2f3f2d4ac5697d2a53fb3d734e1f0c999793ea8e4f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_st_wemm.py",
+          "size": 6728,
+          "sha256": "9c5f277c789c01b8657cb4e8635caef8cd164bff5637d17a8a74aadf15c7c324",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_wemm_embedding.py",
+          "size": 1392,
+          "sha256": "8e3715c37acb540d4d7dbb14d5a9477bc315b92d9049973d82091a8fad53d02b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modules.json",
+          "size": 167,
+          "sha256": "c93e82cb6a2b1da02b0d2650db090b5f806d37cecddc63520dea7d8c433a6029",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing_wemm_embedding.py",
+          "size": 126590,
+          "sha256": "2c9c652a9e1c028fe0aa9ff244562b9f3323b55f8c6e5d2bf0f8b60b245fc3a6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 151,
+          "sha256": "d02a1468d5431efc819c7a081e1ba912eecb0edcf4d2de8897c0e79aae59b135",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements-inference.txt",
+          "size": 149,
+          "sha256": "49b8d9eeba4d5f3a9944b8f5e2fc0fdff3ec6ff6c1d81234ece59e93cbab0d5c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 1007,
+          "sha256": "5dde94628c5b12647906d23781fd23b63e4e747a3bf3b93a9fe0f630b82bf9bc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19990377,
+          "sha256": "9f42668a40f4f3e71cbd14654cc87c86d10a22181188399bbc75bc878799fabe",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1129,
+          "sha256": "1fc5c245a8105b366e6bb103d448e462fda0e1177405f02678aa0c7b3f1dbeb3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 11244222895,
+      "weight_bytes": 11222417226,
+      "snapshot_dir": "snapshots/tencent/WeMM-Embedding-Omni-5B/2c9dcd54df5ceb9dfa7a078d45a990a6bd95efc4/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

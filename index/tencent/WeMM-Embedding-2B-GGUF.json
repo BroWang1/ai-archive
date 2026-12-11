@@ -1,0 +1,162 @@
+{
+  "repo_id": "tencent/WeMM-Embedding-2B-GGUF",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "0c5aab338976dccc22c14e6c193e65a219f5b854",
+      "captured_at": "2026-12-11T00:40:45Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/WeMM-Embedding-2B-GGUF?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"4e95-7FJsMVxOKfL8kTpPlGh3ffUsEgk\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "other",
+        "file": "LICENSE",
+        "sha256": "e87f02efc35e9bdde65c8cd5cfa26fbd3a8dcb209c5b82ed91b274b2ff643b53",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('other') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1789,
+          "sha256": "d15db9efe87b0a177edaa8e53464c1741bd7aa0f361cdfa2a44e6b62eee8d8c7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 24546,
+          "sha256": "e87f02efc35e9bdde65c8cd5cfa26fbd3a8dcb209c5b82ed91b274b2ff643b53",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 7384,
+          "sha256": "082379d0c0f3c8a693a8da07361aedd4874dbe3ff9495bb621d97a57636ed9e0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7755,
+          "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2706,
+          "sha256": "8f209c782e3ed3f0728442aebb3b46b25e40d68cef8ee9147250edaadf1253c6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "language-Q4_K_M.gguf",
+          "size": 2511311456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "language-Q6_K.gguf",
+          "size": 2705953376,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "language-Q8_0.gguf",
+          "size": 2925367904,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "mmproj-F16.gguf",
+          "size": 668227392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 1192,
+          "sha256": "d601e2fe0de1bc11852de3aa843f01a1677ca84f4dc743916c9ce4b8d30fb384",
+          "kind": "snapshot"
+        },
+        {
+          "path": "runtime/CMakeLists.txt",
+          "size": 1666,
+          "sha256": "d01c36fafd8a4a8a370c02a5dd07cf43e525a6f1e8403ebfa1b53d2513753678",
+          "kind": "snapshot"
+        },
+        {
+          "path": "runtime/encode.py",
+          "size": 9445,
+          "sha256": "a960a55ac0889f32cbf84b3bbad10fb09b6e8e90bf37a8f6fa0f68c755e82ca3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "runtime/native_video.h",
+          "size": 7821,
+          "sha256": "c9df45cd71069f8988e3dfab8aba0e9bdc0c7dac283f56e191b93cc68589ebdd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "runtime/native_worker.cpp",
+          "size": 13881,
+          "sha256": "89df1a0763d4e798f94de07ea496fc2e4e1e43a4305300a37dc64f929ee9e341",
+          "kind": "snapshot"
+        },
+        {
+          "path": "runtime/requirements.txt",
+          "size": 148,
+          "sha256": "f964ef1963df7eeb30f51e40ad0853857145fb9be5caefcfb277ca7a0bda363b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "runtime/worker.cpp",
+          "size": 5567,
+          "sha256": "7498fe34735e20a2b7fe2e38d6450e3562e5f6f69b5866e9deaefe1a80f3241a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19990378,
+          "sha256": "40e444c744512f423da4c8443c47c21e22ff76056ba4e9796a81c04c13a9daf0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1148,
+          "sha256": "35db43580d8c551641a5fe1d1daafb10e73d0a1243db18ff7bc00413a6152ff5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vision.safetensors",
+          "size": 662866120,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 9493801674,
+      "weight_bytes": 9473726248,
+      "snapshot_dir": "snapshots/tencent/WeMM-Embedding-2B-GGUF/0c5aab338976dccc22c14e6c193e65a219f5b854/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -328,9 +328,24 @@
     "RecursiveSI/flint-v1.1",
     "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
     "HikariDawn/CodecOPSD-H3-Ref2VA",
-    "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF"
+    "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
+    "CohereLabs/cohere-transcribe-2.0",
+    "ideogram-ai/Ideogram-4.6-dev",
+    "Nanbeige/Nanbeige4.3-3B",
+    "ideogram-ai/Ideogram-4.6-dev-Comfy",
+    "CohereLabs/cohere-transcribe-2.0-nano",
+    "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+    "facebook/universal-brain-base",
+    "Blackfrost-AI/Cyber-Frost-35B",
+    "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
+    "RadixArk/Qwen4-35B-A3B-NVFP4",
+    "SyzygyResearch/Majorana-1",
+    "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "Nanbeige/Nanbeige4.3-3B-GGUF",
+    "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+    "facebook/dinov3-vith16plus-pretrain-lvd1689m"
   ],
-  "last_run": "2026-12-07T21:00:57Z",
+  "last_run": "2026-12-11T00:41:38Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -1786,6 +1801,81 @@
       "id": "DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-200x-INST-REASON-AI-AGI-NEO-GGUF",
       "at": "2026-12-07T21:00:57Z",
       "downloads": 2675
+    },
+    {
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 15019
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 1481
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 2847
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 28623
+    },
+    {
+      "id": "CohereLabs/cohere-transcribe-2.0-nano",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 12461
+    },
+    {
+      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 264498
+    },
+    {
+      "id": "facebook/universal-brain-base",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 8085
+    },
+    {
+      "id": "Blackfrost-AI/Cyber-Frost-35B",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 1964
+    },
+    {
+      "id": "mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 98582
+    },
+    {
+      "id": "RadixArk/Qwen4-35B-A3B-NVFP4",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 32070
+    },
+    {
+      "id": "SyzygyResearch/Majorana-1",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 1352
+    },
+    {
+      "id": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 140536
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 29956
+    },
+    {
+      "id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 377056
+    },
+    {
+      "id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+      "at": "2026-12-11T00:41:38Z",
+      "downloads": 50688
     }
   ]
 }

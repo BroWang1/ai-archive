@@ -1,0 +1,9 @@
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.11.0
+safetensors
+qwen-vl-utils[decord]==0.0.14
+numpy>=2.2.6
+tqdm>=4.27
+PyYAML>=5.1
+requests>=2.25

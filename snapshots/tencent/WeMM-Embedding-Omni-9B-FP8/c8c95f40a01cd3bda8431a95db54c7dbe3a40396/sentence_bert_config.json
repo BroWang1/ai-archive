@@ -1,0 +1,44 @@
+{
+  "transformer_task": "feature-extraction",
+  "modality_config": {
+    "text": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "image": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "audio": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "video": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "image+text": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "audio+text": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "text+video": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "audio+video": {
+      "method": "forward",
+      "method_output_name": "embeddings"
+    },
+    "message": {
+      "method": "forward",
+      "method_output_name": "embeddings",
+      "format": "structured"
+    }
+  },
+  "module_output_name": "sentence_embedding",
+  "unpad_inputs": false
+}
