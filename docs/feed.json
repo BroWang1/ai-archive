@@ -6,280 +6,280 @@
  "description": "Captures, mirrors, takedown alerts and radar signals for open-weight AI models",
  "items": [
   {
-   "id": "2026-12-11T00:41:49Z-50233964",
+   "id": "2026-12-11T00:41:49Z-3724100678",
    "title": "New paper mentioning DeepSeek: Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.15434",
    "content_text": "New paper mentioning DeepSeek: Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode"
   },
   {
-   "id": "2026-12-11T00:41:49Z-334354960",
+   "id": "2026-12-11T00:41:49Z-3620583195",
    "title": "New paper mentioning DeepSeek: Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.15230",
    "content_text": "New paper mentioning DeepSeek: Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement"
   },
   {
-   "id": "2026-12-11T00:41:49Z-1244087238",
+   "id": "2026-12-11T00:41:49Z-1750306837",
    "title": "New paper mentioning DeepSeek: A2SI: Designing Agent-to-Software Interfaces",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14773",
    "content_text": "New paper mentioning DeepSeek: A2SI: Designing Agent-to-Software Interfaces"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2773377024",
+   "id": "2026-12-11T00:41:49Z-3759895695",
    "title": "New paper mentioning DeepSeek: SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14434",
    "content_text": "New paper mentioning DeepSeek: SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders"
   },
   {
-   "id": "2026-12-11T00:41:49Z-3943794174",
+   "id": "2026-12-11T00:41:49Z-3600954119",
    "title": "New paper mentioning DeepSeek: TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14213",
    "content_text": "New paper mentioning DeepSeek: TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference"
   },
   {
-   "id": "2026-12-11T00:41:49Z-3621568456",
+   "id": "2026-12-11T00:41:49Z-1149853857",
    "title": "HN front-page (329 pts): DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50842707",
    "content_text": "HN front-page (329 pts): DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO"
   },
   {
-   "id": "2026-12-11T00:41:49Z-621192727",
+   "id": "2026-12-11T00:41:49Z-2389126502",
    "title": "New paper mentioning Qwen: $\u03c0^2$-Flow: Analyzing and Improving $\u03c0$-Flow",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.15428",
    "content_text": "New paper mentioning Qwen: $\u03c0^2$-Flow: Analyzing and Improving $\u03c0$-Flow"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2516289989",
+   "id": "2026-12-11T00:41:49Z-1707421815",
    "title": "New paper mentioning Qwen: Coding Agents Can Hide and Restore Facts in Model Weights",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.15395",
    "content_text": "New paper mentioning Qwen: Coding Agents Can Hide and Restore Facts in Model Weights"
   },
   {
-   "id": "2026-12-11T00:41:49Z-3419774871",
+   "id": "2026-12-11T00:41:49Z-3998910692",
    "title": "New paper mentioning Qwen: A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.15254",
    "content_text": "New paper mentioning Qwen: A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2514010417",
+   "id": "2026-12-11T00:41:49Z-1652047262",
    "title": "New paper mentioning Qwen: Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14957",
    "content_text": "New paper mentioning Qwen: Whose Efficiency Counts? Human References and Time Criteria in Comparing Computer-Use Agents"
   },
   {
-   "id": "2026-12-11T00:41:49Z-3738560126",
+   "id": "2026-12-11T00:41:49Z-3116417501",
    "title": "New paper mentioning Qwen: ChartEvidence: When a Chart No Longer Determines the Answer",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14930",
    "content_text": "New paper mentioning Qwen: ChartEvidence: When a Chart No Longer Determines the Answer"
   },
   {
-   "id": "2026-12-11T00:41:49Z-1650478733",
+   "id": "2026-12-11T00:41:49Z-1010137259",
    "title": "HN front-page (630 pts): Qwen-SVG",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50837516",
    "content_text": "HN front-page (630 pts): Qwen-SVG"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2794813963",
+   "id": "2026-12-11T00:41:49Z-3479578390",
    "title": "HN front-page (57 pts): Qwen 4 Is Looped?",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50770858",
    "content_text": "HN front-page (57 pts): Qwen 4 Is Looped?"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2118744331",
+   "id": "2026-12-11T00:41:49Z-2250405053",
    "title": "HN front-page (451 pts): Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50826435",
    "content_text": "HN front-page (451 pts): Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2284417776",
+   "id": "2026-12-11T00:41:49Z-1005831988",
    "title": "New paper mentioning GLM-: Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14239",
    "content_text": "New paper mentioning GLM-: Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks"
   },
   {
-   "id": "2026-12-11T00:41:49Z-3172035896",
+   "id": "2026-12-11T00:41:49Z-895097699",
    "title": "New paper mentioning GLM-: What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.13402",
    "content_text": "New paper mentioning GLM-: What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in Financial Numerical QA"
   },
   {
-   "id": "2026-12-11T00:41:49Z-584362084",
+   "id": "2026-12-11T00:41:49Z-3782704774",
    "title": "New paper mentioning GLM-: ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.09708",
    "content_text": "New paper mentioning GLM-: ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2117349436",
+   "id": "2026-12-11T00:41:49Z-3034718389",
    "title": "New paper mentioning GLM-: AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.09625",
    "content_text": "New paper mentioning GLM-: AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization"
   },
   {
-   "id": "2026-12-11T00:41:49Z-3367122977",
+   "id": "2026-12-11T00:41:49Z-3269646003",
    "title": "HN front-page (401 pts): Gemini Transcribe 1",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50841026",
    "content_text": "HN front-page (401 pts): Gemini Transcribe 1"
   },
   {
-   "id": "2026-12-11T00:41:49Z-1511724698",
+   "id": "2026-12-11T00:41:49Z-3605634153",
    "title": "HN front-page (171 pts): Programming Vehicles in Games",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50837498",
    "content_text": "HN front-page (171 pts): Programming Vehicles in Games"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2402231250",
+   "id": "2026-12-11T00:41:49Z-136725417",
    "title": "HN front-page (241 pts): Proofs for Free",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50826406",
    "content_text": "HN front-page (241 pts): Proofs for Free"
   },
   {
-   "id": "2026-12-11T00:41:49Z-4268086654",
+   "id": "2026-12-11T00:41:49Z-1200714039",
    "title": "HN front-page (839 pts): Why are we taking AI executives seriously?",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50822944",
    "content_text": "HN front-page (839 pts): Why are we taking AI executives seriously?"
   },
   {
-   "id": "2026-12-11T00:41:49Z-441681826",
+   "id": "2026-12-11T00:41:49Z-105815169",
    "title": "HN front-page (307 pts): GameStop exits its entire Bitcoin position at below purchase price",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50816784",
    "content_text": "HN front-page (307 pts): GameStop exits its entire Bitcoin position at below purchase price"
   },
   {
-   "id": "2026-12-11T00:41:49Z-1793120882",
+   "id": "2026-12-11T00:41:49Z-3375911176",
    "title": "New paper mentioning MiniMax: A GPU-Mirror-Prox Solver for Continuous Network Routing and Design",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.15305",
    "content_text": "New paper mentioning MiniMax: A GPU-Mirror-Prox Solver for Continuous Network Routing and Design"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2512740045",
+   "id": "2026-12-11T00:41:49Z-2769392158",
    "title": "New paper mentioning MiniMax: KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.15049",
    "content_text": "New paper mentioning MiniMax: KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2551528933",
+   "id": "2026-12-11T00:41:49Z-674348403",
    "title": "New paper mentioning MiniMax: Nested Learning as a Clocked Neural ODE: Convergence and Sparse Updates",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14959",
    "content_text": "New paper mentioning MiniMax: Nested Learning as a Clocked Neural ODE: Convergence and Sparse Updates"
   },
   {
-   "id": "2026-12-11T00:41:49Z-3608421006",
+   "id": "2026-12-11T00:41:49Z-1707200878",
    "title": "New paper mentioning MiniMax: Robust bounds on variance products under restricted unitary control",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14948",
    "content_text": "New paper mentioning MiniMax: Robust bounds on variance products under restricted unitary control"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2661650028",
+   "id": "2026-12-11T00:41:49Z-2104483836",
    "title": "New paper mentioning MiniMax: Object Anchor:Scaling Instance-Centric Generative Video Rendering",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.14777",
    "content_text": "New paper mentioning MiniMax: Object Anchor:Scaling Instance-Centric Generative Video Rendering"
   },
   {
-   "id": "2026-12-11T00:41:49Z-14756600",
+   "id": "2026-12-11T00:41:49Z-3554760393",
    "title": "HN front-page (54 pts): Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50807502",
    "content_text": "HN front-page (54 pts): Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents"
   },
   {
-   "id": "2026-12-11T00:41:49Z-4134939985",
+   "id": "2026-12-11T00:41:49Z-4012105372",
    "title": "HN front-page (77 pts): Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50774390",
    "content_text": "HN front-page (77 pts): Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
   },
   {
-   "id": "2026-12-11T00:41:49Z-2441317946",
+   "id": "2026-12-11T00:41:49Z-1891062126",
    "title": "New paper mentioning MiniCPM: Query-Aware Layer Pruning for On-Device Video VLMs",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.12571",
    "content_text": "New paper mentioning MiniCPM: Query-Aware Layer Pruning for On-Device Video VLMs"
   },
   {
-   "id": "2026-12-11T00:41:49Z-556217932",
+   "id": "2026-12-11T00:41:49Z-493616921",
    "title": "New paper mentioning MiniCPM: Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "http://arxiv.org/abs/2612.08495",
    "content_text": "New paper mentioning MiniCPM: Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models"
   },
   {
-   "id": "2026-12-11T00:41:49Z-382069644",
+   "id": "2026-12-11T00:41:49Z-1492969253",
    "title": "HN front-page (265 pts): AlphaFold Kinome: Mapping the internal wiring of the cell",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50838361",
    "content_text": "HN front-page (265 pts): AlphaFold Kinome: Mapping the internal wiring of the cell"
   },
   {
-   "id": "2026-12-11T00:41:49Z-1096409379",
+   "id": "2026-12-11T00:41:49Z-3969543926",
    "title": "HN front-page (1271 pts): The internet needs new locks. Don't let NSA pick them",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50826306",
    "content_text": "HN front-page (1271 pts): The internet needs new locks. Don't let NSA pick them"
   },
   {
-   "id": "2026-12-11T00:41:49Z-1898924918",
+   "id": "2026-12-11T00:41:49Z-2722803331",
    "title": "HN front-page (111 pts): Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
    "date_published": "2026-12-11T00:41:49Z",
    "url": "https://news.ycombinator.com/item?id=50816582",
    "content_text": "HN front-page (111 pts): Amazon, Microsoft and Google now hold more IPv4 addresses than the US military"
   },
   {
-   "id": "2026-12-11T00:41:38Z-3069492780",
+   "id": "2026-12-11T00:41:38Z-1467316117",
    "title": "Trending outside tracked labs: CohereLabs/cohere-transcribe-2.0 (15,019 downloads)",
    "date_published": "2026-12-11T00:41:38Z",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
    "content_text": "Trending outside tracked labs: CohereLabs/cohere-transcribe-2.0 (15,019 downloads)"
   },
   {
-   "id": "2026-12-11T00:41:38Z-2074863539",
+   "id": "2026-12-11T00:41:38Z-3256198157",
    "title": "Trending outside tracked labs: ideogram-ai/Ideogram-4.6-dev (1,481 downloads)",
    "date_published": "2026-12-11T00:41:38Z",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
    "content_text": "Trending outside tracked labs: ideogram-ai/Ideogram-4.6-dev (1,481 downloads)"
   },
   {
-   "id": "2026-12-11T00:41:38Z-511899839",
+   "id": "2026-12-11T00:41:38Z-207534708",
    "title": "Trending outside tracked labs: Nanbeige/Nanbeige4.3-3B (2,847 downloads)",
    "date_published": "2026-12-11T00:41:38Z",
    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
    "content_text": "Trending outside tracked labs: Nanbeige/Nanbeige4.3-3B (2,847 downloads)"
   },
   {
-   "id": "2026-12-11T00:41:38Z-639075887",
+   "id": "2026-12-11T00:41:38Z-3466680038",
    "title": "Trending outside tracked labs: ideogram-ai/Ideogram-4.6-dev-Comfy (28,623 downloads)",
    "date_published": "2026-12-11T00:41:38Z",
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
    "content_text": "Trending outside tracked labs: ideogram-ai/Ideogram-4.6-dev-Comfy (28,623 downloads)"
   },
   {
-   "id": "2026-12-11T00:41:38Z-1984222028",
+   "id": "2026-12-11T00:41:38Z-3897938700",
    "title": "Trending outside tracked labs: CohereLabs/cohere-transcribe-2.0-nano (12,461 downloads)",
    "date_published": "2026-12-11T00:41:38Z",
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
