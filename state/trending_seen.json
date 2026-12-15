@@ -343,9 +343,27 @@
     "RadixArk/Qwen4-35B-A3B-Dflash2",
     "Nanbeige/Nanbeige4.3-3B-GGUF",
     "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-    "facebook/dinov3-vith16plus-pretrain-lvd1689m"
+    "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+    "ACE-Music/ACE-Music-V1-Flash",
+    "ukisai/Swift-Qwen4-35B-A3B",
+    "thinkingmachines/Inkling-2-Mini-Base",
+    "Cloudflare/clef-2",
+    "SteelmanLabs/Dexter-1-0.8B",
+    "BILGEM-AI/Bilge-9B-base",
+    "weightspacelabs/theta-3B",
+    "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+    "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+    "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+    "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+    "Comfy-Org/Direct3D-v3",
+    "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+    "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "Zyphra/ZAYA1.5-8B-Diffusion",
+    "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+    "llamaindex/OCRia-nano",
+    "oracomputing/Qwen4-35B-A3B-Ora-GGUF"
   ],
-  "last_run": "2026-12-11T00:41:38Z",
+  "last_run": "2026-12-15T04:02:25Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -1876,6 +1894,96 @@
       "id": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
       "at": "2026-12-11T00:41:38Z",
       "downloads": 50688
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 5367
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 3300
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini-Base",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 4565
+    },
+    {
+      "id": "Cloudflare/clef-2",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 1537
+    },
+    {
+      "id": "SteelmanLabs/Dexter-1-0.8B",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 1250
+    },
+    {
+      "id": "BILGEM-AI/Bilge-9B-base",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 4685
+    },
+    {
+      "id": "weightspacelabs/theta-3B",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 4242
+    },
+    {
+      "id": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 101865
+    },
+    {
+      "id": "huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 1366082
+    },
+    {
+      "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 674223
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 194686
+    },
+    {
+      "id": "Comfy-Org/Direct3D-v3",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 28029
+    },
+    {
+      "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 75347
+    },
+    {
+      "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 77815
+    },
+    {
+      "id": "Zyphra/ZAYA1.5-8B-Diffusion",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 1973
+    },
+    {
+      "id": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 85701
+    },
+    {
+      "id": "llamaindex/OCRia-nano",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 52450
+    },
+    {
+      "id": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+      "at": "2026-12-15T04:02:25Z",
+      "downloads": 96760
     }
   ]
 }

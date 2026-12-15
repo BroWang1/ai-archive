@@ -459,7 +459,8 @@
     "http://arxiv.org/abs/2612.14948",
     "http://arxiv.org/abs/2612.14777",
     "http://arxiv.org/abs/2612.12571",
-    "http://arxiv.org/abs/2612.08495"
+    "http://arxiv.org/abs/2612.08495",
+    "http://arxiv.org/abs/2612.20818"
   ],
   "hn_seen": [
     "49735410",
@@ -818,7 +819,22 @@
     "50774390",
     "50838361",
     "50826306",
-    "50816582"
+    "50816582",
+    "50890044",
+    "50889013",
+    "50888693",
+    "50836838",
+    "50840628",
+    "50896804",
+    "50893397",
+    "50893169",
+    "50892628",
+    "50891904",
+    "50891739",
+    "50879862",
+    "50864711",
+    "50864434",
+    "50856949"
   ],
   "log": [
     {
@@ -5314,8 +5330,104 @@
       "at": "2026-12-11T00:41:49Z",
       "text": "HN front-page (111 pts): Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",
       "url": "https://news.ycombinator.com/item?id=50816582"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (170 pts): DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://news.ycombinator.com/item?id=50890044"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (1960 pts): DeepSeek-v4.1-Flash-1214",
+      "url": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (78 pts): DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://news.ycombinator.com/item?id=50888693"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (482 pts): DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://news.ycombinator.com/item?id=50836838"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (82 pts): Show HN: Cekura \u2013 Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (227 pts): MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://news.ycombinator.com/item?id=50896804"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (172 pts): Show HN: Grad \u2013 open-source post-training stack for developers",
+      "url": "https://news.ycombinator.com/item?id=50893397"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (454 pts): Gemini Agent",
+      "url": "https://news.ycombinator.com/item?id=50893169"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (111 pts): Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "url": "https://news.ycombinator.com/item?id=50892628"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (67 pts): LLM Memory Calculator",
+      "url": "https://news.ycombinator.com/item?id=50891904"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (66 pts): Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+      "url": "https://news.ycombinator.com/item?id=50891739"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "New paper mentioning InternLM: Evaluation Framework of Mathematical Reasoning in Vision and Language Models",
+      "url": "http://arxiv.org/abs/2612.20818"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (444 pts): AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://news.ycombinator.com/item?id=50879862"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (129 pts): What the old internet was and why it was better",
+      "url": "https://news.ycombinator.com/item?id=50864711"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (234 pts): Show HN: Building a peer to peer \"internet\"",
+      "url": "https://news.ycombinator.com/item?id=50864434"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-15T04:02:34Z",
+      "text": "HN front-page (121 pts): RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://news.ycombinator.com/item?id=50856949"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-11T00:41:49Z"
+  "last_run": "2026-12-15T04:02:34Z"
 }
