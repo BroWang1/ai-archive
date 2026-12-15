@@ -71,6 +71,12 @@
       "text": "This week aiarchive.info captured 34 open-weight models, led by tencent's Hy-Embodied-Apexio-1.0 line (nano, s, and m sizes across hy05, rynn1.1, and umt5 variants) and its WeMM-Decision models at 4B, 9B, 27B, and 35B-A3B. inclusionAI contributed SingVL_S1_27B (plus a GGUF build), Ling-3.2-flash, and LemonDecider-4B-preview, while Qwen released Qwen4-35B-A3B and an FP8 version and openbmb posted MiniCPM5-15B-A2.5B with SFT and Midtrain checkpoints. No mirrors or alerts were recorded; radar signals included a HN front-page post on running an unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "url": "https://github.com/BroWang1/ai-archive/issues",
       "action": "details"
+    },
+    {
+      "at": "2026-12-15T13:20:11Z",
+      "text": "This week aiarchive.info captured 23 open-weight models, 22 of them from Tencent: the WeMM-Embedding and WeMM-Embedding-Omni families (0.9B to 35B-A3B, with GGUF and FP8 variants), WeMM-Ecom-0.8B-GGUF, Hy-Embodied-Apexio-1.0-nano-umt5, and WePocketModel1.0-2B-MLX-4bit. Also captured were deepseek-ai/DeepSeek-V4.1-Flash-1214 and internlm/Sage-Evolve-35B. Nothing was mirrored this week and no alerts were raised.",
+      "url": "https://github.com/BroWang1/ai-archive/issues",
+      "action": "details"
     }
   ]
 }
