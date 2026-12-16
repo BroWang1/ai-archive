@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-16T01:22:24Z",
+  "kind": "capture",
+  "text": "Captured tencent/Hy-Embodied-Apexio-1.0-nano-umt5 \u2014 1 GB manifested, license: unclassified",
+  "url": "https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
+  "action": "view / download"
+ },
+ {
   "at": "2026-12-15T13:20:11Z",
   "kind": "digest",
   "text": "This week aiarchive.info captured 23 open-weight models, 22 of them from Tencent: the WeMM-Embedding and WeMM-Embedding-Omni families (0.9B to 35B-A3B, with GGUF and FP8 variants), WeMM-Ecom-0.8B-GGUF, Hy-Embodied-Apexio-1.0-nano-umt5, and WePocketModel1.0-2B-MLX-4bit. Also captured were deepseek-ai/DeepSeek-V4.1-Flash-1214 and internlm/Sage-Evolve-35B. Nothing was mirrored this week and no alerts were raised.",
@@ -270,13 +277,6 @@
   "kind": "paper",
   "text": "New paper mentioning DeepSeek: A2SI: Designing Agent-to-Software Interfaces",
   "url": "http://arxiv.org/abs/2612.14773",
-  "action": "read"
- },
- {
-  "at": "2026-12-11T00:41:49Z",
-  "kind": "paper",
-  "text": "New paper mentioning DeepSeek: SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders",
-  "url": "http://arxiv.org/abs/2612.14434",
   "action": "read"
  }
 ]
