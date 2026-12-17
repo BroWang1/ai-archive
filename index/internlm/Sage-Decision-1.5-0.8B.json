@@ -1,0 +1,156 @@
+{
+  "repo_id": "internlm/Sage-Decision-1.5-0.8B",
+  "canonical_org": "internlm",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "b4a3e6d39d7f358b1f589fad653d6f7b3d0f07a5",
+      "captured_at": "2026-12-17T14:37:24Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/internlm/Sage-Decision-1.5-0.8B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2e68-8Hc9vB9Qp1tqVtTjXVQ8m8lfy3M\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE-QWEN",
+        "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 101,
+          "sha256": "a0e948ca693c63e0b5139f66bd709003cbcf8bc764acb1ee687a552885c8fe2c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11558,
+          "sha256": "c27d4b53f2965a962819c0ab91a4717aec2848d58a5163c19f1343b85f59ff7c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE-QWEN",
+          "size": 11544,
+          "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 10722,
+          "sha256": "14c7754533c68cd83762f5d9de6ba3af21a91ed6735f2b25729f265ef68ad773",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7755,
+          "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2784,
+          "sha256": "db02e813706061667dd9a68b11dbbd2baa0acac165b3637ba62e76683dfad521",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference.py",
+          "size": 25965,
+          "sha256": "c8cf07d4e8532a6a3e40becd48189dace70980b67f51248fce304118fd1961b3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-language-0001-save_rank0.safetensors",
+          "size": 1504827576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-projector-0001-save_rank0.safetensors",
+          "size": 25177720,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-vision-0001-save_rank0.safetensors",
+          "size": 176024696,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 50211,
+          "sha256": "f71a08fca77f74382c1b358bbf958bdbc9f82008c1bd7e9a842fc412eeec3ba9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 69,
+          "sha256": "a07f8990947cc3fa39800d510ebc6b995a15466656e339b485c0a632ef4cdb6e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989724,
+          "sha256": "43d60aa08045cab4d8165c8d104ea2badefa956be2750be0dcb0daa86dc9786e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 7500,
+          "sha256": "5ce7343f1e37a556bd0839385c2a1447292a77bb11229d7d17fd1dc26ffa5d5c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1736224718,
+      "weight_bytes": 1706029992,
+      "snapshot_dir": "snapshots/internlm/Sage-Decision-1.5-0.8B/b4a3e6d39d7f358b1f589fad653d6f7b3d0f07a5/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

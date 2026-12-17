@@ -1,0 +1,234 @@
+{
+  "repo_id": "internlm/Sage-Decision-1.5-27B",
+  "canonical_org": "internlm",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "455842e3e4e728536369920554037de8e3df6936",
+      "captured_at": "2026-12-17T14:37:09Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/internlm/Sage-Decision-1.5-27B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"3f3d-alru60XupzpvrM0/TpLIu4BDkh8\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE-QWEN",
+        "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 101,
+          "sha256": "a0e948ca693c63e0b5139f66bd709003cbcf8bc764acb1ee687a552885c8fe2c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11558,
+          "sha256": "c27d4b53f2965a962819c0ab91a4717aec2848d58a5163c19f1343b85f59ff7c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE-QWEN",
+          "size": 11544,
+          "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 10716,
+          "sha256": "3c59b809d5b9695bb6eeece291b059e0bef8b4a00cab0a475eb485a948b5bca5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 8952,
+          "sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 3936,
+          "sha256": "b228cfc5a52cd1d50fee74161247e6431f754703b18d952c4cbec54871ff90f9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 202,
+          "sha256": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference.py",
+          "size": 25964,
+          "sha256": "ce3eca94821e4bf81a87f03a342cba2d5e76f8afa052816e440eb0af5776633b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-language-0001-save_rank0.safetensors",
+          "size": 4243758952,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0002-save_rank0.safetensors",
+          "size": 4209082456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0003-save_rank0.safetensors",
+          "size": 4220736776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0004-save_rank0.safetensors",
+          "size": 4167220824,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0005-save_rank0.safetensors",
+          "size": 4198700520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0006-save_rank0.safetensors",
+          "size": 4167220824,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0007-save_rank0.safetensors",
+          "size": 4198700528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0008-save_rank0.safetensors",
+          "size": 4167220824,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0009-save_rank0.safetensors",
+          "size": 4220736824,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0010-save_rank0.safetensors",
+          "size": 4145184528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0011-save_rank0.safetensors",
+          "size": 4220736824,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0012-save_rank0.safetensors",
+          "size": 4167220824,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0013-save_rank0.safetensors",
+          "size": 3465587624,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-projector-0001-save_rank0.safetensors",
+          "size": 89677944,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-vision-0001-save_rank0.safetensors",
+          "size": 831819240,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 126973,
+          "sha256": "99036bd9d67b6c80752bf69c49cd6d0c614d366aace7a78b77e057d9aa5c36c9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 69,
+          "sha256": "a07f8990947cc3fa39800d510ebc6b995a15466656e339b485c0a632ef4cdb6e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989724,
+          "sha256": "43d60aa08045cab4d8165c8d104ea2badefa956be2750be0dcb0daa86dc9786e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 7500,
+          "sha256": "5ce7343f1e37a556bd0839385c2a1447292a77bb11229d7d17fd1dc26ffa5d5c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 54743879544,
+      "weight_bytes": 54713605512,
+      "snapshot_dir": "snapshots/internlm/Sage-Decision-1.5-27B/455842e3e4e728536369920554037de8e3df6936/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

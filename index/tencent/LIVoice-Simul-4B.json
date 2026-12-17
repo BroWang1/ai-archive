@@ -1,0 +1,210 @@
+{
+  "repo_id": "tencent/LIVoice-Simul-4B",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+      "captured_at": "2026-12-17T14:36:59Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/LIVoice-Simul-4B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"34d6-S8FriqUTKpu7LLbk3gWMH2cIz5E\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "75767c818c0001d02981494351c9b07a626f341bd71b35cd84f72eaedacfc1da",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "restricted",
+        "freedom_note": "Gated repo: access requires accepting the author's terms"
+      },
+      "gate_terms_sha256": "629a48270fc6df96e7b696fc8887c3f2ca4e6740078eff4cefa0609444fcb46a",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1773,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11892,
+          "sha256": "75767c818c0001d02981494351c9b07a626f341bd71b35cd84f72eaedacfc1da",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 12050,
+          "sha256": "cab5456a7fa520df8ef4ed8bec0c0cef4ec1253fb931eb859a2ec60385ae10a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README_ZH.md",
+          "size": 10347,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "added_tokens.json",
+          "size": 1836,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "assets/eval/fig1-fleurs-overview.png",
+          "size": 186451,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "assets/eval/fig4-fleurs-by-direction.png",
+          "size": 196962,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "assets/livoice-logo.png",
+          "size": 1493636,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7756,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 4328,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 147,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353273,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "model-00001-of-00003.safetensors",
+          "size": 4954615352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00003.safetensors",
+          "size": 4419889176,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00003.safetensors",
+          "size": 3262575432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 112077,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 6512,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "speech_decoder/campplus.onnx",
+          "size": 28303423,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "speech_decoder/cosyvoice3.yaml",
+          "size": 6934,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "speech_decoder/flow.pt",
+          "size": 1329116148,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "speech_decoder/hift.pt",
+          "size": 83202622,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "speech_decoder/manifest.json",
+          "size": 192,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "speech_decoder/speech_tokenizer_v3.onnx",
+          "size": 969451503,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19996469,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 14840,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 5234494,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        },
+        {
+          "path": "voxtral_processor_config.json",
+          "size": 138,
+          "sha256": null,
+          "kind": "gated-no-snapshot"
+        }
+      ],
+      "total_bytes": 15077805763,
+      "weight_bytes": 15047153656,
+      "snapshot_dir": "snapshots/tencent/LIVoice-Simul-4B/a132ea1882f9787da1471b8dc01e9df801d59fed/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

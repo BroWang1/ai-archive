@@ -1,0 +1,12 @@
+{
+  "processor_class": "YoutuVLMoEProcessor",
+  "image_processor_type": "Qwen2VLImageProcessorFast",
+  "video_processor_type": "Qwen3VLVideoProcessor",
+  "vision_embedder_type": "qwen3_vit",
+  "native_embedder_patch_size": 16,
+  "native_embedder_use_fine_patch": true,
+  "legacy_spatial_merge_size": 2,
+  "auto_map": {
+    "AutoProcessor": "processing_youtu_vl_moe.YoutuVLMoEProcessor"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "repo_id": "internlm/Sage-Decision-1.5-9B",
+  "canonical_org": "internlm",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "0ff9435aca4c1bb4048224085e67606748a417b2",
+      "captured_at": "2026-12-17T14:37:13Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/internlm/Sage-Decision-1.5-9B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"330e-kOHvvrTpquFH/LfEKUNi93FnvIc\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE-QWEN",
+        "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 101,
+          "sha256": "a0e948ca693c63e0b5139f66bd709003cbcf8bc764acb1ee687a552885c8fe2c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11558,
+          "sha256": "c27d4b53f2965a962819c0ab91a4717aec2848d58a5163c19f1343b85f59ff7c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE-QWEN",
+          "size": 11544,
+          "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 10708,
+          "sha256": "0473e1c10f05e1d304e7f78db6f536a74f2bf75e1849b3bb5e489663c4d4f596",
+          "kind": "snapshot"
+        },
+        {
+          "path": "added_tokens.json",
+          "size": 959,
+          "sha256": "ab2e9b1c90c5ca600e19c289b004270037136ae80bc3dec86dfed5c9c9bf180b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7756,
+          "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2959,
+          "sha256": "811b83a5895eb1a71ea7e8b1d589871e0c76a11e58c097441d4dbb2983106ab7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference.py",
+          "size": 25963,
+          "sha256": "7aa87462d2306f0ac25cc974e90553c086f1a7e4f604ad5df17da9ccecea3344",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353273,
+          "sha256": "3bd640ba6d8da8f5844f3548b7e2184fc664dd670e1447e425a48dbaaad1ef43",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-language-0001-save_rank0.safetensors",
+          "size": 4234580240,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0002-save_rank0.safetensors",
+          "size": 4199125696,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0003-save_rank0.safetensors",
+          "size": 4215396640,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0004-save_rank0.safetensors",
+          "size": 3224322216,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-language-0005-save_rank0.safetensors",
+          "size": 2034237592,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-projector-0001-save_rank0.safetensors",
+          "size": 80238712,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-vision-0001-save_rank0.safetensors",
+          "size": 831819240,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 79181,
+          "sha256": "f31e18fa3218d9f02c64b799d3976d8b5b2b5c3e5cc3ce4b4109333da3c7d732",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 69,
+          "sha256": "a07f8990947cc3fa39800d510ebc6b995a15466656e339b485c0a632ef4cdb6e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 886,
+          "sha256": "b45d5199bdc04263268574be822f8d8d17f1ad18814ecff93ccb18637bd66a6d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989724,
+          "sha256": "43d60aa08045cab4d8165c8d104ea2badefa956be2750be0dcb0daa86dc9786e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 7500,
+          "sha256": "5ce7343f1e37a556bd0839385c2a1447292a77bb11229d7d17fd1dc26ffa5d5c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 5234494,
+          "sha256": "4ab0d5c096294054b66444a116a20baf6e29998fc1fae410ffe4b6fadbc56b5c",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 18848457786,
+      "weight_bytes": 18819720336,
+      "snapshot_dir": "snapshots/internlm/Sage-Decision-1.5-9B/0ff9435aca4c1bb4048224085e67606748a417b2/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

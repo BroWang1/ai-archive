@@ -912,6 +912,7 @@
       "tencent/Hy4-preview-FP8",
       "tencent/InstantCharacter",
       "tencent/KaLM-Embedding-Gemma3-12B-2511",
+      "tencent/LIVoice-Simul-4B",
       "tencent/MimicMotion",
       "tencent/OmniEVIE-4B",
       "tencent/POINTS-GUI-G",
@@ -1036,7 +1037,8 @@
       "tencent/Youtu-Parsing",
       "tencent/Youtu-Parsing-Omni",
       "tencent/Youtu-VL-4B-Instruct",
-      "tencent/Youtu-VL-4B-Instruct-GGUF"
+      "tencent/Youtu-VL-4B-Instruct-GGUF",
+      "tencent/Youtu-VL-A4B-Base"
     ],
     "MiniMaxAI": [
       "MiniMaxAI/MiniMax-H3",
@@ -1126,6 +1128,11 @@
       "internlm/SIM_COT-LLaMA3-CODI-8B",
       "internlm/SWE-Fixer-Editor-72B",
       "internlm/SWE-Fixer-Retriever-7B",
+      "internlm/Sage-Decision-1.5-0.8B",
+      "internlm/Sage-Decision-1.5-27B",
+      "internlm/Sage-Decision-1.5-2B",
+      "internlm/Sage-Decision-1.5-4B",
+      "internlm/Sage-Decision-1.5-9B",
       "internlm/Sage-Evolve-35B",
       "internlm/Sage-Interaction",
       "internlm/Sage-Med-Preview",
@@ -2244,6 +2251,7 @@
       "BAAI/SegVol",
       "BAAI/ShareRobot-Bench",
       "BAAI/Stage1_and_Stage2_Weights",
+      "BAAI/Tac-vla",
       "BAAI/URSA-0.6B-FSQ320",
       "BAAI/URSA-0.6B-IBQ1024",
       "BAAI/URSA-1.7B-FSQ320",
@@ -2310,5 +2318,5 @@
     ]
   },
   "first_run_done": true,
-  "last_run": "2026-12-15T04:02:18Z"
+  "last_run": "2026-12-17T14:36:57Z"
 }

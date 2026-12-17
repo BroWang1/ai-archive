@@ -1,0 +1,8 @@
+The context lines in integration/tactile.patch come from Physical Intelligence's
+openpi project, src/openpi/models_pytorch/pi0_pytorch.py, revision
+215abfb217dbac7d5f1273282331b9b1866c0479.
+https://github.com/Physical-Intelligence/openpi
+The upstream license is reproduced in LICENSE.txt.
+
+Modifications in the patch add an optional callable before the final action
+projection in both training and sampling. No upstream model weights are bundled.

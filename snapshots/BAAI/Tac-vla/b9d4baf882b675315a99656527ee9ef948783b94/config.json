@@ -1,0 +1,7 @@
+{
+  "tactile_input": "point_cloud_xyz",
+  "fusion_mode": "gated",
+  "max_age_ms": 100.0,
+  "num_steps": 10,
+  "seed": 47
+}

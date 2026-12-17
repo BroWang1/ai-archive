@@ -1,0 +1,156 @@
+{
+  "repo_id": "BAAI/Tac-vla",
+  "canonical_org": "BAAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "b9d4baf882b675315a99656527ee9ef948783b94",
+      "captured_at": "2026-12-17T14:37:28Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/BAAI/Tac-vla?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"87b-GQkRbH9EkSsCaAA9Iqf9c5dHk6Q\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": null,
+        "file": "integration/LICENSE.txt",
+        "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+        "redistributable": false,
+        "obligations": [],
+        "freedom": "unlicensed",
+        "freedom_note": "No license tag and no file \u2014 cannot redistribute"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        },
+        {
+          "path": ".gitignore",
+          "size": 214,
+          "sha256": "1e894bf0c1f8561f38554020ffe848448f39d94b3fc436d7ed02bf696cb8d6fb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 1111,
+          "sha256": "7b7b29470dd4202243df2aa4f51d887e471ff9eaa7bad91e48dfbef1eed67c7f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 123,
+          "sha256": "88c2c16511e9726a6bd18b921510d7de9a3d1fd59c603496a50fec46b673c011",
+          "kind": "snapshot"
+        },
+        {
+          "path": "docs/RUNNING.md",
+          "size": 7163,
+          "sha256": "8a4b2e98535e05474e40e43c8f963d89071aea74e98c850b16059d10eddd4289",
+          "kind": "snapshot"
+        },
+        {
+          "path": "integration/LICENSE.txt",
+          "size": 11356,
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "integration/NOTICE.txt",
+          "size": 447,
+          "sha256": "ad7bed9019884cb3c51b179a583d23f96529d12b6a8dbfebb98b5c12e356d044",
+          "kind": "snapshot"
+        },
+        {
+          "path": "integration/tactile.patch",
+          "size": 2340,
+          "sha256": "5502a5bd9bd6e8b09d258fac2c1951ac6d137ac80a802097ab9e8ebcbe322505",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 114,
+          "sha256": "da9dd80a10d23f79f89fd8522ff179d30ae6bed35ac0728bd4aa3f0d845d735b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tac_vla/__init__.py",
+          "size": 209,
+          "sha256": "b8d2fe253a1e14278d1d00b90933637c0ac9c646f20fcd2011aded811d866ffc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tac_vla/cli.py",
+          "size": 8076,
+          "sha256": "a77a6f8f6078d45823894dff1902847a7ca5d22593e09eb671bdaf958899895c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tac_vla/config.py",
+          "size": 1927,
+          "sha256": "eb26f36e10137536e98cdded98e79914f6126273c3d12edc290788ce32c8a158",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tac_vla/demo.py",
+          "size": 2828,
+          "sha256": "edf83455f89fda39a240b4d30cf866116f7c224240dcdeca1b5f61d0986d4692",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tac_vla/fusion.py",
+          "size": 5551,
+          "sha256": "4dac808be121e3dd64b40feeda4922c5423140957462296f040a4664657e3699",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tac_vla/policy.py",
+          "size": 5887,
+          "sha256": "7667a5a635c296194016fd285ccfff991eea3dd905f1cfe2b6b14c45ff3b4489",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tests/check_openpi.py",
+          "size": 8605,
+          "sha256": "81c7b2b35b91a31baa94faebffb8b968ed8ced5af124f20de37bf3418934e628",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tests/test_config.py",
+          "size": 3485,
+          "sha256": "b5acb4b300e95f3f9d696cfc76c4305a69359c85b2262e254a2af7cea6fee86c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tests/test_fusion.py",
+          "size": 6584,
+          "sha256": "24b4af2eecbdf383438514aa64bd1b2bfc2deed3b705427273cda2b6684680be",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 67539,
+      "weight_bytes": 0,
+      "snapshot_dir": "snapshots/BAAI/Tac-vla/b9d4baf882b675315a99656527ee9ef948783b94/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

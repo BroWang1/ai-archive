@@ -361,9 +361,22 @@
     "Zyphra/ZAYA1.5-8B-Diffusion",
     "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB",
     "llamaindex/OCRia-nano",
-    "oracomputing/Qwen4-35B-A3B-Ora-GGUF"
+    "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
+    "LoyalAI/loyal-6gb",
+    "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+    "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+    "fishaudio/realtime1-mini-thinker",
+    "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "Sandflow/dust-research-v1-9b",
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+    "ukisai/Swift-Qwen4-35B-A3B-GGUF",
+    "naklecha/caramel-2",
+    "BILGEM-AI/Bilge-embedding-1B",
+    "nvidia/Qwen4-35B-A3B-NVFP4",
+    "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+    "nokeepai/Qwen4-35B-A3B-Unbound"
   ],
-  "last_run": "2026-12-15T04:02:25Z",
+  "last_run": "2026-12-17T14:37:32Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -1984,6 +1997,71 @@
       "id": "oracomputing/Qwen4-35B-A3B-Ora-GGUF",
       "at": "2026-12-15T04:02:25Z",
       "downloads": 96760
+    },
+    {
+      "id": "LoyalAI/loyal-6gb",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 90204
+    },
+    {
+      "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 1021422
+    },
+    {
+      "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 5347
+    },
+    {
+      "id": "fishaudio/realtime1-mini-thinker",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 1418
+    },
+    {
+      "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 269389
+    },
+    {
+      "id": "Sandflow/dust-research-v1-9b",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 1089
+    },
+    {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 2077
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B-GGUF",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 865811
+    },
+    {
+      "id": "naklecha/caramel-2",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 2407
+    },
+    {
+      "id": "BILGEM-AI/Bilge-embedding-1B",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 3537
+    },
+    {
+      "id": "nvidia/Qwen4-35B-A3B-NVFP4",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 3092
+    },
+    {
+      "id": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 1625526
+    },
+    {
+      "id": "nokeepai/Qwen4-35B-A3B-Unbound",
+      "at": "2026-12-17T14:37:32Z",
+      "downloads": 5818
     }
   ]
 }

@@ -460,7 +460,26 @@
     "http://arxiv.org/abs/2612.14777",
     "http://arxiv.org/abs/2612.12571",
     "http://arxiv.org/abs/2612.08495",
-    "http://arxiv.org/abs/2612.20818"
+    "http://arxiv.org/abs/2612.20818",
+    "http://arxiv.org/abs/2612.27096",
+    "http://arxiv.org/abs/2612.26609",
+    "http://arxiv.org/abs/2612.26552",
+    "http://arxiv.org/abs/2612.26417",
+    "http://arxiv.org/abs/2612.26201",
+    "http://arxiv.org/abs/2612.26750",
+    "http://arxiv.org/abs/2612.26237",
+    "http://arxiv.org/abs/2612.26210",
+    "http://arxiv.org/abs/2612.25829",
+    "http://arxiv.org/abs/2612.25729",
+    "http://arxiv.org/abs/2612.26616",
+    "http://arxiv.org/abs/2612.26085",
+    "http://arxiv.org/abs/2612.24976",
+    "http://arxiv.org/abs/2612.26997",
+    "http://arxiv.org/abs/2612.26994",
+    "http://arxiv.org/abs/2612.26989",
+    "http://arxiv.org/abs/2612.26939",
+    "http://arxiv.org/abs/2612.26869",
+    "http://arxiv.org/abs/2612.21977"
   ],
   "hn_seen": [
     "49735410",
@@ -834,7 +853,19 @@
     "50879862",
     "50864711",
     "50864434",
-    "50856949"
+    "50856949",
+    "50922254",
+    "50916885",
+    "50905886",
+    "50925298",
+    "50924202",
+    "50922488",
+    "50921788",
+    "50921547",
+    "50931374",
+    "50929762",
+    "50924121",
+    "50910683"
   ],
   "log": [
     {
@@ -5426,8 +5457,194 @@
       "at": "2026-12-15T04:02:34Z",
       "text": "HN front-page (121 pts): RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
       "url": "https://news.ycombinator.com/item?id=50856949"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning DeepSeek: CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "url": "http://arxiv.org/abs/2612.27096"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning DeepSeek: PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving",
+      "url": "http://arxiv.org/abs/2612.26609"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning DeepSeek: Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models",
+      "url": "http://arxiv.org/abs/2612.26552"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning DeepSeek: XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
+      "url": "http://arxiv.org/abs/2612.26417"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning DeepSeek: A Roofline Analysis of Communication in Distributed LLM Inference",
+      "url": "http://arxiv.org/abs/2612.26201"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (230 pts): New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://news.ycombinator.com/item?id=50922254"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (115 pts): New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://news.ycombinator.com/item?id=50916885"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning Qwen: Silent Failures in Tool-Using LLM Agents",
+      "url": "http://arxiv.org/abs/2612.26750"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning Qwen: DecOne: Fine-Tuning a Small Multimodal Decision Model for Legal-Action Robot Choices and Calibrated Escalation",
+      "url": "http://arxiv.org/abs/2612.26237"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning Qwen: SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "url": "http://arxiv.org/abs/2612.26210"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning Qwen: AsmScout: Learning What to Inspect in Assembly Code under an Evidence Budget",
+      "url": "http://arxiv.org/abs/2612.25829"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning Qwen: From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+      "url": "http://arxiv.org/abs/2612.25729"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (129 pts): Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning GLM-: CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+      "url": "http://arxiv.org/abs/2612.26616"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning GLM-: EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
+      "url": "http://arxiv.org/abs/2612.26085"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning GLM-: Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation",
+      "url": "http://arxiv.org/abs/2612.24976"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (339 pts): Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://news.ycombinator.com/item?id=50925298"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (3569 pts): The end of Anna's Archive",
+      "url": "https://news.ycombinator.com/item?id=50924202"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (158 pts): Ask HN: Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (531 pts): Allstate has been attacked almost continuously by AI tools",
+      "url": "https://news.ycombinator.com/item?id=50921788"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (727 pts): Gemini Titanium",
+      "url": "https://news.ycombinator.com/item?id=50921547"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning MiniMax: Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+      "url": "http://arxiv.org/abs/2612.26997"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning MiniMax: Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.26994"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning MiniMax: Computationally Efficient Minimax Estimation of Sliced Wasserstein Distances",
+      "url": "http://arxiv.org/abs/2612.26989"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning MiniMax: EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+      "url": "http://arxiv.org/abs/2612.26939"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning MiniMax: The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries",
+      "url": "http://arxiv.org/abs/2612.26869"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "New paper mentioning MiniCPM: Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
+      "url": "http://arxiv.org/abs/2612.21977"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (188 pts): Reflections on xkcd's \u201cInternet Friends\u201d",
+      "url": "https://news.ycombinator.com/item?id=50931374"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (76 pts): Xkcd: Internet Friends",
+      "url": "https://news.ycombinator.com/item?id=50929762"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (682 pts): Internet Friends",
+      "url": "https://news.ycombinator.com/item?id=50924121"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-17T14:37:39Z",
+      "text": "HN front-page (284 pts): Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-15T04:02:34Z"
+  "last_run": "2026-12-17T14:37:39Z"
 }

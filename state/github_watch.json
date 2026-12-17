@@ -511,7 +511,8 @@
       "vllm-project/rust-pcre2",
       "vllm-project/vllm-omni-torchtpu",
       "vllm-project/vllm-gr",
-      "vllm-project/DeepEP"
+      "vllm-project/DeepEP",
+      "vllm-project/zero-mismatch-rl"
     ]
   },
   "log": [
@@ -1274,8 +1275,13 @@
       "id": "Tencent-Hunyuan/UniVOE",
       "at": "2026-12-11T00:41:38Z",
       "desc": ""
+    },
+    {
+      "id": "vllm-project/zero-mismatch-rl",
+      "at": "2026-12-17T14:37:32Z",
+      "desc": "Bitwise-identical token probabilities between RL rollout (vLLM) and training"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-15T04:02:25Z"
+  "last_run": "2026-12-17T14:37:32Z"
 }
