@@ -6,280 +6,280 @@
  "description": "Captures, mirrors, takedown alerts and radar signals for open-weight AI models",
  "items": [
   {
-   "id": "2026-12-17T14:37:39Z-3172561154",
+   "id": "2026-12-17T14:37:39Z-342729460",
    "title": "New paper mentioning DeepSeek: CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.27096",
    "content_text": "New paper mentioning DeepSeek: CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents"
   },
   {
-   "id": "2026-12-17T14:37:39Z-4111432169",
+   "id": "2026-12-17T14:37:39Z-2434377279",
    "title": "New paper mentioning DeepSeek: PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26609",
    "content_text": "New paper mentioning DeepSeek: PD Next: Reconciling Prefill and Decode for High-Goodput Sparse-Attention MoE Serving"
   },
   {
-   "id": "2026-12-17T14:37:39Z-4161891106",
+   "id": "2026-12-17T14:37:39Z-2230348844",
    "title": "New paper mentioning DeepSeek: Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26552",
    "content_text": "New paper mentioning DeepSeek: Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1506492664",
+   "id": "2026-12-17T14:37:39Z-1518589762",
    "title": "New paper mentioning DeepSeek: XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26417",
    "content_text": "New paper mentioning DeepSeek: XR-Harness: Unified Embodiment Primitives for Physical Foundation Models"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2590143752",
+   "id": "2026-12-17T14:37:39Z-3577775543",
    "title": "New paper mentioning DeepSeek: A Roofline Analysis of Communication in Distributed LLM Inference",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26201",
    "content_text": "New paper mentioning DeepSeek: A Roofline Analysis of Communication in Distributed LLM Inference"
   },
   {
-   "id": "2026-12-17T14:37:39Z-4001613645",
+   "id": "2026-12-17T14:37:39Z-3111449018",
    "title": "HN front-page (230 pts): New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50922254",
    "content_text": "HN front-page (230 pts): New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2960549245",
+   "id": "2026-12-17T14:37:39Z-4259916530",
    "title": "HN front-page (115 pts): New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50916885",
    "content_text": "HN front-page (115 pts): New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2353070616",
+   "id": "2026-12-17T14:37:39Z-3239747569",
    "title": "New paper mentioning Qwen: Silent Failures in Tool-Using LLM Agents",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26750",
    "content_text": "New paper mentioning Qwen: Silent Failures in Tool-Using LLM Agents"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2666231655",
+   "id": "2026-12-17T14:37:39Z-3233000243",
    "title": "New paper mentioning Qwen: DecOne: Fine-Tuning a Small Multimodal Decision Model for Legal-Action Robot Choices and Calibrated Escalation",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26237",
    "content_text": "New paper mentioning Qwen: DecOne: Fine-Tuning a Small Multimodal Decision Model for Legal-Action Robot Choices and Calibrated Escalation"
   },
   {
-   "id": "2026-12-17T14:37:39Z-153020448",
+   "id": "2026-12-17T14:37:39Z-2112574949",
    "title": "New paper mentioning Qwen: SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26210",
    "content_text": "New paper mentioning Qwen: SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos"
   },
   {
-   "id": "2026-12-17T14:37:39Z-107050517",
+   "id": "2026-12-17T14:37:39Z-723710739",
    "title": "New paper mentioning Qwen: AsmScout: Learning What to Inspect in Assembly Code under an Evidence Budget",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.25829",
    "content_text": "New paper mentioning Qwen: AsmScout: Learning What to Inspect in Assembly Code under an Evidence Budget"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2627693260",
+   "id": "2026-12-17T14:37:39Z-4290297429",
    "title": "New paper mentioning Qwen: From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.25729",
    "content_text": "New paper mentioning Qwen: From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation"
   },
   {
-   "id": "2026-12-17T14:37:39Z-304311345",
+   "id": "2026-12-17T14:37:39Z-2185406182",
    "title": "HN front-page (129 pts): Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50905886",
    "content_text": "HN front-page (129 pts): Show HN: Dedalus Machines \u2013 Putting the E back in EC2"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1039089701",
+   "id": "2026-12-17T14:37:39Z-972683631",
    "title": "New paper mentioning GLM-: CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26616",
    "content_text": "New paper mentioning GLM-: CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1445004045",
+   "id": "2026-12-17T14:37:39Z-531547185",
    "title": "New paper mentioning GLM-: EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26085",
    "content_text": "New paper mentioning GLM-: EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving"
   },
   {
-   "id": "2026-12-17T14:37:39Z-3539162286",
+   "id": "2026-12-17T14:37:39Z-600620886",
    "title": "New paper mentioning GLM-: Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.24976",
    "content_text": "New paper mentioning GLM-: Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1344769235",
+   "id": "2026-12-17T14:37:39Z-4234767741",
    "title": "HN front-page (339 pts): Gemini Live 1 and Gemini Live Duplex 1",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50925298",
    "content_text": "HN front-page (339 pts): Gemini Live 1 and Gemini Live Duplex 1"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2295655283",
+   "id": "2026-12-17T14:37:39Z-552322841",
    "title": "HN front-page (3569 pts): The end of Anna's Archive",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50924202",
    "content_text": "HN front-page (3569 pts): The end of Anna's Archive"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1417463968",
+   "id": "2026-12-17T14:37:39Z-395807928",
    "title": "HN front-page (158 pts): Ask HN: Why is there such glee for AI subsuming humanity?",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50922488",
    "content_text": "HN front-page (158 pts): Ask HN: Why is there such glee for AI subsuming humanity?"
   },
   {
-   "id": "2026-12-17T14:37:39Z-362406916",
+   "id": "2026-12-17T14:37:39Z-4094673037",
    "title": "HN front-page (531 pts): Allstate has been attacked almost continuously by AI tools",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50921788",
    "content_text": "HN front-page (531 pts): Allstate has been attacked almost continuously by AI tools"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2480524183",
+   "id": "2026-12-17T14:37:39Z-3222216882",
    "title": "HN front-page (727 pts): Gemini Titanium",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50921547",
    "content_text": "HN front-page (727 pts): Gemini Titanium"
   },
   {
-   "id": "2026-12-17T14:37:39Z-4224327172",
+   "id": "2026-12-17T14:37:39Z-2393852458",
    "title": "New paper mentioning MiniMax: Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26997",
    "content_text": "New paper mentioning MiniMax: Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1103944717",
+   "id": "2026-12-17T14:37:39Z-89926948",
    "title": "New paper mentioning MiniMax: Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26994",
    "content_text": "New paper mentioning MiniMax: Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2523572288",
+   "id": "2026-12-17T14:37:39Z-1371731180",
    "title": "New paper mentioning MiniMax: Computationally Efficient Minimax Estimation of Sliced Wasserstein Distances",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26989",
    "content_text": "New paper mentioning MiniMax: Computationally Efficient Minimax Estimation of Sliced Wasserstein Distances"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2452897136",
+   "id": "2026-12-17T14:37:39Z-2773746452",
    "title": "New paper mentioning MiniMax: EtherWM: Large Video Models for Minute-Long Robot World Modeling",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26939",
    "content_text": "New paper mentioning MiniMax: EtherWM: Large Video Models for Minute-Long Robot World Modeling"
   },
   {
-   "id": "2026-12-17T14:37:39Z-837004643",
+   "id": "2026-12-17T14:37:39Z-1764849203",
    "title": "New paper mentioning MiniMax: The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.26869",
    "content_text": "New paper mentioning MiniMax: The Exponent of Sequential Calibration Against Adaptive and Oblivious Adversaries"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2749051968",
+   "id": "2026-12-17T14:37:39Z-39283236",
    "title": "New paper mentioning MiniCPM: Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "http://arxiv.org/abs/2612.21977",
    "content_text": "New paper mentioning MiniCPM: Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones"
   },
   {
-   "id": "2026-12-17T14:37:39Z-2450207296",
+   "id": "2026-12-17T14:37:39Z-1437905814",
    "title": "HN front-page (188 pts): Reflections on xkcd's \u201cInternet Friends\u201d",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50931374",
    "content_text": "HN front-page (188 pts): Reflections on xkcd's \u201cInternet Friends\u201d"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1397695060",
+   "id": "2026-12-17T14:37:39Z-242041313",
    "title": "HN front-page (76 pts): Xkcd: Internet Friends",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50929762",
    "content_text": "HN front-page (76 pts): Xkcd: Internet Friends"
   },
   {
-   "id": "2026-12-17T14:37:39Z-1162977339",
+   "id": "2026-12-17T14:37:39Z-2504408342",
    "title": "HN front-page (682 pts): Internet Friends",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50924121",
    "content_text": "HN front-page (682 pts): Internet Friends"
   },
   {
-   "id": "2026-12-17T14:37:39Z-501160680",
+   "id": "2026-12-17T14:37:39Z-3652061921",
    "title": "HN front-page (284 pts): Ask HN: Is Hacker News getting slower?",
    "date_published": "2026-12-17T14:37:39Z",
    "url": "https://news.ycombinator.com/item?id=50910683",
    "content_text": "HN front-page (284 pts): Ask HN: Is Hacker News getting slower?"
   },
   {
-   "id": "2026-12-17T14:37:32Z-667974992",
+   "id": "2026-12-17T14:37:32Z-1272705843",
    "title": "Trending outside tracked labs: LoyalAI/loyal-6gb (90,204 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/LoyalAI/loyal-6gb",
    "content_text": "Trending outside tracked labs: LoyalAI/loyal-6gb (90,204 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-4201395570",
+   "id": "2026-12-17T14:37:32Z-2072106644",
    "title": "Trending outside tracked labs: unsloth/DeepSeek-V4.1-Flash-1214-GGUF (1,021,422 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
    "content_text": "Trending outside tracked labs: unsloth/DeepSeek-V4.1-Flash-1214-GGUF (1,021,422 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-1734547048",
+   "id": "2026-12-17T14:37:32Z-3560791456",
    "title": "Trending outside tracked labs: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (5,347 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
    "content_text": "Trending outside tracked labs: OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored (5,347 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-2926921320",
+   "id": "2026-12-17T14:37:32Z-3533783129",
    "title": "Trending outside tracked labs: fishaudio/realtime1-mini-thinker (1,418 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
    "content_text": "Trending outside tracked labs: fishaudio/realtime1-mini-thinker (1,418 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-788340920",
+   "id": "2026-12-17T14:37:32Z-3632602626",
    "title": "Trending outside tracked labs: AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF (269,389 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
    "content_text": "Trending outside tracked labs: AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF (269,389 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-2518140845",
+   "id": "2026-12-17T14:37:32Z-1012831246",
    "title": "Trending outside tracked labs: Sandflow/dust-research-v1-9b (1,089 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
    "content_text": "Trending outside tracked labs: Sandflow/dust-research-v1-9b (1,089 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-2478508687",
+   "id": "2026-12-17T14:37:32Z-2442406469",
    "title": "Trending outside tracked labs: nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 (2,077 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
    "content_text": "Trending outside tracked labs: nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 (2,077 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-958960868",
+   "id": "2026-12-17T14:37:32Z-1243677534",
    "title": "Trending outside tracked labs: ukisai/Swift-Qwen4-35B-A3B-GGUF (865,811 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
    "content_text": "Trending outside tracked labs: ukisai/Swift-Qwen4-35B-A3B-GGUF (865,811 downloads)"
   },
   {
-   "id": "2026-12-17T14:37:32Z-503622801",
+   "id": "2026-12-17T14:37:32Z-2473084830",
    "title": "Trending outside tracked labs: naklecha/caramel-2 (2,407 downloads)",
    "date_published": "2026-12-17T14:37:32Z",
    "url": "https://huggingface.co/naklecha/caramel-2",
