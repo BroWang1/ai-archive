@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-21T13:13:56Z",
+  "kind": "capture",
+  "text": "Captured FunAudioLLM/fsmn-vad-GGUF \u2014 0 GB manifested, license: unclassified",
+  "url": "https://huggingface.co/FunAudioLLM/fsmn-vad-GGUF",
+  "action": "view / download"
+ },
+ {
   "at": "2026-12-17T14:37:39Z",
   "kind": "paper",
   "text": "New paper mentioning DeepSeek: CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
@@ -270,13 +277,6 @@
   "kind": "trending",
   "text": "Trending outside tracked labs: ukisai/Swift-Qwen4-35B-A3B-GGUF (865,811 downloads)",
   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
-  "action": "view"
- },
- {
-  "at": "2026-12-17T14:37:32Z",
-  "kind": "trending",
-  "text": "Trending outside tracked labs: naklecha/caramel-2 (2,407 downloads)",
-  "url": "https://huggingface.co/naklecha/caramel-2",
   "action": "view"
  }
 ]
