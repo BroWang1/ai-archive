@@ -1,0 +1,210 @@
+{
+  "format_version": 1,
+  "model_id": "BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
+  "base_model": "BAAI/Innata-0-WAM-RoboCasa365",
+  "recipe": "fp8-sq",
+  "closed_loop_evaluation": {
+    "benchmark": "RoboCasa365 Target50",
+    "weights": "29k EMA with startup weight conversion for the quantized recipe",
+    "measurement_path": "runtime_conversion",
+    "bf16_reference": "archived unquantized 29k EMA on the same frozen Target50 protocol",
+    "implementation_commit": "9eb9b25ac77a3b772a5ab2569512f6d697276239",
+    "frozen_manifest_sha256": "42a3ed267d0bdab544490f1a96304eafc4c9fd59cc136ab3ff8775fb8a0c9764",
+    "source_checkpoint_sha256": "8bf81344fc9116e4cfd865b3204c981784acb0e9cbc595abef333fabe2b57a94",
+    "sampling_mode": "dmd2-euler-1v1a",
+    "guidance": 1.0,
+    "video_steps": 1,
+    "action_steps": 1,
+    "video_shifts": {
+      "atomic_seen": 5,
+      "composite_seen": 8,
+      "composite_unseen": 8
+    },
+    "action_shift": 3,
+    "control_steps_per_chunk": 16,
+    "compiled_region": "language",
+    "cuda_graphs": true,
+    "excluded_episodes": 0,
+    "quantized": {
+      "overall": {
+        "planned": 2500,
+        "valid": 2500,
+        "successes": 1425,
+        "success_rate_pct": 57.0
+      },
+      "atomic_seen": {
+        "planned": 900,
+        "valid": 900,
+        "successes": 773,
+        "success_rate_pct": 85.88888888888889
+      },
+      "composite_seen": {
+        "planned": 800,
+        "valid": 800,
+        "successes": 399,
+        "success_rate_pct": 49.875
+      },
+      "composite_unseen": {
+        "planned": 800,
+        "valid": 800,
+        "successes": 253,
+        "success_rate_pct": 31.625
+      }
+    },
+    "bf16": {
+      "overall": {
+        "planned": 2500,
+        "valid": 2500,
+        "successes": 1433,
+        "success_rate_pct": 57.32
+      },
+      "atomic_seen": {
+        "planned": 900,
+        "valid": 900,
+        "successes": 773,
+        "success_rate_pct": 85.88888888888889
+      },
+      "composite_seen": {
+        "planned": 800,
+        "valid": 800,
+        "successes": 410,
+        "success_rate_pct": 51.25
+      },
+      "composite_unseen": {
+        "planned": 800,
+        "valid": 800,
+        "successes": 250,
+        "success_rate_pct": 31.25
+      }
+    },
+    "overall_delta_vs_bf16_percentage_points": -0.32,
+    "paired_outcome_counts": {
+      "atomic_seen": {
+        "bf16_0_quant_0": 89,
+        "bf16_1_quant_1": 735,
+        "bf16_1_quant_0": 38,
+        "bf16_0_quant_1": 38
+      },
+      "overall": {
+        "bf16_0_quant_0": 873,
+        "bf16_1_quant_1": 1231,
+        "bf16_1_quant_0": 202,
+        "bf16_0_quant_1": 194
+      },
+      "composite_seen": {
+        "bf16_0_quant_0": 299,
+        "bf16_1_quant_1": 308,
+        "bf16_0_quant_1": 91,
+        "bf16_1_quant_0": 102
+      },
+      "composite_unseen": {
+        "bf16_1_quant_1": 188,
+        "bf16_0_quant_0": 485,
+        "bf16_0_quant_1": 65,
+        "bf16_1_quant_0": 62
+      }
+    }
+  },
+  "isolated_performance_replay": {
+    "measurement_path": "runtime_conversion",
+    "bf16_measurement_path": "unquantized",
+    "protocol": {
+      "sampling_mode": "dmd2-euler-1v1a",
+      "cuda_graphs": true,
+      "warmup_replays": 1,
+      "measured_replays": 2,
+      "concurrency_per_gpu": 1,
+      "memory_poll_seconds": 0.1,
+      "simulator": false,
+      "distinct_requests": 12,
+      "accelerator": "NVIDIA H100 80GB",
+      "measurement": "isolated one-process runs with the same requests on separate H100s",
+      "memory_peaks_mib": "sampled device-memory peaks for startup, warmup and steady replay"
+    },
+    "quantized": {
+      "after_load_torch_allocated_mib": 21369.44580078125,
+      "memory_peaks_mib": {
+        "startup": 34405.0,
+        "warmup": 25417.0,
+        "steady": 25501.0
+      },
+      "warm_requests": 24,
+      "steady_wall_s": 7.09323516394943,
+      "warm_blocks_per_second": 3.3835054732116174,
+      "warm_model_p50_ms": 98.59170392155647,
+      "warm_http_p50_ms": 157.78820915147662,
+      "warm_http_p95_ms": 584.3931306153536
+    },
+    "bf16": {
+      "after_load_torch_allocated_mib": 32227.27392578125,
+      "memory_peaks_mib": {
+        "startup": 33717.0,
+        "warmup": 34841.0,
+        "steady": 34923.0
+      },
+      "warm_requests": 24,
+      "steady_wall_s": 7.770881136879325,
+      "warm_blocks_per_second": 3.0884528507455795,
+      "warm_model_p50_ms": 110.78185308724642,
+      "warm_http_p50_ms": 185.87626377120614,
+      "warm_http_p95_ms": 658.2433665171266
+    }
+  },
+  "packed_checkpoint_verification": {
+    "packed_checkpoint_sha256": "86bb358f1ad6ad3c9981af7ee93a5fdb1e8a161a4c34a0d8898d12b5b9feea28",
+    "tensor_payload_bytes": 20978006672,
+    "safetensors_shard_bytes": 20978283072,
+    "safetensors_shards": 7,
+    "packed_linear_weights": 324,
+    "byte_identical_unquantized_tensors": 890,
+    "verification": "Tensor layouts, index, and calibration digests verified after H100 packing.",
+    "packing_device": "NVIDIA H100",
+    "h100_replay": {
+      "purpose": "Compare H100 packed loading and BF16 startup conversion for the same recipe.",
+      "gpu": "NVIDIA H100 80 GB",
+      "unique_requests": 12,
+      "warmup_passes": 1,
+      "measured_passes": 2,
+      "concurrency_per_service": 1,
+      "sampling_mode": "dmd2-euler-1v1a",
+      "cuda_graphs": true,
+      "comparison": {
+        "requests": 36,
+        "action_values": 6912,
+        "bitwise_equal": true,
+        "bitwise_mismatches": 0,
+        "numeric_mismatches": 0,
+        "mae": 0.0,
+        "max_abs": 0.0,
+        "gripper_sign_changes": 0,
+        "gripper_commands": 576
+      },
+      "measurements": {
+        "runtime": {
+          "checkpoint_sha256": "8bf81344fc9116e4cfd865b3204c981784acb0e9cbc595abef333fabe2b57a94",
+          "device_memory_peak_mib": {
+            "startup": 34405.0,
+            "warmup": 25417.0,
+            "steady": 25501.0
+          },
+          "warm_requests": 24,
+          "warm_action_chunks_per_second": 3.5714272515010532,
+          "warm_model_p50_ms": 98.90787908807397,
+          "warm_http_p50_ms": 146.96129783988
+        },
+        "packed": {
+          "checkpoint_sha256": "86bb358f1ad6ad3c9981af7ee93a5fdb1e8a161a4c34a0d8898d12b5b9feea28",
+          "device_memory_peak_mib": {
+            "startup": 22775.06,
+            "warmup": 23917.0,
+            "steady": 23997.0
+          },
+          "warm_requests": 24,
+          "warm_action_chunks_per_second": 3.491159008514103,
+          "warm_model_p50_ms": 99.11913005635142,
+          "warm_http_p50_ms": 140.6758134253323
+        }
+      }
+    }
+  }
+}

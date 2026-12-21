@@ -1,0 +1,90 @@
+{
+  "repo_id": "BAAI/Innata-0-Hand",
+  "canonical_org": "BAAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "050e65f7cb1b3bcc2561bd652926b0e25fbf27dd",
+      "captured_at": "2026-12-21T17:12:39Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/BAAI/Innata-0-Hand?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"75e-FI7V7Fwrc58yVY9q0Fjdh0lsypE\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": null,
+        "file": null,
+        "sha256": null,
+        "redistributable": false,
+        "obligations": [],
+        "freedom": "unlicensed",
+        "freedom_note": "No license tag and no file \u2014 cannot redistribute"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 940,
+          "sha256": "ca825c06fa97b586a1f2ca1a8736352dee4d6c537b116728346a6acf5a0e57a1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/encoder.json",
+          "size": 1601,
+          "sha256": "1a5fe5e6399117fd9345657f8a88244839c968a5ddbe4761e211700a5d50a30e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config/network.json",
+          "size": 148,
+          "sha256": "61d9227e27bd2c47966f7f1de4e90570c40e84b1f7fc1418bb7a733d32b786cc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "context.safetensors",
+          "size": 442480,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "encoder.safetensors",
+          "size": 598558320,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 5476034760,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 6075039768,
+      "weight_bytes": 6075035560,
+      "snapshot_dir": "snapshots/BAAI/Innata-0-Hand/050e65f7cb1b3bcc2561bd652926b0e25fbf27dd/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

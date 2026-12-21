@@ -204,7 +204,8 @@
       "Tencent-Hunyuan/RiRoPE",
       "Tencent-Hunyuan/SODA",
       "Tencent-Hunyuan/InfraDev",
-      "Tencent-Hunyuan/UniVOE"
+      "Tencent-Hunyuan/UniVOE",
+      "Tencent-Hunyuan/DramaChain_Bench"
     ],
     "Wan-Video": [
       "Wan-Video/Wan-Animate-2",
@@ -255,7 +256,8 @@
       "MiniMax-AI/Cyber",
       "MiniMax-AI/MiniMax-M4",
       "MiniMax-AI/MFlashKV",
-      "MiniMax-AI/Finance-Last-Exam"
+      "MiniMax-AI/Finance-Last-Exam",
+      "MiniMax-AI/Chip-First-Exam"
     ],
     "InternLM": [
       "InternLM/SciDocBench",
@@ -1280,8 +1282,18 @@
       "id": "vllm-project/zero-mismatch-rl",
       "at": "2026-12-17T14:37:32Z",
       "desc": "Bitwise-identical token probabilities between RL rollout (vLLM) and training"
+    },
+    {
+      "id": "Tencent-Hunyuan/DramaChain_Bench",
+      "at": "2026-12-21T17:12:42Z",
+      "desc": "[ICLR 2027] DramaChain Bench: An End-to-End Benchmark for Short-Drama Generation"
+    },
+    {
+      "id": "MiniMax-AI/Chip-First-Exam",
+      "at": "2026-12-21T17:12:42Z",
+      "desc": ""
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-17T14:37:32Z"
+  "last_run": "2026-12-21T17:12:42Z"
 }

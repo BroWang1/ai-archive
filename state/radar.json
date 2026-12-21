@@ -479,7 +479,26 @@
     "http://arxiv.org/abs/2612.26989",
     "http://arxiv.org/abs/2612.26939",
     "http://arxiv.org/abs/2612.26869",
-    "http://arxiv.org/abs/2612.21977"
+    "http://arxiv.org/abs/2612.21977",
+    "http://arxiv.org/abs/2612.31188",
+    "http://arxiv.org/abs/2612.30905",
+    "http://arxiv.org/abs/2612.30902",
+    "http://arxiv.org/abs/2612.30539",
+    "http://arxiv.org/abs/2612.30344",
+    "http://arxiv.org/abs/2612.30999",
+    "http://arxiv.org/abs/2612.30959",
+    "http://arxiv.org/abs/2612.30822",
+    "http://arxiv.org/abs/2612.30379",
+    "http://arxiv.org/abs/2612.31265",
+    "http://arxiv.org/abs/2612.30956",
+    "http://arxiv.org/abs/2612.30315",
+    "http://arxiv.org/abs/2612.29828",
+    "http://arxiv.org/abs/2612.31356",
+    "http://arxiv.org/abs/2612.31097",
+    "http://arxiv.org/abs/2612.31053",
+    "http://arxiv.org/abs/2612.31024",
+    "http://arxiv.org/abs/2612.30819",
+    "http://arxiv.org/abs/2612.29415"
   ],
   "hn_seen": [
     "49735410",
@@ -865,7 +884,26 @@
     "50931374",
     "50929762",
     "50924121",
-    "50910683"
+    "50910683",
+    "50979897",
+    "50972876",
+    "50943885",
+    "50982994",
+    "50975293",
+    "50960937",
+    "50953555",
+    "50989948",
+    "50988148",
+    "50984235",
+    "50983558",
+    "50980867",
+    "50957183",
+    "43200572",
+    "50982847",
+    "50975131",
+    "50968231",
+    "50962090",
+    "50955613"
   ],
   "log": [
     {
@@ -5643,8 +5681,236 @@
       "at": "2026-12-17T14:37:39Z",
       "text": "HN front-page (284 pts): Ask HN: Is Hacker News getting slower?",
       "url": "https://news.ycombinator.com/item?id=50910683"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning DeepSeek: Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
+      "url": "http://arxiv.org/abs/2612.31188"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning DeepSeek: HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction",
+      "url": "http://arxiv.org/abs/2612.30905"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning DeepSeek: Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts",
+      "url": "http://arxiv.org/abs/2612.30902"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning DeepSeek: Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation",
+      "url": "http://arxiv.org/abs/2612.30539"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning DeepSeek: Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+      "url": "http://arxiv.org/abs/2612.30344"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (289 pts): 3FS: High Performance Distributed Filesystem",
+      "url": "https://news.ycombinator.com/item?id=50979897"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (471 pts): Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://news.ycombinator.com/item?id=50972876"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (84 pts): Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://news.ycombinator.com/item?id=50943885"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning Qwen: Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+      "url": "http://arxiv.org/abs/2612.30999"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning Qwen: Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization",
+      "url": "http://arxiv.org/abs/2612.30959"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning Qwen: RestoreSteer: Adaptive Flow Control for Faithful Image Restoration",
+      "url": "http://arxiv.org/abs/2612.30822"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning Qwen: FaceRoute: Reweighting Reference Access for Multi-Person Identity Preservation",
+      "url": "http://arxiv.org/abs/2612.30379"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (239 pts): Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
+      "url": "https://news.ycombinator.com/item?id=50982994"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (278 pts): 40C3 \u2013 Schedule Calendar",
+      "url": "https://news.ycombinator.com/item?id=50975293"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (448 pts): Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (100 pts): Ask HN: Intentional Typos on HN?",
+      "url": "https://news.ycombinator.com/item?id=50953555"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning GLM-: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "http://arxiv.org/abs/2612.31265"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning GLM-: Inference beyond Model Classes: Actuarial Workflows under the EU AI Act",
+      "url": "http://arxiv.org/abs/2612.30956"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning GLM-: MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention",
+      "url": "http://arxiv.org/abs/2612.30315"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning GLM-: Contrastive Robustness for Genome Language Models",
+      "url": "http://arxiv.org/abs/2612.29828"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (200 pts): Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://news.ycombinator.com/item?id=50989948"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (60 pts): Epic Games Prohibits AI Models to Train on Their Content",
+      "url": "https://news.ycombinator.com/item?id=50988148"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (305 pts): EY study finds AI value is lost where work hasn\u2019t been redesigned",
+      "url": "https://news.ycombinator.com/item?id=50984235"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (116 pts): Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (829 pts): I got a live feed of everyone's Gemini chat titles",
+      "url": "https://news.ycombinator.com/item?id=50980867"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning MiniMax: Optimal Sequential Calibration",
+      "url": "http://arxiv.org/abs/2612.31356"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning MiniMax: Minimax conditional distribution estimation under Kullback--Leibler loss",
+      "url": "http://arxiv.org/abs/2612.31097"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning MiniMax: Sharp Exponents under the Truncated Rotar Functional Sharp Non-Asymptotic Interpolation Exponents under the Truncated Rotar Functional",
+      "url": "http://arxiv.org/abs/2612.31053"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning MiniMax: Infinitely many positive solutions of a nonlinear Schr\u00f6dinger equation without symmetry",
+      "url": "http://arxiv.org/abs/2612.31024"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning MiniMax: Scaled eigenvalue problems without Pohozaev identity assumptions",
+      "url": "http://arxiv.org/abs/2612.30819"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (56 pts): Apple convinces US judge to cut $110.7M patent verdict to $2",
+      "url": "https://news.ycombinator.com/item?id=50957183"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (361 pts): Fire-Flyer File System (3FS)",
+      "url": "https://news.ycombinator.com/item?id=43200572"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "New paper mentioning MiniCPM: DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "http://arxiv.org/abs/2612.29415"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (499 pts): Unexpected goal drift during use of an internal model",
+      "url": "https://news.ycombinator.com/item?id=50982847"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (473 pts): Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (62 pts): Capitalism and Inefficient Consumption",
+      "url": "https://news.ycombinator.com/item?id=50968231"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (65 pts): The internet didn't get worse, you just got old",
+      "url": "https://news.ycombinator.com/item?id=50962090"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-21T17:12:53Z",
+      "text": "HN front-page (371 pts): City Wikis could make the internet kinda fun again",
+      "url": "https://news.ycombinator.com/item?id=50955613"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-17T14:37:39Z"
+  "last_run": "2026-12-21T17:12:53Z"
 }

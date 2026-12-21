@@ -923,6 +923,7 @@
       "tencent/Penguin-VL-8B",
       "tencent/Qwen3-8B-DSpine-b16",
       "tencent/Qwen3.8-27B-DSpine-b16",
+      "tencent/Qwen4-35B-A3B-DSpine2-b8",
       "tencent/R3-embedding-0.6b",
       "tencent/R3-rerank-0.6b",
       "tencent/Rosetta-inference",
@@ -1374,6 +1375,7 @@
       "inclusionAI/GLM-5.3-singprobe",
       "inclusionAI/GUI-G2-3B",
       "inclusionAI/GUI-G2-7B",
+      "inclusionAI/GroovaScore",
       "inclusionAI/GroveMoE-Base",
       "inclusionAI/GroveMoE-Inst",
       "inclusionAI/Hy3-singprobe",
@@ -1588,6 +1590,9 @@
       "inclusionAI/ZwZ2-4B-GGUF",
       "inclusionAI/ZwZ2-9B",
       "inclusionAI/ZwZ2-9B-GGUF",
+      "inclusionAI/finerich_27B",
+      "inclusionAI/finerich_4B",
+      "inclusionAI/finerich_8B",
       "inclusionAI/gemma-4-26B-A4B-it-singprobe",
       "inclusionAI/gemma-4-31B-it-singprobe",
       "inclusionAI/gemma-4-E4B-it-singprobe",
@@ -2205,9 +2210,12 @@
       "BAAI/Infinity-Instruct-7M-Gen-Llama3_1-8B",
       "BAAI/Infinity-Instruct-7M-Gen-mistral-7B",
       "BAAI/Innata-0-ACWM",
+      "BAAI/Innata-0-Hand",
       "BAAI/Innata-0-Understanding",
       "BAAI/Innata-0-WAM-RoboCasa365",
+      "BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
       "BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd",
+      "BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ",
       "BAAI/Innata-0-WAM-RoboDojo",
       "BAAI/JudgeLM-13B-v1.0",
       "BAAI/JudgeLM-33B-v1.0",
@@ -2318,5 +2326,5 @@
     ]
   },
   "first_run_done": true,
-  "last_run": "2026-12-17T14:36:57Z"
+  "last_run": "2026-12-21T17:11:57Z"
 }

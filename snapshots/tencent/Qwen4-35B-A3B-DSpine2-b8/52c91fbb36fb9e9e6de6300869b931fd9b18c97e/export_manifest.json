@@ -1,0 +1,9 @@
+{
+  "model_name": "Qwen4-35B-A3B-DSpine2",
+  "architectures": [
+    "Qwen4DSpine2DraftModel"
+  ],
+  "num_tensors": 244,
+  "safetensors_bytes": 1217486672,
+  "safetensors_sha256": "4ff56fbd6f3076f0ba9ff1545118d53203c0a74bd312d20f7cb6a0aa4e1abe9c"
+}

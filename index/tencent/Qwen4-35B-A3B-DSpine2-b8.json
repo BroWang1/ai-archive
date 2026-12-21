@@ -1,0 +1,102 @@
+{
+  "repo_id": "tencent/Qwen4-35B-A3B-DSpine2-b8",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "52c91fbb36fb9e9e6de6300869b931fd9b18c97e",
+      "captured_at": "2026-12-21T17:12:00Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/Qwen4-35B-A3B-DSpine2-b8?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"98b-AAIC0tTcbPcpmpvAUG3Y6NPf+p0\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE.txt",
+        "sha256": "7d92d2b83c84818083e60c91b4e19519eca160e5dc1b7d84dcc08dce1d9b53b3",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1640,
+          "sha256": "03b960edf7ce4e4f9d17fd0dac9ae4c025071d66f6c65dd8d6d8296b4793a929",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE.txt",
+          "size": 9934,
+          "sha256": "7d92d2b83c84818083e60c91b4e19519eca160e5dc1b7d84dcc08dce1d9b53b3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 4799,
+          "sha256": "95361025b6be53d2875520678420594459619f68054ebdfcf019280573c895d8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "comparison_by_context.png",
+          "size": 120555,
+          "sha256": "456826779f33c1d654d131eba7123f148c7584ee1bcac817d134c0bb42cba3bc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2655,
+          "sha256": "20ee29f7b4b9ad9bc1f4d9d4643b51a2b4ad4860f2eaadc834c08838c4233742",
+          "kind": "snapshot"
+        },
+        {
+          "path": "export_manifest.json",
+          "size": 248,
+          "sha256": "1079aa41d128e3c4f6c37b85fe376dcf2b21c18229ec0576a3d76a1fb198c898",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 201,
+          "sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 1217486672,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 7334,
+          "sha256": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1217634038,
+      "weight_bytes": 1217486672,
+      "snapshot_dir": "snapshots/tencent/Qwen4-35B-A3B-DSpine2-b8/52c91fbb36fb9e9e6de6300869b931fd9b18c97e/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

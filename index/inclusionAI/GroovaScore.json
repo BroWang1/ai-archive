@@ -1,0 +1,90 @@
+{
+  "repo_id": "inclusionAI/GroovaScore",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "90d0a66899295129ca7cc1c26e8d8f7f0faa0aa2",
+      "captured_at": "2026-12-21T17:12:20Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/GroovaScore?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"861-X03g1kS+3BN9ry2ckZntgITkKEs\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "other",
+        "file": "LICENSE.txt",
+        "sha256": "1c0129337b293942861601629293cbd3b7b396ab247d47739bd821c188dd9aab",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('other') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE.txt",
+          "size": 19827,
+          "sha256": "1c0129337b293942861601629293cbd3b7b396ab247d47739bd821c188dd9aab",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 5247,
+          "sha256": "f1bf4815499d21e4758b42aff247b48a8fe187b752016165b61e4efe4dda18ef",
+          "kind": "snapshot"
+        },
+        {
+          "path": "ai_instrument.safetensors",
+          "size": 100784048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "ai_vocal.safetensors",
+          "size": 100792244,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "human_instrument.safetensors",
+          "size": 100784048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "human_vocal.safetensors",
+          "size": 100792244,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 403179177,
+      "weight_bytes": 403152584,
+      "snapshot_dir": "snapshots/inclusionAI/GroovaScore/90d0a66899295129ca7cc1c26e8d8f7f0faa0aa2/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

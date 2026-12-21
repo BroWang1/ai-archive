@@ -1,0 +1,204 @@
+{
+  "repo_id": "BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
+  "canonical_org": "BAAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "2b07d3e55bcdeb8ef93373f932df123e3c513fb9",
+      "captured_at": "2026-12-21T17:12:32Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"29d0-hmE5ePoxBT7Giz5OOjuHE5wY+bY\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1642,
+          "sha256": "37fcf6a46683f96ceb59884734b682291283b1b174df59c77699c11ac0fe5f0c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 5499,
+          "sha256": "8278338392f66624ab7196cfc121c67e56aeb9a033ed0476ea6f0cb30411682e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "SHA256SUMS",
+          "size": 2162,
+          "sha256": "d3eee4181822a948fab062872a55261602e53050df3ddd21cf862a03777f977d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "added_tokens.json",
+          "size": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+          "kind": "snapshot"
+        },
+        {
+          "path": "calibration/mixed96-1v1a.stats.json",
+          "size": 39869266,
+          "sha256": "37fc336f2a93e8da32053641497a1bac3d56db987b4801a4245f77a654f9375c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 5292,
+          "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "checkpoint.json",
+          "size": 80,
+          "sha256": "73c2f1aa2e1a1dbed707e8798d433c0a6cd2a2157a2041b51ae1cce108bb059c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 26208,
+          "sha256": "49b2dfa9db7a6c646b3b20d2c3daaabfa79f59c6ff16f23a08486c51700dba03",
+          "kind": "snapshot"
+        },
+        {
+          "path": "evaluation/robocasa-target50.json",
+          "size": 6602,
+          "sha256": "ac59e6d421db42a4ccf5e8d9d754498d0bc01c1509bae3a65b160d9277f4b448",
+          "kind": "snapshot"
+        },
+        {
+          "path": "innata_quantization.json",
+          "size": 20436,
+          "sha256": "bcb87b92957479354e0e6aec82a6aaafa835f137dc43419db3d9415fd7fbf0b0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merges.txt",
+          "size": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00007.safetensors",
+          "size": 3558127528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00007.safetensors",
+          "size": 3067342144,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00007.safetensors",
+          "size": 3067342384,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00007.safetensors",
+          "size": 3067342384,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00007.safetensors",
+          "size": 3067342384,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00007.safetensors",
+          "size": 3067342384,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00007.safetensors",
+          "size": 2083443864,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 221594,
+          "sha256": "a171d35526e51a81efb2749384e67980d4e7c12f680133b0f17f3c2e86357340",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 782,
+          "sha256": "93585062a80db5e8ca038efc7726a3e6411d9db948472d81d63c6303993be8c5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 613,
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 5445,
+          "sha256": "81ec7bb9530159b326c0bef1d0b6c33d392090524014ea3f0123a3c1eb9c2af5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 817,
+          "sha256": "59c5c9eb52182eb14c06ffb10ca9effd29adce5f238a95de23ca14a38dbd2cb1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 21034332915,
+      "weight_bytes": 20978283072,
+      "snapshot_dir": "snapshots/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant/2b07d3e55bcdeb8ef93373f932df123e3c513fb9/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}
