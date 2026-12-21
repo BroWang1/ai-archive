@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-21T23:35:30Z",
+  "kind": "digest",
+  "text": "This week the archive captured 19 open-weight repos, including the full internlm Sage-Decision-1.5 family (0.8B, 2B, 4B, 9B, 27B), deepseek-ai/DeepSeek-V4.1-Flash-1214, inclusionAI's finerich 4B/8B/27B, and several BAAI and tencent models such as Youtu-VL-A4B-Base and Qwen4-35B-A3B-DSpine2-b8. DeepSeek-V4.1-Flash-1214 drew three separate HN front-page threads (1960, 170, and 78 points), and FunAudioLLM/fsmn-vad-GGUF was also captured. No mirrors were added and no alerts were raised.",
+  "url": "https://github.com/BroWang1/ai-archive/issues",
+  "action": "details"
+ },
+ {
   "at": "2026-12-21T17:12:53Z",
   "kind": "paper",
   "text": "New paper mentioning DeepSeek: Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
@@ -270,13 +277,6 @@
   "kind": "trending",
   "text": "Trending outside tracked labs: nvidia/Nemotron-Labs-Cascade-3-30B-A3B (7,907 downloads)",
   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-  "action": "view"
- },
- {
-  "at": "2026-12-21T17:12:42Z",
-  "kind": "trending",
-  "text": "Trending outside tracked labs: unsloth/Muse-Glimmer-1.5-30B-GGUF (1,540,448 downloads)",
-  "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
   "action": "view"
  }
 ]

@@ -77,6 +77,12 @@
       "text": "This week aiarchive.info captured 23 open-weight models, 22 of them from Tencent: the WeMM-Embedding and WeMM-Embedding-Omni families (0.9B to 35B-A3B, with GGUF and FP8 variants), WeMM-Ecom-0.8B-GGUF, Hy-Embodied-Apexio-1.0-nano-umt5, and WePocketModel1.0-2B-MLX-4bit. Also captured were deepseek-ai/DeepSeek-V4.1-Flash-1214 and internlm/Sage-Evolve-35B. Nothing was mirrored this week and no alerts were raised.",
       "url": "https://github.com/BroWang1/ai-archive/issues",
       "action": "details"
+    },
+    {
+      "at": "2026-12-21T23:35:30Z",
+      "text": "This week the archive captured 19 open-weight repos, including the full internlm Sage-Decision-1.5 family (0.8B, 2B, 4B, 9B, 27B), deepseek-ai/DeepSeek-V4.1-Flash-1214, inclusionAI's finerich 4B/8B/27B, and several BAAI and tencent models such as Youtu-VL-A4B-Base and Qwen4-35B-A3B-DSpine2-b8. DeepSeek-V4.1-Flash-1214 drew three separate HN front-page threads (1960, 170, and 78 points), and FunAudioLLM/fsmn-vad-GGUF was also captured. No mirrors were added and no alerts were raised.",
+      "url": "https://github.com/BroWang1/ai-archive/issues",
+      "action": "details"
     }
   ]
 }
