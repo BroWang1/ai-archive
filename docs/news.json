@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-23T13:49:42Z",
+  "kind": "alert",
+  "text": "Upstream change: BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant went live \u2192 gated",
+  "url": "https://github.com/BroWang1/ai-archive/blob/main/index/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant.json",
+  "action": "view archived record"
+ },
+ {
   "at": "2026-12-23T12:28:42Z",
   "kind": "capture",
   "text": "Captured FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp \u2014 0 GB manifested, license: unclassified",
@@ -270,13 +277,6 @@
   "kind": "buzz",
   "text": "HN front-page (62 pts): Capitalism and Inefficient Consumption",
   "url": "https://news.ycombinator.com/item?id=50968231",
-  "action": "discussion"
- },
- {
-  "at": "2026-12-21T17:12:53Z",
-  "kind": "buzz",
-  "text": "HN front-page (65 pts): The internet didn't get worse, you just got old",
-  "url": "https://news.ycombinator.com/item?id=50962090",
   "action": "discussion"
  }
 ]

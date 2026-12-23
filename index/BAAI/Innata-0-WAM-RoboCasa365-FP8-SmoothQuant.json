@@ -1,7 +1,7 @@
 {
   "repo_id": "BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
   "canonical_org": "BAAI",
-  "status": "live",
+  "status": "gated",
   "captures": [
     {
       "revision": "2b07d3e55bcdeb8ef93373f932df123e3c513fb9",
