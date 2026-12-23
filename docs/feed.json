@@ -6,284 +6,284 @@
  "description": "Captures, mirrors, takedown alerts and radar signals for open-weight AI models",
  "items": [
   {
-   "id": "2026-12-21T23:35:30Z-3126306716",
+   "id": "2026-12-23T12:28:42Z-1688612081",
+   "title": "Captured FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp \u2014 0 GB manifested, license: unclassified",
+   "date_published": "2026-12-23T12:28:42Z",
+   "url": "https://huggingface.co/FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp",
+   "content_text": "Captured FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp \u2014 0 GB manifested, license: unclassified"
+  },
+  {
+   "id": "2026-12-23T12:28:40Z-2518708374",
+   "title": "Captured FunAudioLLM/fsmn-vad-GGUF \u2014 0 GB manifested, license: unclassified",
+   "date_published": "2026-12-23T12:28:40Z",
+   "url": "https://huggingface.co/FunAudioLLM/fsmn-vad-GGUF",
+   "content_text": "Captured FunAudioLLM/fsmn-vad-GGUF \u2014 0 GB manifested, license: unclassified"
+  },
+  {
+   "id": "2026-12-21T23:35:30Z-3623589603",
    "title": "This week the archive captured 19 open-weight repos, including the full internlm Sage-Decision-1.5 family (0.8B, 2B, 4B, 9B, 27B), deepseek-ai/DeepSeek-V4.1-Flash-1214, inclusionAI's finerich 4B/8B/27B, and several BAAI and tencent models such as Youtu-VL-A4B-Base and Qwen4-35B-A3B-DSpine2-b8. DeepSeek-V4.1-Flash-1214 drew three separate HN front-page threads (1960, 170, and 78 points), and FunAudioLLM/fsmn-vad-GGUF was also captured. No mirrors were added and no alerts were raised.",
    "date_published": "2026-12-21T23:35:30Z",
    "url": "https://github.com/BroWang1/ai-archive/issues",
    "content_text": "This week the archive captured 19 open-weight repos, including the full internlm Sage-Decision-1.5 family (0.8B, 2B, 4B, 9B, 27B), deepseek-ai/DeepSeek-V4.1-Flash-1214, inclusionAI's finerich 4B/8B/27B, and several BAAI and tencent models such as Youtu-VL-A4B-Base and Qwen4-35B-A3B-DSpine2-b8. DeepSeek-V4.1-Flash-1214 drew three separate HN front-page threads (1960, 170, and 78 points), and FunAudioLLM/fsmn-vad-GGUF was also captured. No mirrors were added and no alerts were raised."
   },
   {
-   "id": "2026-12-21T17:12:53Z-3166296824",
+   "id": "2026-12-21T17:12:53Z-1309649480",
    "title": "New paper mentioning DeepSeek: Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.31188",
    "content_text": "New paper mentioning DeepSeek: Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1723106463",
+   "id": "2026-12-21T17:12:53Z-1887439488",
    "title": "New paper mentioning DeepSeek: HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30905",
    "content_text": "New paper mentioning DeepSeek: HierarchicalRCA: A Multi-Agent Framework for Joint Root-Cause Diagnosis and Fault Propagation Reconstruction"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2620870738",
+   "id": "2026-12-21T17:12:53Z-129176652",
    "title": "New paper mentioning DeepSeek: Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30902",
    "content_text": "New paper mentioning DeepSeek: Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts"
   },
   {
-   "id": "2026-12-21T17:12:53Z-725937276",
+   "id": "2026-12-21T17:12:53Z-2203206196",
    "title": "New paper mentioning DeepSeek: Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30539",
    "content_text": "New paper mentioning DeepSeek: Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1246149384",
+   "id": "2026-12-21T17:12:53Z-2033213192",
    "title": "New paper mentioning DeepSeek: Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30344",
    "content_text": "New paper mentioning DeepSeek: Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces"
   },
   {
-   "id": "2026-12-21T17:12:53Z-124872958",
+   "id": "2026-12-21T17:12:53Z-116696725",
    "title": "HN front-page (289 pts): 3FS: High Performance Distributed Filesystem",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50979897",
    "content_text": "HN front-page (289 pts): 3FS: High Performance Distributed Filesystem"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2642216911",
+   "id": "2026-12-21T17:12:53Z-3072481984",
    "title": "HN front-page (471 pts): Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50972876",
    "content_text": "HN front-page (471 pts): Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2961630959",
+   "id": "2026-12-21T17:12:53Z-2899781874",
    "title": "HN front-page (84 pts): Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50943885",
    "content_text": "HN front-page (84 pts): Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1105634765",
+   "id": "2026-12-21T17:12:53Z-1396150616",
    "title": "New paper mentioning Qwen: Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30999",
    "content_text": "New paper mentioning Qwen: Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3156622092",
+   "id": "2026-12-21T17:12:53Z-1966293869",
    "title": "New paper mentioning Qwen: Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30959",
    "content_text": "New paper mentioning Qwen: Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization"
   },
   {
-   "id": "2026-12-21T17:12:53Z-4056741540",
+   "id": "2026-12-21T17:12:53Z-850772376",
    "title": "New paper mentioning Qwen: RestoreSteer: Adaptive Flow Control for Faithful Image Restoration",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30822",
    "content_text": "New paper mentioning Qwen: RestoreSteer: Adaptive Flow Control for Faithful Image Restoration"
   },
   {
-   "id": "2026-12-21T17:12:53Z-937446826",
+   "id": "2026-12-21T17:12:53Z-2093079746",
    "title": "New paper mentioning Qwen: FaceRoute: Reweighting Reference Access for Multi-Person Identity Preservation",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30379",
    "content_text": "New paper mentioning Qwen: FaceRoute: Reweighting Reference Access for Multi-Person Identity Preservation"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3287339184",
+   "id": "2026-12-21T17:12:53Z-215476727",
    "title": "HN front-page (239 pts): Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50982994",
    "content_text": "HN front-page (239 pts): Hacks went exponential in 2026 \u2013 CVEs hit a 32x pace"
   },
   {
-   "id": "2026-12-21T17:12:53Z-575429214",
+   "id": "2026-12-21T17:12:53Z-2324724928",
    "title": "HN front-page (278 pts): 40C3 \u2013 Schedule Calendar",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50975293",
    "content_text": "HN front-page (278 pts): 40C3 \u2013 Schedule Calendar"
   },
   {
-   "id": "2026-12-21T17:12:53Z-590486224",
+   "id": "2026-12-21T17:12:53Z-3410439752",
    "title": "HN front-page (448 pts): Ask HN: How can one help improve open models?",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50960937",
    "content_text": "HN front-page (448 pts): Ask HN: How can one help improve open models?"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2195399859",
+   "id": "2026-12-21T17:12:53Z-4189128647",
    "title": "HN front-page (100 pts): Ask HN: Intentional Typos on HN?",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50953555",
    "content_text": "HN front-page (100 pts): Ask HN: Intentional Typos on HN?"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2553904884",
+   "id": "2026-12-21T17:12:53Z-1340915196",
    "title": "New paper mentioning GLM-: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.31265",
    "content_text": "New paper mentioning GLM-: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3042790127",
+   "id": "2026-12-21T17:12:53Z-3244130517",
    "title": "New paper mentioning GLM-: Inference beyond Model Classes: Actuarial Workflows under the EU AI Act",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30956",
    "content_text": "New paper mentioning GLM-: Inference beyond Model Classes: Actuarial Workflows under the EU AI Act"
   },
   {
-   "id": "2026-12-21T17:12:53Z-4080076975",
+   "id": "2026-12-21T17:12:53Z-58214210",
    "title": "New paper mentioning GLM-: MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30315",
    "content_text": "New paper mentioning GLM-: MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2086505246",
+   "id": "2026-12-21T17:12:53Z-1884550454",
    "title": "New paper mentioning GLM-: Contrastive Robustness for Genome Language Models",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.29828",
    "content_text": "New paper mentioning GLM-: Contrastive Robustness for Genome Language Models"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3576732913",
+   "id": "2026-12-21T17:12:53Z-2578840644",
    "title": "HN front-page (200 pts): Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50989948",
    "content_text": "HN front-page (200 pts): Brain adapts to robotic 'Third Thumb' almost instantly, study finds"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3684170375",
+   "id": "2026-12-21T17:12:53Z-998641267",
    "title": "HN front-page (60 pts): Epic Games Prohibits AI Models to Train on Their Content",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50988148",
    "content_text": "HN front-page (60 pts): Epic Games Prohibits AI Models to Train on Their Content"
   },
   {
-   "id": "2026-12-21T17:12:53Z-440897493",
+   "id": "2026-12-21T17:12:53Z-3846244058",
    "title": "HN front-page (305 pts): EY study finds AI value is lost where work hasn\u2019t been redesigned",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50984235",
    "content_text": "HN front-page (305 pts): EY study finds AI value is lost where work hasn\u2019t been redesigned"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1479380846",
+   "id": "2026-12-21T17:12:53Z-1857129274",
    "title": "HN front-page (116 pts): Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50983558",
    "content_text": "HN front-page (116 pts): Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)"
   },
   {
-   "id": "2026-12-21T17:12:53Z-4104597298",
+   "id": "2026-12-21T17:12:53Z-411698111",
    "title": "HN front-page (829 pts): I got a live feed of everyone's Gemini chat titles",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50980867",
    "content_text": "HN front-page (829 pts): I got a live feed of everyone's Gemini chat titles"
   },
   {
-   "id": "2026-12-21T17:12:53Z-4142502896",
+   "id": "2026-12-21T17:12:53Z-2625417241",
    "title": "New paper mentioning MiniMax: Optimal Sequential Calibration",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.31356",
    "content_text": "New paper mentioning MiniMax: Optimal Sequential Calibration"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2754274237",
+   "id": "2026-12-21T17:12:53Z-2456520034",
    "title": "New paper mentioning MiniMax: Minimax conditional distribution estimation under Kullback--Leibler loss",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.31097",
    "content_text": "New paper mentioning MiniMax: Minimax conditional distribution estimation under Kullback--Leibler loss"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2512137076",
+   "id": "2026-12-21T17:12:53Z-3645291293",
    "title": "New paper mentioning MiniMax: Sharp Exponents under the Truncated Rotar Functional Sharp Non-Asymptotic Interpolation Exponents under the Truncated Rotar Functional",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.31053",
    "content_text": "New paper mentioning MiniMax: Sharp Exponents under the Truncated Rotar Functional Sharp Non-Asymptotic Interpolation Exponents under the Truncated Rotar Functional"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1252884264",
+   "id": "2026-12-21T17:12:53Z-2206763142",
    "title": "New paper mentioning MiniMax: Infinitely many positive solutions of a nonlinear Schr\u00f6dinger equation without symmetry",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.31024",
    "content_text": "New paper mentioning MiniMax: Infinitely many positive solutions of a nonlinear Schr\u00f6dinger equation without symmetry"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3506851088",
+   "id": "2026-12-21T17:12:53Z-2110315958",
    "title": "New paper mentioning MiniMax: Scaled eigenvalue problems without Pohozaev identity assumptions",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.30819",
    "content_text": "New paper mentioning MiniMax: Scaled eigenvalue problems without Pohozaev identity assumptions"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1196959851",
+   "id": "2026-12-21T17:12:53Z-927309646",
    "title": "HN front-page (56 pts): Apple convinces US judge to cut $110.7M patent verdict to $2",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50957183",
    "content_text": "HN front-page (56 pts): Apple convinces US judge to cut $110.7M patent verdict to $2"
   },
   {
-   "id": "2026-12-21T17:12:53Z-2151624825",
+   "id": "2026-12-21T17:12:53Z-2709706342",
    "title": "HN front-page (361 pts): Fire-Flyer File System (3FS)",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=43200572",
    "content_text": "HN front-page (361 pts): Fire-Flyer File System (3FS)"
   },
   {
-   "id": "2026-12-21T17:12:53Z-467182580",
+   "id": "2026-12-21T17:12:53Z-1325929185",
    "title": "New paper mentioning MiniCPM: DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "http://arxiv.org/abs/2612.29415",
    "content_text": "New paper mentioning MiniCPM: DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3379201327",
+   "id": "2026-12-21T17:12:53Z-3741516317",
    "title": "HN front-page (499 pts): Unexpected goal drift during use of an internal model",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50982847",
    "content_text": "HN front-page (499 pts): Unexpected goal drift during use of an internal model"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1712491578",
+   "id": "2026-12-21T17:12:53Z-638426669",
    "title": "HN front-page (473 pts): Show HN: A web browser for going down rabbit holes",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50975131",
    "content_text": "HN front-page (473 pts): Show HN: A web browser for going down rabbit holes"
   },
   {
-   "id": "2026-12-21T17:12:53Z-1612154875",
+   "id": "2026-12-21T17:12:53Z-2526558250",
    "title": "HN front-page (62 pts): Capitalism and Inefficient Consumption",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50968231",
    "content_text": "HN front-page (62 pts): Capitalism and Inefficient Consumption"
   },
   {
-   "id": "2026-12-21T17:12:53Z-3689254133",
+   "id": "2026-12-21T17:12:53Z-3603278442",
    "title": "HN front-page (65 pts): The internet didn't get worse, you just got old",
    "date_published": "2026-12-21T17:12:53Z",
    "url": "https://news.ycombinator.com/item?id=50962090",
    "content_text": "HN front-page (65 pts): The internet didn't get worse, you just got old"
-  },
-  {
-   "id": "2026-12-21T17:12:53Z-226342086",
-   "title": "HN front-page (371 pts): City Wikis could make the internet kinda fun again",
-   "date_published": "2026-12-21T17:12:53Z",
-   "url": "https://news.ycombinator.com/item?id=50955613",
-   "content_text": "HN front-page (371 pts): City Wikis could make the internet kinda fun again"
-  },
-  {
-   "id": "2026-12-21T17:12:42Z-2503412816",
-   "title": "Trending outside tracked labs: nvidia/Nemotron-Labs-Cascade-3-30B-A3B (7,907 downloads)",
-   "date_published": "2026-12-21T17:12:42Z",
-   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "content_text": "Trending outside tracked labs: nvidia/Nemotron-Labs-Cascade-3-30B-A3B (7,907 downloads)"
   }
  ]
 }

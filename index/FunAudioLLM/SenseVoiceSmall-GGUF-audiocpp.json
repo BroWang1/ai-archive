@@ -54,6 +54,56 @@
         "hf": null,
         "master": null
       }
+    },
+    {
+      "revision": "1d4d8e36cc1bc628012670f840d0fee2666cdaa9",
+      "captured_at": "2026-12-23T12:28:42Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"5be-e/WtIX5YVoN3J6NsmTkTzuDVO7o\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": null,
+        "obligations": []
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1592,
+          "sha256": "25f5b5a9caff818d8e35994fcf105cb8955ff3506310bb2325452aaaae01d029",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 3459,
+          "sha256": "4884f0c1f0335e43b6f21cc29a7e5c6ae39730c844a245d7618519a3d91d352a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "sensevoice-small-q8-audiocpp-v1.gguf",
+          "size": 254211200,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 254216251,
+      "weight_bytes": 254211200,
+      "snapshot_dir": "snapshots/FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp/1d4d8e36cc1bc628012670f840d0fee2666cdaa9/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
     }
   ],
   "errata": [],

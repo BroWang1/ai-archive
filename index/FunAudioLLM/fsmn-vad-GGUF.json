@@ -106,6 +106,56 @@
         "hf": null,
         "master": null
       }
+    },
+    {
+      "revision": "8b7009d408d9cf3b31c1dec25d995b5437660ec9",
+      "captured_at": "2026-12-23T12:28:40Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/FunAudioLLM/fsmn-vad-GGUF?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"548-PV/+0yf7KOJyqXCEsVxt3G7QQJI\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": null,
+        "obligations": []
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1569,
+          "sha256": "7e011c34332e537af3acff8a64c5d88fe1a7c2d5a901df6ce901d071d5e6fd25",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 2811,
+          "sha256": "bc0c1b48d43d48c397dc32e3e834c2cafda4a3f8fae2585e83c571f9fbe71140",
+          "kind": "snapshot"
+        },
+        {
+          "path": "fsmn-vad.gguf",
+          "size": 1720512,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 1724892,
+      "weight_bytes": 1720512,
+      "snapshot_dir": "snapshots/FunAudioLLM/fsmn-vad-GGUF/8b7009d408d9cf3b31c1dec25d995b5437660ec9/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
     }
   ],
   "errata": [],

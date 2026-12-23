@@ -1,5 +1,19 @@
 [
  {
+  "at": "2026-12-23T12:28:42Z",
+  "kind": "capture",
+  "text": "Captured FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp \u2014 0 GB manifested, license: unclassified",
+  "url": "https://huggingface.co/FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp",
+  "action": "view / download"
+ },
+ {
+  "at": "2026-12-23T12:28:40Z",
+  "kind": "capture",
+  "text": "Captured FunAudioLLM/fsmn-vad-GGUF \u2014 0 GB manifested, license: unclassified",
+  "url": "https://huggingface.co/FunAudioLLM/fsmn-vad-GGUF",
+  "action": "view / download"
+ },
+ {
   "at": "2026-12-21T23:35:30Z",
   "kind": "digest",
   "text": "This week the archive captured 19 open-weight repos, including the full internlm Sage-Decision-1.5 family (0.8B, 2B, 4B, 9B, 27B), deepseek-ai/DeepSeek-V4.1-Flash-1214, inclusionAI's finerich 4B/8B/27B, and several BAAI and tencent models such as Youtu-VL-A4B-Base and Qwen4-35B-A3B-DSpine2-b8. DeepSeek-V4.1-Flash-1214 drew three separate HN front-page threads (1960, 170, and 78 points), and FunAudioLLM/fsmn-vad-GGUF was also captured. No mirrors were added and no alerts were raised.",
@@ -264,19 +278,5 @@
   "text": "HN front-page (65 pts): The internet didn't get worse, you just got old",
   "url": "https://news.ycombinator.com/item?id=50962090",
   "action": "discussion"
- },
- {
-  "at": "2026-12-21T17:12:53Z",
-  "kind": "buzz",
-  "text": "HN front-page (371 pts): City Wikis could make the internet kinda fun again",
-  "url": "https://news.ycombinator.com/item?id=50955613",
-  "action": "discussion"
- },
- {
-  "at": "2026-12-21T17:12:42Z",
-  "kind": "trending",
-  "text": "Trending outside tracked labs: nvidia/Nemotron-Labs-Cascade-3-30B-A3B (7,907 downloads)",
-  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-  "action": "view"
  }
 ]
