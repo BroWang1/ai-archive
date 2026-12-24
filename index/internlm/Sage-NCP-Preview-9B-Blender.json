@@ -1,0 +1,174 @@
+{
+  "repo_id": "internlm/Sage-NCP-Preview-9B-Blender",
+  "canonical_org": "internlm",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "dc1412bf496e03569292e034cc5180b87b80c526",
+      "captured_at": "2026-12-24T15:07:29Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/internlm/Sage-NCP-Preview-9B-Blender?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"322b-7M8Xl3DfDsRKS3UIBQ4nP7mbupo\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1634,
+          "sha256": "ff5f8b5ed867470f52cfb1c5ec9325387dc626aea3516b3f6b07312ec8f576ba",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 42745,
+          "sha256": "66eeb822bad00138b91a0bf0eae65649fb92013eb6a4c79913f9536e4db40c91",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/ncp-architecture.png",
+          "size": 244561,
+          "sha256": "171b97177b4471e7c5f20a02fa28966632df24c68ee8e3e7e96aa02cb7a74c30",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7755,
+          "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 1999,
+          "sha256": "d6f387a429f13517beef614d6652691d1b1b5540e171f04bfd271ff191a38d87",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_sage_ncp.py",
+          "size": 10917,
+          "sha256": "d6241bd25aeeace36884dd681fa438c7acbd89e6451bc662b3d634e262fa9799",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/run_3dcodebench.py",
+          "size": 18962,
+          "sha256": "30e6a57d7f4b28405fd57120bb1f9cb63949c13210214568c47a896a94923047",
+          "kind": "snapshot"
+        },
+        {
+          "path": "examples/run_lmdeploy.py",
+          "size": 8582,
+          "sha256": "529947cd1434221037040c54e941f8ceab79be4167658193e50172161eb33fbb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 137,
+          "sha256": "a0f118b2d229d8519149639a710c6c63a1496120981a010d21ff8eb99fe7e596",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00005.safetensors",
+          "size": 4287102374,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00005.safetensors",
+          "size": 4290488760,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00005.safetensors",
+          "size": 4263108640,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00005.safetensors",
+          "size": 2919956520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00005.safetensors",
+          "size": 2034237568,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 85140,
+          "sha256": "b87da7ff2c866e197d251b5a2f8f04dc2b842322b78b7c855a7212a21d17da38",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_sage_ncp.py",
+          "size": 77279,
+          "sha256": "be6a5d99677a46d11d38790229518cbdb83397461b6413bc276c42b96586169b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 1526,
+          "sha256": "2b7765655419789f7fb3c9f3253b97a2d29b7c1a72a5f176e478f3cb8f49a7bb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "text_to_3d_system_prompt.txt",
+          "size": 3890,
+          "sha256": "c2abed528a5271f887e1147f1509eb2988160e9775940c7bd013955f1f79b4b9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989325,
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1113,
+          "sha256": "728938036107e295bd52a9aa3a8fe878d85978658279eb8b5ddf61d280fcfffc",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 17815400785,
+      "weight_bytes": 17794893862,
+      "snapshot_dir": "snapshots/internlm/Sage-NCP-Preview-9B-Blender/dc1412bf496e03569292e034cc5180b87b80c526/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

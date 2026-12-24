@@ -1,0 +1,155 @@
+"""Transformers configuration for Sage-NCP."""
+
+from __future__ import annotations
+
+from transformers import PretrainedConfig
+
+
+class SageNCPConfig(PretrainedConfig):
+    """Settings for the token encoder, concept predictor and token decoder."""
+
+    model_type = "sage_ncp"
+    required_concept_merge_mode = "raw_logits"
+
+    def __init__(
+        self,
+        hidden_size: int = 4096,
+        intermediate_size: int = 12288,
+        vocab_size: int = 248320,
+        encoder_layers: int = 8,
+        predictor_layers: int = 16,
+        decoder_layers: int = 8,
+        num_attention_heads: int = 24,
+        q_lora_rank: int = 1536,
+        kv_lora_rank: int = 512,
+        qk_head_dim: int = 192,
+        qk_pos_emb_head_dim: int = 64,
+        v_head_dim: int = 256,
+        linear_num_key_heads: int = 16,
+        linear_num_value_heads: int = 32,
+        linear_key_head_dim: int = 128,
+        linear_value_head_dim: int = 128,
+        linear_conv_kernel_dim: int = 4,
+        chunk_size: int = 4,
+        num_codebooks: int = 32,
+        codebook_size: int = 128,
+        layernorm_epsilon: float = 1.0e-6,
+        mudd_epsilon: float = 1.0e-6,
+        cross_mudd_epsilon: float = 1.0e-6,
+        concept_route_epsilon: float = 1.0e-5,
+        rotary_base: float = 10_000_000.0,
+        rotary_percent: float = 0.25,
+        mla_rotary_percent: float = 1.0,
+        max_position_embeddings: int = 8192,
+        self_mudd_block_size: int = 4,
+        cross_mudd_block_size: int = 4,
+        encoder_cross_num_sources: int | None = None,
+        predictor_cross_num_sources: int | None = None,
+        attention_output_gate: bool = False,
+        branch_output_rmsnorm: bool = True,
+        concept_merge_mode: str = "raw_logits",
+        validation_status: str | None = None,
+        **kwargs,
+    ) -> None:
+        kwargs.pop("use_cache", None)
+        kwargs.setdefault("architectures", ["SageNCPForCausalLM"])
+        kwargs.setdefault("bos_token_id", None)
+        kwargs.setdefault("eos_token_id", 248044)
+        kwargs.setdefault("pad_token_id", 248044)
+        kwargs.setdefault("tie_word_embeddings", False)
+        super().__init__(**kwargs)
+
+        self.hidden_size = int(hidden_size)
+        self.intermediate_size = int(intermediate_size)
+        self.vocab_size = int(vocab_size)
+        self.encoder_layers = int(encoder_layers)
+        self.predictor_layers = int(predictor_layers)
+        self.decoder_layers = int(decoder_layers)
+        self.num_attention_heads = int(num_attention_heads)
+        self.q_lora_rank = int(q_lora_rank)
+        self.kv_lora_rank = int(kv_lora_rank)
+        self.qk_head_dim = int(qk_head_dim)
+        self.qk_pos_emb_head_dim = int(qk_pos_emb_head_dim)
+        self.v_head_dim = int(v_head_dim)
+        self.linear_num_key_heads = int(linear_num_key_heads)
+        self.linear_num_value_heads = int(linear_num_value_heads)
+        self.linear_key_head_dim = int(linear_key_head_dim)
+        self.linear_value_head_dim = int(linear_value_head_dim)
+        self.linear_conv_kernel_dim = int(linear_conv_kernel_dim)
+        self.chunk_size = int(chunk_size)
+        self.num_codebooks = int(num_codebooks)
+        self.codebook_size = int(codebook_size)
+        self.layernorm_epsilon = float(layernorm_epsilon)
+        self.rms_norm_eps = self.layernorm_epsilon
+        self.mudd_epsilon = float(mudd_epsilon)
+        self.cross_mudd_epsilon = float(cross_mudd_epsilon)
+        self.concept_route_epsilon = float(concept_route_epsilon)
+        self.rotary_base = float(rotary_base)
+        self.rotary_percent = float(rotary_percent)
+        self.mla_rotary_percent = float(mla_rotary_percent)
+        self.max_position_embeddings = int(max_position_embeddings)
+        self.self_mudd_block_size = int(self_mudd_block_size)
+        self.cross_mudd_block_size = int(cross_mudd_block_size)
+        self.encoder_cross_num_sources = int(
+            encoder_cross_num_sources
+            if encoder_cross_num_sources is not None
+            else 1
+            + (self.encoder_layers + self.cross_mudd_block_size - 1)
+            // self.cross_mudd_block_size
+        )
+        self.predictor_cross_num_sources = int(
+            predictor_cross_num_sources
+            if predictor_cross_num_sources is not None
+            else 1
+            + (self.predictor_layers + self.cross_mudd_block_size - 1)
+            // self.cross_mudd_block_size
+        )
+        self.attention_output_gate = bool(attention_output_gate)
+        self.branch_output_rmsnorm = bool(branch_output_rmsnorm)
+        self.concept_merge_mode = str(concept_merge_mode)
+        if validation_status is not None:
+            self.validation_status = str(validation_status)
+
+        self.num_hidden_layers = (
+            self.encoder_layers + self.predictor_layers + self.decoder_layers
+        )
+        self.num_key_value_heads = self.num_attention_heads
+        self.head_dim = self.qk_head_dim + self.qk_pos_emb_head_dim
+        self.use_cache = False
+        self.runtime_mode = "pure_hf_full_prefix_recompute"
+        self.shift_tokens = self.chunk_size - 1
+
+        if self.hidden_size % self.num_codebooks:
+            raise ValueError("hidden_size must be divisible by num_codebooks")
+        if self.linear_num_value_heads % self.linear_num_key_heads:
+            raise ValueError("linear value heads must be divisible by key heads")
+        if self.self_mudd_block_size <= 0:
+            raise ValueError("Sage-NCP requires Block-MUDD")
+        if self.cross_mudd_block_size != 4:
+            raise ValueError("Sage-NCP requires Cross-MUDD block size 4")
+        expected_encoder_sources = 1 + (
+            self.encoder_layers + self.cross_mudd_block_size - 1
+        ) // self.cross_mudd_block_size
+        expected_predictor_sources = 1 + (
+            self.predictor_layers + self.cross_mudd_block_size - 1
+        ) // self.cross_mudd_block_size
+        if self.encoder_cross_num_sources != expected_encoder_sources:
+            raise ValueError("Sage-NCP encoder cross routes require block-end summaries")
+        if self.predictor_cross_num_sources != expected_predictor_sources:
+            raise ValueError("Sage-NCP predictor cross routes require block-end summaries")
+        if self.attention_output_gate:
+            raise ValueError(
+                "Sage-NCP was trained without MLA output gates"
+            )
+        if not self.branch_output_rmsnorm:
+            raise ValueError("Sage-NCP requires branch-output RMSNorm")
+        if self.mla_rotary_percent != 1.0:
+            raise ValueError("Sage-NCP rotates the full MLA positional slice")
+        if self.concept_merge_mode != self.required_concept_merge_mode:
+            raise ValueError(
+                f"{self.model_type} requires {self.required_concept_merge_mode} "
+                "concept decoding"
+            )
+
+
+__all__ = ["SageNCPConfig"]

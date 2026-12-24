@@ -1,0 +1,1800 @@
+{
+  "repo_id": "zai-org/GLM-5.4-BF16",
+  "canonical_org": "zai-org",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "a546af7b525aac32187222e5fcff6a67ed960a08",
+      "captured_at": "2026-12-24T15:06:28Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/zai-org/GLM-5.4-BF16?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"13c9c-3tMJpcN3S6olHxRtxvM5dul5cOs\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "other",
+        "file": "LICENSE",
+        "sha256": "12802fe4b47b1bf247a923efa228ae1ccff067430685800e29c5690aa0eb8c04",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('other') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1570,
+          "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 4261,
+          "sha256": "12802fe4b47b1bf247a923efa228ae1ccff067430685800e29c5690aa0eb8c04",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 5192,
+          "sha256": "b68e80c1ef7f808ea1720bebaa34f8c5d47ec3d9892124c7941239dbc049b790",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 10830,
+          "sha256": "2614a3c896d53e265f564c23701173c0049f985dacfbae79fc4bcd9f5ba083f4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 7143,
+          "sha256": "ba027299a802475dab5c850239736383e191098fe92ab003166aa18e67ea8ff0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 194,
+          "sha256": "468d718c21110cdf463d33ce655ac276774d7ad53b81bd15e73605f6917c0378",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00282.safetensors",
+          "size": 5342846900,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00282.safetensors",
+          "size": 5351974024,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00282.safetensors",
+          "size": 5360350408,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00282.safetensors",
+          "size": 5359988576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00282.safetensors",
+          "size": 5360350336,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00282.safetensors",
+          "size": 5366410112,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00282.safetensors",
+          "size": 5360350488,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00282.safetensors",
+          "size": 5363510896,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00282.safetensors",
+          "size": 5363249600,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00282.safetensors",
+          "size": 5360350416,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00016-of-00282.safetensors",
+          "size": 5366410032,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00017-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00018-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00019-of-00282.safetensors",
+          "size": 5360350352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00020-of-00282.safetensors",
+          "size": 5359988632,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00021-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00022-of-00282.safetensors",
+          "size": 5360350488,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00023-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00024-of-00282.safetensors",
+          "size": 5366410176,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00025-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00026-of-00282.safetensors",
+          "size": 5360350424,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00027-of-00282.safetensors",
+          "size": 5366410024,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00028-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00029-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00030-of-00282.safetensors",
+          "size": 5360350352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00031-of-00282.safetensors",
+          "size": 5366410088,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00032-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00033-of-00282.safetensors",
+          "size": 5360350496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00034-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00035-of-00282.safetensors",
+          "size": 5359988688,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00036-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00037-of-00282.safetensors",
+          "size": 5360350432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00038-of-00282.safetensors",
+          "size": 5362899048,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00039-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00040-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00041-of-00282.safetensors",
+          "size": 5360350400,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00042-of-00282.safetensors",
+          "size": 5366410056,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00043-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00044-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00045-of-00282.safetensors",
+          "size": 5360350328,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00046-of-00282.safetensors",
+          "size": 5366410120,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00047-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00048-of-00282.safetensors",
+          "size": 5360350480,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00049-of-00282.safetensors",
+          "size": 5242531936,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00050-of-00282.safetensors",
+          "size": 5351977272,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00051-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00052-of-00282.safetensors",
+          "size": 5360350416,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00053-of-00282.safetensors",
+          "size": 5366410032,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00054-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00055-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00056-of-00282.safetensors",
+          "size": 5360350344,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00057-of-00282.safetensors",
+          "size": 5366410104,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00058-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00059-of-00282.safetensors",
+          "size": 5360350488,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00060-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00061-of-00282.safetensors",
+          "size": 5366410176,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00062-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00063-of-00282.safetensors",
+          "size": 5360350424,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00064-of-00282.safetensors",
+          "size": 5359988552,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00065-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00066-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00067-of-00282.safetensors",
+          "size": 5360350352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00068-of-00282.safetensors",
+          "size": 5366410088,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00069-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00070-of-00282.safetensors",
+          "size": 5360350496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00071-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00072-of-00282.safetensors",
+          "size": 5366410168,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00073-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00074-of-00282.safetensors",
+          "size": 5360350432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00075-of-00282.safetensors",
+          "size": 5366409976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00076-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00077-of-00282.safetensors",
+          "size": 5360350296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00078-of-00282.safetensors",
+          "size": 5360350152,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00079-of-00282.safetensors",
+          "size": 5366409976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00080-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00081-of-00282.safetensors",
+          "size": 5360350504,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00082-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00083-of-00282.safetensors",
+          "size": 5359988680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00084-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00085-of-00282.safetensors",
+          "size": 5360350448,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00086-of-00282.safetensors",
+          "size": 5366410000,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00087-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00088-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00089-of-00282.safetensors",
+          "size": 5360350376,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00090-of-00282.safetensors",
+          "size": 5366410072,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00091-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00092-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00093-of-00282.safetensors",
+          "size": 5360350312,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00094-of-00282.safetensors",
+          "size": 5366410136,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00095-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00096-of-00282.safetensors",
+          "size": 5360350456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00097-of-00282.safetensors",
+          "size": 5359988528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00098-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00099-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00100-of-00282.safetensors",
+          "size": 5360350384,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00101-of-00282.safetensors",
+          "size": 5366410064,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00102-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00103-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00104-of-00282.safetensors",
+          "size": 5360350320,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00105-of-00282.safetensors",
+          "size": 5366410128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00106-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00107-of-00282.safetensors",
+          "size": 5360350464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00108-of-00282.safetensors",
+          "size": 5366409984,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00109-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00110-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00111-of-00282.safetensors",
+          "size": 5360350392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00112-of-00282.safetensors",
+          "size": 5359988584,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00113-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00114-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00115-of-00282.safetensors",
+          "size": 5360350328,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00116-of-00282.safetensors",
+          "size": 5366409976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00117-of-00282.safetensors",
+          "size": 5360350296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00118-of-00282.safetensors",
+          "size": 5360350264,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00119-of-00282.safetensors",
+          "size": 5349620288,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00120-of-00282.safetensors",
+          "size": 5351974024,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00121-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00122-of-00282.safetensors",
+          "size": 5360350408,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00123-of-00282.safetensors",
+          "size": 5366410040,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00124-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00125-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00126-of-00282.safetensors",
+          "size": 5360350336,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00127-of-00282.safetensors",
+          "size": 5366410112,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00128-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00129-of-00282.safetensors",
+          "size": 5360350480,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00130-of-00282.safetensors",
+          "size": 5364167464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00131-of-00282.safetensors",
+          "size": 5356171568,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00132-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00133-of-00282.safetensors",
+          "size": 5360350416,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00134-of-00282.safetensors",
+          "size": 5366410032,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00135-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00136-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00137-of-00282.safetensors",
+          "size": 5360350352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00138-of-00282.safetensors",
+          "size": 5366410096,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00139-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00140-of-00282.safetensors",
+          "size": 5360350488,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00141-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00142-of-00282.safetensors",
+          "size": 5366410176,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00143-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00144-of-00282.safetensors",
+          "size": 5360350424,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00145-of-00282.safetensors",
+          "size": 5359988552,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00146-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00147-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00148-of-00282.safetensors",
+          "size": 5360350352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00149-of-00282.safetensors",
+          "size": 5366410088,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00150-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00151-of-00282.safetensors",
+          "size": 5360350496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00152-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00153-of-00282.safetensors",
+          "size": 5366410160,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00154-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00155-of-00282.safetensors",
+          "size": 5360350432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00156-of-00282.safetensors",
+          "size": 5366409976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00157-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00158-of-00282.safetensors",
+          "size": 5360350296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00159-of-00282.safetensors",
+          "size": 5360350152,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00160-of-00282.safetensors",
+          "size": 5366409976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00161-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00162-of-00282.safetensors",
+          "size": 5360350504,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00163-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00164-of-00282.safetensors",
+          "size": 5359988680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00165-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00166-of-00282.safetensors",
+          "size": 5360350448,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00167-of-00282.safetensors",
+          "size": 5366410008,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00168-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00169-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00170-of-00282.safetensors",
+          "size": 5360350376,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00171-of-00282.safetensors",
+          "size": 5366410072,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00172-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00173-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00174-of-00282.safetensors",
+          "size": 5360350312,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00175-of-00282.safetensors",
+          "size": 5366410128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00176-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00177-of-00282.safetensors",
+          "size": 5360350456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00178-of-00282.safetensors",
+          "size": 5359988528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00179-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00180-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00181-of-00282.safetensors",
+          "size": 5360350384,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00182-of-00282.safetensors",
+          "size": 5366410064,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00183-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00184-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00185-of-00282.safetensors",
+          "size": 5360350320,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00186-of-00282.safetensors",
+          "size": 5366410128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00187-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00188-of-00282.safetensors",
+          "size": 5360350464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00189-of-00282.safetensors",
+          "size": 5366409984,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00190-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00191-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00192-of-00282.safetensors",
+          "size": 5360350392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00193-of-00282.safetensors",
+          "size": 5359988584,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00194-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00195-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00196-of-00282.safetensors",
+          "size": 5360350328,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00197-of-00282.safetensors",
+          "size": 5366409976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00198-of-00282.safetensors",
+          "size": 5360350296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00199-of-00282.safetensors",
+          "size": 5360350264,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00200-of-00282.safetensors",
+          "size": 5368364784,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00201-of-00282.safetensors",
+          "size": 5351974016,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00202-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00203-of-00282.safetensors",
+          "size": 5360350408,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00204-of-00282.safetensors",
+          "size": 5366410040,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00205-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00206-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00207-of-00282.safetensors",
+          "size": 5360350336,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00208-of-00282.safetensors",
+          "size": 5366410112,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00209-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00210-of-00282.safetensors",
+          "size": 5360350488,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00211-of-00282.safetensors",
+          "size": 5365476880,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00212-of-00282.safetensors",
+          "size": 5354862144,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00213-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00214-of-00282.safetensors",
+          "size": 5360350416,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00215-of-00282.safetensors",
+          "size": 5366410032,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00216-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00217-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00218-of-00282.safetensors",
+          "size": 5360350352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00219-of-00282.safetensors",
+          "size": 5366410104,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00220-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00221-of-00282.safetensors",
+          "size": 5360350488,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00222-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00223-of-00282.safetensors",
+          "size": 5366410176,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00224-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00225-of-00282.safetensors",
+          "size": 5360350424,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00226-of-00282.safetensors",
+          "size": 5359988552,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00227-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00228-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00229-of-00282.safetensors",
+          "size": 5360350360,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00230-of-00282.safetensors",
+          "size": 5366410088,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00231-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00232-of-00282.safetensors",
+          "size": 5360350496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00233-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00234-of-00282.safetensors",
+          "size": 5366410160,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00235-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00236-of-00282.safetensors",
+          "size": 5360350432,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00237-of-00282.safetensors",
+          "size": 5366409984,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00238-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00239-of-00282.safetensors",
+          "size": 5360350296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00240-of-00282.safetensors",
+          "size": 5360350152,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00241-of-00282.safetensors",
+          "size": 5366409976,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00242-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00243-of-00282.safetensors",
+          "size": 5360350504,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00244-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00245-of-00282.safetensors",
+          "size": 5359988680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00246-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00247-of-00282.safetensors",
+          "size": 5360350448,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00248-of-00282.safetensors",
+          "size": 5366410000,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00249-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00250-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00251-of-00282.safetensors",
+          "size": 5360350376,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00252-of-00282.safetensors",
+          "size": 5366410072,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00253-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00254-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00255-of-00282.safetensors",
+          "size": 5360350312,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00256-of-00282.safetensors",
+          "size": 5366410128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00257-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00258-of-00282.safetensors",
+          "size": 5360350456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00259-of-00282.safetensors",
+          "size": 5359988520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00260-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00261-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00262-of-00282.safetensors",
+          "size": 5360350392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00263-of-00282.safetensors",
+          "size": 5366410064,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00264-of-00282.safetensors",
+          "size": 5360350520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00265-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00266-of-00282.safetensors",
+          "size": 5360350320,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00267-of-00282.safetensors",
+          "size": 5366410128,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00268-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00269-of-00282.safetensors",
+          "size": 5360350464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00270-of-00282.safetensors",
+          "size": 5366434088,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00271-of-00282.safetensors",
+          "size": 5360350504,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00272-of-00282.safetensors",
+          "size": 5360350512,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00273-of-00282.safetensors",
+          "size": 5360350400,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00274-of-00282.safetensors",
+          "size": 5360000928,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00275-of-00282.safetensors",
+          "size": 5360350304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00276-of-00282.safetensors",
+          "size": 5360350296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00277-of-00282.safetensors",
+          "size": 5360350120,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00278-of-00282.safetensors",
+          "size": 5366409904,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00279-of-00282.safetensors",
+          "size": 5360350296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00280-of-00282.safetensors",
+          "size": 5360350272,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00281-of-00282.safetensors",
+          "size": 5324451088,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00282-of-00282.safetensors",
+          "size": 1605473064,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 6330791,
+          "sha256": "a5bf1d80e3bd13d0d3009512c8757010d05adf0cd8573247d2d38d59c5d49b15",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 909,
+          "sha256": "aae38374c94b08cc9b0547c6e64f05b951bd9735cea571c6988f5ed552bed3ed",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 20217442,
+          "sha256": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1965,
+          "sha256": "1bcaf12d1c8d92dbeda0c41c93de2907f2f4053a0e3029fc2ceffd09dee8dd81",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1508006741381,
+      "weight_bytes": 1507980161084,
+      "snapshot_dir": "snapshots/zai-org/GLM-5.4-BF16/a546af7b525aac32187222e5fcff6a67ed960a08/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

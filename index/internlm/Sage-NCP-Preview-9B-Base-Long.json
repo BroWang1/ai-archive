@@ -1,0 +1,234 @@
+{
+  "repo_id": "internlm/Sage-NCP-Preview-9B-Base-Long",
+  "canonical_org": "internlm",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "a34af2db9e2d12d36621fbd3f7d9b77f05bfd270",
+      "captured_at": "2026-12-24T15:07:25Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/internlm/Sage-NCP-Preview-9B-Base-Long?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"3bf4-Yu9AVNZirE65ntQGJigSoVS96tw\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1570,
+          "sha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 11158,
+          "sha256": "1a1a4bc9c0ba279d81dfc78a529286c4533086e14a5193d1c74dd57a54d5fc65",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7755,
+          "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 1998,
+          "sha256": "637da9a7554a3259be4d02614b6074592214bba6b7c94c2d729fa695682306ec",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_sage_ncp.py",
+          "size": 11144,
+          "sha256": "b9cf52868ef4146dd72a287382d0d0544a99b0cb0cb05dfc1f37fe5ce27b4a21",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00017.safetensors",
+          "size": 4068475008,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00017.safetensors",
+          "size": 2025137776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00017.safetensors",
+          "size": 2075408616,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00017.safetensors",
+          "size": 2143764624,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00017.safetensors",
+          "size": 604046024,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00017.safetensors",
+          "size": 4068475016,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00017.safetensors",
+          "size": 2016958232,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00017.safetensors",
+          "size": 2075408616,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00017.safetensors",
+          "size": 2143764624,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00017.safetensors",
+          "size": 1828040156,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00017.safetensors",
+          "size": 2075408712,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00017.safetensors",
+          "size": 1948849664,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00017.safetensors",
+          "size": 1942240336,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00017.safetensors",
+          "size": 2075408680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00017.safetensors",
+          "size": 2143764704,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00016-of-00017.safetensors",
+          "size": 1747325240,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00017-of-00017.safetensors",
+          "size": 604046040,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 85140,
+          "sha256": "9ffde146091c1547fdffc03dab1b4118ee99fd6018cb72dc93d1e8dd58856fbe",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_sage_ncp.py",
+          "size": 69892,
+          "sha256": "8a8f1b96871206db181ad1970d604494d1fdceb2e1073ac28aa0e5a3aed2e764",
+          "kind": "snapshot"
+        },
+        {
+          "path": "normalization_sage_ncp.py",
+          "size": 4444,
+          "sha256": "13e3b9e5fb5eb2043ef97a4cf526c12fbad94a4f95f3ce52f8c5edde228997b5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements-lmdeploy.txt",
+          "size": 398,
+          "sha256": "f6af1f2b5cb208b2d8dcd30e3d6e2d399b172c75585fa49101625bc6ad8c10af",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 99,
+          "sha256": "d486f2db623c3ed4c713a41bcf9b8fa316e39ea72be65eebbb9c4831fb1d0f84",
+          "kind": "snapshot"
+        },
+        {
+          "path": "rotary_sage_ncp.py",
+          "size": 4740,
+          "sha256": "28cc606c0fb09be29c3be5d9e985ac9b120d5783877f158bcd4ef0b6d9644add",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989325,
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1110,
+          "sha256": "ddbfe7eee891ecde3d3bac5646c8eba13504f59184d1d8f7d18f8691b27a441a",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 35606722199,
+      "weight_bytes": 35586522068,
+      "snapshot_dir": "snapshots/internlm/Sage-NCP-Preview-9B-Base-Long/a34af2db9e2d12d36621fbd3f7d9b77f05bfd270/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

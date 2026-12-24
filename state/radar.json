@@ -498,7 +498,28 @@
     "http://arxiv.org/abs/2612.31053",
     "http://arxiv.org/abs/2612.31024",
     "http://arxiv.org/abs/2612.30819",
-    "http://arxiv.org/abs/2612.29415"
+    "http://arxiv.org/abs/2612.29415",
+    "http://arxiv.org/abs/2612.39507",
+    "http://arxiv.org/abs/2612.38979",
+    "http://arxiv.org/abs/2612.38940",
+    "http://arxiv.org/abs/2612.38842",
+    "http://arxiv.org/abs/2612.38824",
+    "http://arxiv.org/abs/2612.39586",
+    "http://arxiv.org/abs/2612.39266",
+    "http://arxiv.org/abs/2612.38321",
+    "http://arxiv.org/abs/2612.38990",
+    "http://arxiv.org/abs/2612.38031",
+    "http://arxiv.org/abs/2612.37744",
+    "http://arxiv.org/abs/2612.37633",
+    "http://arxiv.org/abs/2612.39765",
+    "http://arxiv.org/abs/2612.39689",
+    "http://arxiv.org/abs/2612.39687",
+    "http://arxiv.org/abs/2612.39626",
+    "http://arxiv.org/abs/2612.39416",
+    "http://arxiv.org/abs/2612.38334",
+    "http://arxiv.org/abs/2612.36899",
+    "http://arxiv.org/abs/2612.35593",
+    "http://arxiv.org/abs/2612.31942"
   ],
   "hn_seen": [
     "49735410",
@@ -903,7 +924,22 @@
     "50975131",
     "50968231",
     "50962090",
-    "50955613"
+    "50955613",
+    "51021542",
+    "51000839",
+    "51031390",
+    "51019176",
+    "51000756",
+    "51036267",
+    "51036197",
+    "51036136",
+    "51036098",
+    "51022690",
+    "50993690",
+    "50987780",
+    "51025030",
+    "51020354",
+    "51010682"
   ],
   "log": [
     {
@@ -5909,8 +5945,224 @@
       "at": "2026-12-21T17:12:53Z",
       "text": "HN front-page (371 pts): City Wikis could make the internet kinda fun again",
       "url": "https://news.ycombinator.com/item?id=50955613"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning DeepSeek: The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
+      "url": "http://arxiv.org/abs/2612.39507"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning DeepSeek: From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
+      "url": "http://arxiv.org/abs/2612.38979"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning DeepSeek: PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents",
+      "url": "http://arxiv.org/abs/2612.38940"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning DeepSeek: From Audio to Editable Code: Bi-Level Neuro-Symbolic Synthesis of Audio DSP Programs",
+      "url": "http://arxiv.org/abs/2612.38842"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning DeepSeek: OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+      "url": "http://arxiv.org/abs/2612.38824"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (221 pts): Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (1231 pts): DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://news.ycombinator.com/item?id=51000839"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning Qwen: Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+      "url": "http://arxiv.org/abs/2612.39586"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning Qwen: Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
+      "url": "http://arxiv.org/abs/2612.39266"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning Qwen: How Do We Know the Evaluator Didn't Complete the Task Itself? Two simulated handoffs in which the evaluator obtained the code but credited the agent under test",
+      "url": "http://arxiv.org/abs/2612.38321"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (94 pts): Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "url": "https://news.ycombinator.com/item?id=51031390"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (526 pts): Moonshot Kimi 3.2 Flash",
+      "url": "https://news.ycombinator.com/item?id=51019176"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (932 pts): Kimi K3.2 Flash",
+      "url": "https://news.ycombinator.com/item?id=51000756"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning GLM-: HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+      "url": "http://arxiv.org/abs/2612.38990"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning GLM-: Vary the Statement, Not the Attempt: Maximizing Software Engineering Agent Distillation via Statement Portfolios",
+      "url": "http://arxiv.org/abs/2612.38031"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning GLM-: Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "http://arxiv.org/abs/2612.37744"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning GLM-: Do LLM Debaters Mention the Votes That Change Their Answers?",
+      "url": "http://arxiv.org/abs/2612.37633"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (409 pts): Meta Glasses Banned in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036267"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (760 pts): Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036197"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (139 pts): Sale of Meta glasses banned in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036136"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (243 pts): Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036098"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniMax: SolarWM-Lite: Less Is More for Interactive World Models",
+      "url": "http://arxiv.org/abs/2612.39765"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniMax: Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+      "url": "http://arxiv.org/abs/2612.39689"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniMax: The Value of Information and the Distributionally Robust Solution",
+      "url": "http://arxiv.org/abs/2612.39687"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniMax: Heat flow on polynomials: A proof of the heat flow conjecture and universality",
+      "url": "http://arxiv.org/abs/2612.39626"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniMax: Active Estimation and Inference for Logistic Regression with Imbalanced Data",
+      "url": "http://arxiv.org/abs/2612.39416"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (588 pts): Undocumented Hacker News Features",
+      "url": "https://news.ycombinator.com/item?id=51022690"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (326 pts): Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (333 pts): Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://news.ycombinator.com/item?id=50987780"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniCPM: FormaMem: Quality-Cost Trade-offs in Mixed Text-Image Memory",
+      "url": "http://arxiv.org/abs/2612.38334"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniCPM: WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "http://arxiv.org/abs/2612.36899"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniCPM: MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "http://arxiv.org/abs/2612.35593"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "New paper mentioning MiniCPM: When Can a Screen Assistant Act? Scheduling Visual Checks and Report Edits on One GPU",
+      "url": "http://arxiv.org/abs/2612.31942"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (256 pts): Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (529 pts): Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-24T15:07:40Z",
+      "text": "HN front-page (68 pts): Germany Votes to Log Every Internet User's Connections for Three Months",
+      "url": "https://news.ycombinator.com/item?id=51010682"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-21T17:12:53Z"
+  "last_run": "2026-12-24T15:07:40Z"
 }

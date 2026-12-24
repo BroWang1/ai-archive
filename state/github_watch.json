@@ -205,7 +205,8 @@
       "Tencent-Hunyuan/SODA",
       "Tencent-Hunyuan/InfraDev",
       "Tencent-Hunyuan/UniVOE",
-      "Tencent-Hunyuan/DramaChain_Bench"
+      "Tencent-Hunyuan/DramaChain_Bench",
+      "Tencent-Hunyuan/Hy4.1-flash"
     ],
     "Wan-Video": [
       "Wan-Video/Wan-Animate-2",
@@ -338,7 +339,8 @@
       "OpenBMB/SPARK",
       "OpenBMB/JustGoal",
       "OpenBMB/MiniCPM-OCR",
-      "OpenBMB/ForgeKernel"
+      "OpenBMB/ForgeKernel",
+      "OpenBMB/CPM-o-Desktop"
     ],
     "stepfun-ai": [
       "stepfun-ai/Step-Realtime-CLI",
@@ -1292,8 +1294,18 @@
       "id": "MiniMax-AI/Chip-First-Exam",
       "at": "2026-12-21T17:12:42Z",
       "desc": ""
+    },
+    {
+      "id": "Tencent-Hunyuan/Hy4.1-flash",
+      "at": "2026-12-24T15:07:32Z",
+      "desc": ""
+    },
+    {
+      "id": "OpenBMB/CPM-o-Desktop",
+      "at": "2026-12-24T15:07:32Z",
+      "desc": "CPM-o Desktop: an open-source full-duplex omni agent harness for MiniCPM-o 5.5 and other omni models."
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-21T17:12:42Z"
+  "last_run": "2026-12-24T15:07:32Z"
 }

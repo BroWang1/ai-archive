@@ -1,0 +1,9 @@
+# Base packages for LMDeploy on Linux x86-64 with Python 3.12 and CUDA 12.8.
+# Install in a separate environment, then follow the LMDeploy instructions in README.md.
+# https://github.com/InternLM/lmdeploy/blob/ac53d180ee4ada3cd349023b9f6814e8c3b1ae0e/README.md#sage-ncp-9b-inference
+torch==2.10.0
+torchvision==0.25.0
+transformers==5.18.0
+flash-linear-attention==0.5.2
+fla-core==0.5.2
+ninja==1.13.2

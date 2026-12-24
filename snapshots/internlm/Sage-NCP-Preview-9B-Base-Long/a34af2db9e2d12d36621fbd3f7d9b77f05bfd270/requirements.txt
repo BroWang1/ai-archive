@@ -1,0 +1,5 @@
+torch==2.9.1
+transformers==5.18.0
+accelerate==1.12.0
+flash-linear-attention==0.5.1
+fla-core==0.5.1

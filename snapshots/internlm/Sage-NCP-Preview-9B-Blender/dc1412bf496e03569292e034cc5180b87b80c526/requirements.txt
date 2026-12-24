@@ -1,0 +1,31 @@
+# Linux x86-64. Install this same file in the two runtimes described in README.md.
+# Python 3.12: LMDeploy, the 3DCodeBench runner and all text-to-3D scorers.
+# Python 3.11: Blender 5.0's bundled interpreter for reference and generated scripts.
+--extra-index-url https://download.pytorch.org/whl/cu128
+lmdeploy @ git+https://github.com/InternLM/lmdeploy.git@ac53d180ee4ada3cd349023b9f6814e8c3b1ae0e ; python_version == "3.12"
+torch==2.10.0+cu128 ; python_version == "3.12"
+torchvision==0.25.0+cu128 ; python_version == "3.12"
+flash-attn-3==3.0.0 ; python_version == "3.12"
+transformers==5.18.0 ; python_version == "3.12"
+flash-linear-attention==0.5.2 ; python_version == "3.12"
+fla-core==0.5.2 ; python_version == "3.12"
+ninja==1.13.2 ; python_version == "3.12"
+huggingface-hub>=1.0,<2 ; python_version == "3.12"
+PyYAML>=6.0 ; python_version == "3.12"
+requests>=2.31 ; python_version == "3.12"
+Pillow>=10 ; python_version == "3.12"
+numpy>=1.26 ; python_version == "3.12"
+scipy>=1.11 ; python_version == "3.12"
+tqdm>=4.66 ; python_version == "3.12"
+open-clip-torch==3.3.0 ; python_version == "3.12"
+timm==1.0.32 ; python_version == "3.12"
+ftfy>=6 ; python_version == "3.12"
+einops>=0.7 ; python_version == "3.12"
+sentencepiece>=0.2 ; python_version == "3.12"
+
+# Blender ships NumPy 1.26.4. Keep binary extensions compatible with that ABI.
+numpy==1.26.4 ; python_version == "3.11"
+scipy==1.15.3 ; python_version == "3.11"
+scikit-image==0.25.2 ; python_version == "3.11"
+shapely==2.1.2 ; python_version == "3.11"
+trimesh==4.12.2
