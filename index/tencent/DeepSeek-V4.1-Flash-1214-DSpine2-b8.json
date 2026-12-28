@@ -1,0 +1,114 @@
+{
+  "repo_id": "tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "2cb6d68d0533f9c227490f6c9a4f9cbe1023f364",
+      "captured_at": "2026-12-28T18:10:12Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"c45-+ERHyBGiXAlQBByPeZOEC+dyQ5w\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE.txt",
+        "sha256": "c65417d7c6d3617f53a3a7e11a081a8c589b54652c9d267ecd752e32de5bbd7d",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1704,
+          "sha256": "2ee6efb3ae2c783a2ee16ec22b8dced5c7acfdacdc7a2cf76d2360135fec811e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE.txt",
+          "size": 9998,
+          "sha256": "c65417d7c6d3617f53a3a7e11a081a8c589b54652c9d267ecd752e32de5bbd7d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 4277,
+          "sha256": "bcf075e24dc2dde83f0e12056728fbff5837551cd5b55357a3f1a557fb3d42bc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/architecture.png",
+          "size": 208603,
+          "sha256": "a9570c5a77a21cc6a37f2fe5eff62163ad523096c67fd345ecf15de2ea80a5dc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/logo.svg",
+          "size": 6974,
+          "sha256": "2cebfae88306cbac652ac2b4ed1df0b72b7a2cef32cbbbd1192c17cbc33cb2e5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/slot_acceptance.png",
+          "size": 130528,
+          "sha256": "e4373ede9fb60de4df42e6168f2c4bedd8cd63400e4d2d1d6e02f0945e172f57",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/specdiag_dsv41.png",
+          "size": 134923,
+          "sha256": "5835e56368be34a474611a889160365f889c793e7af28d34cc0dedaae38ac42b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 6095,
+          "sha256": "f01c4a021ed9af3cec88cb2339328e2ab025daf371056ac8ad6283b053f0c20f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00002.safetensors",
+          "size": 4499685296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00002.safetensors",
+          "size": 3836106396,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 180698,
+          "sha256": "f9eb0cb95e8ddbb39420ea002b5548bd7e5b88d51fd587507d60b9a7e27c9fcc",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 8336475492,
+      "weight_bytes": 8335791692,
+      "snapshot_dir": "snapshots/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8/2cb6d68d0533f9c227490f6c9a4f9cbe1023f364/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

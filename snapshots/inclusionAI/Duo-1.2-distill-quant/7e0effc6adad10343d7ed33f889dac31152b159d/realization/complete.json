@@ -1,0 +1,175 @@
+{
+  "checkpoint_id": "Duo-1.2-distill-quant",
+  "files": {
+    "config.json": {
+      "sha256": "df9d3b61c2db1cf96190d700e645cad5b91e0bc7f29a31d1af555f33572baa98",
+      "size": 2901
+    },
+    "diffusion_pytorch_model-00001-of-00018.safetensors": {
+      "sha256": "da43f828809666279c0c9b9cdbb288b5076c8722814f78d98f61c3bdb7abd942",
+      "size": 2872360784
+    },
+    "diffusion_pytorch_model-00002-of-00018.safetensors": {
+      "sha256": "055306c734b8ae3583fd6bbac39a33f03cdb97fe36af65f53571840869c1b964",
+      "size": 2949459056
+    },
+    "diffusion_pytorch_model-00003-of-00018.safetensors": {
+      "sha256": "fc18b07d900d3f34567d05810a881b46de698436b7d85db19bfa91570162e85b",
+      "size": 2718111456
+    },
+    "diffusion_pytorch_model-00004-of-00018.safetensors": {
+      "sha256": "f7619d80afce33ee9810b15f96145deabfa2a6e37010f75dee69855de9e9c1a7",
+      "size": 2718111488
+    },
+    "diffusion_pytorch_model-00005-of-00018.safetensors": {
+      "sha256": "5abe544a4f41031159e6b521c09469ee6c197d38863d737c8f7e5805ea6dcffd",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00006-of-00018.safetensors": {
+      "sha256": "07c80a04d58b342d91ffae2b8fd85916ab45c988365369b5812f3c74df18d1d6",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00007-of-00018.safetensors": {
+      "sha256": "cdb4a273e952cdd867a4df5aa3ef9d8a8fd57b4d6629ceba9be72fa4715fe6de",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00008-of-00018.safetensors": {
+      "sha256": "ba1d2acd6464844ca429f2414ed9296e4996d70c0352e4aa4991c1ebf16625f9",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00009-of-00018.safetensors": {
+      "sha256": "2f8e1b018ece2c9c35dbc6bbc9604aedef63086e52e4b378a9993a2483afba59",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00010-of-00018.safetensors": {
+      "sha256": "3e45ecacdd432f45d37dbd1b39975e55f77ef3ba7597fad601e7c8c1547f0f2a",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00011-of-00018.safetensors": {
+      "sha256": "1f88741869d34bb380f739d36ffd04e983d6895e89b0735605f5c0d0b468670a",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00012-of-00018.safetensors": {
+      "sha256": "ce3df167664d636371602f532f7a29e9502db6a63a1f291d17787e51d1bac8c1",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00013-of-00018.safetensors": {
+      "sha256": "8c90648439b5d12bc24435179d17f18a9cf2613cf4b5099cfac98ad2f05aa870",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00014-of-00018.safetensors": {
+      "sha256": "ba526b2b05a272957701126efd88911b4743bb6d1c150bbe0094b3f484f54563",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00015-of-00018.safetensors": {
+      "sha256": "0c25d5e49197f295a945cf29cd6e26a91e02d969d81f1067005cc8f698851f8e",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00016-of-00018.safetensors": {
+      "sha256": "6d2ebd0e07e4576a03e0360e81f8f64bac86a8ef73fb296423ffba4c8f9dce7b",
+      "size": 2718111496
+    },
+    "diffusion_pytorch_model-00017-of-00018.safetensors": {
+      "sha256": "60ebba9c54e51c94c8fda84e34456c7b5e4d5cdb3a01baf619584e0e499fb564",
+      "size": 2932878904
+    },
+    "diffusion_pytorch_model-00018-of-00018.safetensors": {
+      "sha256": "09a72fcbe0536b5043ad3aae9f3287a25f6bfade891b3be7ef68cecda79a5f88",
+      "size": 216891408
+    },
+    "diffusion_pytorch_model.safetensors.index.json": {
+      "sha256": "f4943b298b3dc8e65c642c23a42cd4d76b04331274e8e75b7962ded186873702",
+      "size": 66997
+    }
+  },
+  "format": "duo-release-modelopt-v1",
+  "identity": {
+    "codec": {
+      "audio_hop": 800,
+      "audio_latents_per_block": 29,
+      "audio_sample_rate": 32000,
+      "decode_policy": "exact_delay_eof_last_two",
+      "feature_dtype": "torch.bfloat16",
+      "fps": 24,
+      "frame_spans": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "frames_per_block": 17,
+      "mode": "duo_5_17",
+      "normalization": "duo_channel_mean_std",
+      "posterior": "mean",
+      "vae_dtype": "torch.float32",
+      "version": 1,
+      "video_autocast_dtype": "torch.bfloat16",
+      "video_latents_per_block": 5,
+      "weights": {
+        "diffusion_pytorch_model.safetensors": "52c59e67ba8de5477c81bfbced0327aabf500f1bfdeefd5ee754529241cb26cb",
+        "model.safetensors": "5f0c2e161d895a9fee7645ca32d4a7e3a22b90cacfcbeba62ec999cdbbefe0d3"
+      }
+    },
+    "intent": {
+      "adapter_weights": {
+        "adapter_model.safetensors": "9c11ef465bd7f8b12b1db625cd4226037feb9afd08c7567fcea9f63ff77072e4"
+      },
+      "chunk_token": "<chunk_708>",
+      "fps": 24,
+      "frames_per_block": 17,
+      "protocol_manifest_sha256": "d5fc2646ebbb8a892b09ba7f9a7772ae132bfe1fd5aa97856dce871cfc749251"
+    },
+    "realization": {
+      "condition_dropout": 0.0,
+      "mode": "full",
+      "quantization": "modelopt_fp8_per_channel",
+      "role_embedding": false
+    }
+  },
+  "inference": {
+    "flow_shift": 5.0,
+    "sampling_steps": 4
+  },
+  "models": {
+    "realization": {
+      "config": {
+        "attention_head_dim": 128,
+        "audio_in_channels": 32,
+        "ffn_dim": 14336,
+        "final_norm_eps": 1e-05,
+        "freq_dim": 256,
+        "hidden_size": 5376,
+        "in_channels": 24,
+        "norm_eps": 1e-05,
+        "num_attention_heads": 56,
+        "num_layers": 50,
+        "num_refiner_layers": 2,
+        "patch_size": [
+          1,
+          2,
+          2
+        ],
+        "qk_norm_eps": 1e-05,
+        "rope_freq_dim": 16,
+        "rope_theta": 10000.0,
+        "text_dim": 5120,
+        "time_embed_dim": 2688,
+        "time_embed_hidden_dim": 5376
+      },
+      "lora": null,
+      "mode": "full",
+      "role_embedding": false,
+      "storage": {
+        "format": "modelopt_fp8",
+        "index": "diffusion_pytorch_model.safetensors.index.json",
+        "path": "."
+      }
+    }
+  },
+  "release": {
+    "name": "Duo-1.2-distill-quant",
+    "realization_storage": "modelopt_fp8"
+  },
+  "stage": "dmd"
+}

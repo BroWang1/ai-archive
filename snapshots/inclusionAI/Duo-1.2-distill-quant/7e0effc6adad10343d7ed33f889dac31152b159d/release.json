@@ -1,0 +1,7 @@
+{
+  "complete_bundle": false,
+  "dependency": "inclusionAI/Duo-1.2-causal-base",
+  "name": "Duo-1.2-distill-quant",
+  "realization": "realization",
+  "schema": "duo-release-v1"
+}

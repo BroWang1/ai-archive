@@ -405,9 +405,20 @@
     "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
     "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
     "LoyalAI/Loyal-Puli-30B",
-    "Eas00000n/RepressedMouse"
+    "Eas00000n/RepressedMouse",
+    "FermionResearch/Neutrino-2",
+    "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+    "Sauers/daughter-eim1",
+    "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+    "KamilPyc/gemma-4-E2B-skyfall-coreai",
+    "TheDrummer/Amuse-Glummer-30B-v1",
+    "LoyalAI/Loyal-Puli-1.5-30B",
+    "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+    "sensenova/SenseNova-Decision-4B",
+    "OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
+    "kyutai/pocket-tts"
   ],
-  "last_run": "2026-12-24T15:07:32Z",
+  "last_run": "2026-12-28T18:10:49Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -2248,6 +2259,61 @@
       "id": "Eas00000n/RepressedMouse",
       "at": "2026-12-24T15:07:32Z",
       "downloads": 49224
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 14797
+    },
+    {
+      "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 727970
+    },
+    {
+      "id": "Sauers/daughter-eim1",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 3500
+    },
+    {
+      "id": "oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 100632
+    },
+    {
+      "id": "KamilPyc/gemma-4-E2B-skyfall-coreai",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 35966
+    },
+    {
+      "id": "TheDrummer/Amuse-Glummer-30B-v1",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 1316
+    },
+    {
+      "id": "LoyalAI/Loyal-Puli-1.5-30B",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 2416
+    },
+    {
+      "id": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 71260
+    },
+    {
+      "id": "sensenova/SenseNova-Decision-4B",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 1906
+    },
+    {
+      "id": "OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 458955
+    },
+    {
+      "id": "kyutai/pocket-tts",
+      "at": "2026-12-28T18:10:49Z",
+      "downloads": 1426
     }
   ]
 }

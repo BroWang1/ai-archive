@@ -1,0 +1,78 @@
+{
+  "repo_id": "inclusionAI/Ling-3.3-flash-dspark",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "75169994ab632375fed7c84011b090390ab04abc",
+      "captured_at": "2026-12-28T18:10:40Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/Ling-3.3-flash-dspark?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2502-l4j+NVNHMKeMXY2ceX6EqeAu1X0\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "mit",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "mit declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 2170,
+          "sha256": "298cafb3f49981f018a4559ee5e302e82348e8b5994171cec874a5d3a6881100",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 15618,
+          "sha256": "56a2c7e004b3bec6666676877a5c4eec41e969b12eaddce1c5efe133be41008e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "draft_model.safetensors",
+          "size": 12857353806,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "draft_model.safetensors.index.json",
+          "size": 97912,
+          "sha256": "bdc1068b529c502826469ef836f6aba9fc5aa2e4b1dedb4f155cf004171c61f9",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 12857471025,
+      "weight_bytes": 12857353806,
+      "snapshot_dir": "snapshots/inclusionAI/Ling-3.3-flash-dspark/75169994ab632375fed7c84011b090390ab04abc/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

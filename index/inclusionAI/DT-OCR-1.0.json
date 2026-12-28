@@ -1,0 +1,126 @@
+{
+  "repo_id": "inclusionAI/DT-OCR-1.0",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "5013ff115d34528a2b99fe664cc7c03041f9bb15",
+      "captured_at": "2026-12-28T18:10:31Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/DT-OCR-1.0?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2c35-jfi6imtgsSN3hpaiBcjJyH0V4lk\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1807,
+          "sha256": "51e525a746c8144d6c115ec4a655a16c92c970f0c6e97e55fadb2360eb2a2b46",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 12923,
+          "sha256": "721bbc68f6593143f38c087f6edd852874d1b37d0fab175678a97a59a2870bf0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7755,
+          "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2765,
+          "sha256": "0f1b6732761bb10ffaaed552a34d7b6218b2844f0e522498fa3fc202a0f3037c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "docs/assets/omnidocbench-v1.6-comparison.png",
+          "size": 686871,
+          "sha256": "c0c0b5401ce63afad6d8551c6828242f1d967b5e2c774977c6ec88d53aa014dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "docs/assets/real5-omnidocbench-comparison.png",
+          "size": 401204,
+          "sha256": "aba11f24867f599e23da9a62695e002166f341afcab84808c53718b9027a7e82",
+          "kind": "snapshot"
+        },
+        {
+          "path": "docs/assets/throughput-comparison.png",
+          "size": 310954,
+          "sha256": "95892c66288a959d7139fa9cf8253a414b3174134856a1d4cc350c513fc334bc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 163,
+          "sha256": "387c1eac8643dd3ec2cffd5d644dda9db9ef6bd57b4d90e727c263230aafe6fa",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 1706030528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 1300,
+          "sha256": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989325,
+          "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1168,
+          "sha256": "c908cd42c5e6eac721445fb70841e45845a6a269c6ef2c595e97a578a9724671",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 1727458120,
+      "weight_bytes": 1706030528,
+      "snapshot_dir": "snapshots/inclusionAI/DT-OCR-1.0/5013ff115d34528a2b99fe664cc7c03041f9bb15/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -1,0 +1,138 @@
+{
+  "repo_id": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "9f504fa5cc9ebee4883a7542cf5ad4bbbec02b22",
+      "captured_at": "2026-12-28T18:10:16Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"76ed-q69uCM+aVlxoPKhcDZdRxlIeOjA\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1809,
+          "sha256": "e36e3fc31fab4abfcec30d811c36bbc8b020467cd4afbad11c862c019435947a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 13114,
+          "sha256": "dad9dd7efdb954dd52cb3f869f1db7a8f60bc3f866e4403a0db300e381e64d89",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7755,
+          "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 2907,
+          "sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/SHA256SUMS",
+          "size": 314,
+          "sha256": "a0673925ca5432354be3aaaf710381853de40ca85f0cd15edbca711fbddd1737",
+          "kind": "snapshot"
+        },
+        {
+          "path": "gguf/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-Q4_K_M.gguf",
+          "size": 609745312,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "gguf/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-Q8_0.gguf",
+          "size": 834148544,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "gguf/mmproj-F16.gguf",
+          "size": 204986592,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "merges.txt",
+          "size": 3353259,
+          "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 1746937880,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 12807982,
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 16709,
+          "sha256": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "video_preprocessor_config.json",
+          "size": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vocab.json",
+          "size": 6722759,
+          "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 3418745711,
+      "weight_bytes": 3395818328,
+      "snapshot_dir": "snapshots/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1/9f504fa5cc9ebee4883a7542cf5ad4bbbec02b22/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

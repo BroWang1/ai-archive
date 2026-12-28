@@ -1,0 +1,210 @@
+{
+  "repo_id": "inclusionAI/Duo-1.2-distill-quant",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "7e0effc6adad10343d7ed33f889dac31152b159d",
+      "captured_at": "2026-12-28T18:10:36Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/Duo-1.2-distill-quant?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"19ad-WSG5SfEEzT/yIJl15On4kXUZAKg\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "other",
+        "file": "LICENSE",
+        "sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('other') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 17604,
+          "sha256": "59b99642b95ea21630e311198ddbfffbfe05aadba0c2f5d884cbdf4efcc90f44",
+          "kind": "snapshot"
+        },
+        {
+          "path": "NOTICE",
+          "size": 121,
+          "sha256": "b4a38059f3351a6d2822e0d4f9c24df2de29ac69cf555830f56a6e5269e569a7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 2484,
+          "sha256": "bb52671921a68d8293342b24f5256e6d372455ee1c7df6c3441ee2532e6f5250",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/duo-logo.svg",
+          "size": 9755,
+          "sha256": "a5233d7b5e458b47c1bcdaf55e881aeca338e0b69ae35958cade8b0c25bcce37",
+          "kind": "snapshot"
+        },
+        {
+          "path": "realization/complete.json",
+          "size": 5985,
+          "sha256": "d3d9ea71b9fb639be0e759bd035e6e6e02700206614a07e711054618071f4276",
+          "kind": "snapshot"
+        },
+        {
+          "path": "realization/config.json",
+          "size": 2901,
+          "sha256": "df9d3b61c2db1cf96190d700e645cad5b91e0bc7f29a31d1af555f33572baa98",
+          "kind": "snapshot"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00001-of-00018.safetensors",
+          "size": 2872360784,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00002-of-00018.safetensors",
+          "size": 2949459056,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00003-of-00018.safetensors",
+          "size": 2718111456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00004-of-00018.safetensors",
+          "size": 2718111488,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00005-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00006-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00007-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00008-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00009-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00010-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00011-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00012-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00013-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00014-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00015-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00016-of-00018.safetensors",
+          "size": 2718111496,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00017-of-00018.safetensors",
+          "size": 2932878904,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model-00018-of-00018.safetensors",
+          "size": 216891408,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "realization/diffusion_pytorch_model.safetensors.index.json",
+          "size": 66997,
+          "sha256": "f4943b298b3dc8e65c642c23a42cd4d76b04331274e8e75b7962ded186873702",
+          "kind": "snapshot"
+        },
+        {
+          "path": "release.json",
+          "size": 179,
+          "sha256": "549bf0fa0df6cefbdfcbb7ceef0bd0d73d5ab2566119d4099544eb8eadba5d6c",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 47025258593,
+      "weight_bytes": 47025151048,
+      "snapshot_dir": "snapshots/inclusionAI/Duo-1.2-distill-quant/7e0effc6adad10343d7ed33f889dac31152b159d/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}
