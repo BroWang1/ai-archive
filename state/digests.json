@@ -83,6 +83,12 @@
       "text": "This week the archive captured 19 open-weight repos, including the full internlm Sage-Decision-1.5 family (0.8B, 2B, 4B, 9B, 27B), deepseek-ai/DeepSeek-V4.1-Flash-1214, inclusionAI's finerich 4B/8B/27B, and several BAAI and tencent models such as Youtu-VL-A4B-Base and Qwen4-35B-A3B-DSpine2-b8. DeepSeek-V4.1-Flash-1214 drew three separate HN front-page threads (1960, 170, and 78 points), and FunAudioLLM/fsmn-vad-GGUF was also captured. No mirrors were added and no alerts were raised.",
       "url": "https://github.com/BroWang1/ai-archive/issues",
       "action": "details"
+    },
+    {
+      "at": "2026-12-29T01:07:36Z",
+      "text": "This week the archive captured 31 open-weight models, including zai-org's GLM-5.4 in base, BF16, and FP8 builds, inclusionAI's Ling-3.3-flash and Uni-Merge Qwen merges, and ten internlm Sage-NCP-Preview-9B checkpoints spanning pretrain steps 060000 through 596047 plus Base-Long, Base-Agentic, Blender, and Midtrain variants. Also captured were tencent's Hy4.1-flash (plus INT4) and DSpine2-b8 builds, and two FunAudioLLM GGUF audio models, fsmn-vad and SenseVoiceSmall. One alert: BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant moved from live to gated.",
+      "url": "https://github.com/BroWang1/ai-archive/issues",
+      "action": "details"
     }
   ]
 }

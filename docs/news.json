@@ -1,5 +1,12 @@
 [
  {
+  "at": "2026-12-29T01:07:36Z",
+  "kind": "digest",
+  "text": "This week the archive captured 31 open-weight models, including zai-org's GLM-5.4 in base, BF16, and FP8 builds, inclusionAI's Ling-3.3-flash and Uni-Merge Qwen merges, and ten internlm Sage-NCP-Preview-9B checkpoints spanning pretrain steps 060000 through 596047 plus Base-Long, Base-Agentic, Blender, and Midtrain variants. Also captured were tencent's Hy4.1-flash (plus INT4) and DSpine2-b8 builds, and two FunAudioLLM GGUF audio models, fsmn-vad and SenseVoiceSmall. One alert: BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant moved from live to gated.",
+  "url": "https://github.com/BroWang1/ai-archive/issues",
+  "action": "details"
+ },
+ {
   "at": "2026-12-28T18:10:57Z",
   "kind": "paper",
   "text": "New paper mentioning DeepSeek: RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
@@ -270,13 +277,6 @@
   "kind": "trending",
   "text": "Trending outside tracked labs: oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF (100,632 downloads)",
   "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
-  "action": "view"
- },
- {
-  "at": "2026-12-28T18:10:49Z",
-  "kind": "trending",
-  "text": "Trending outside tracked labs: KamilPyc/gemma-4-E2B-skyfall-coreai (35,966 downloads)",
-  "url": "https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai",
   "action": "view"
  }
 ]

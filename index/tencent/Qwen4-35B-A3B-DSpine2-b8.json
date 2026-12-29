@@ -104,8 +104,10 @@
         "tag": "apache-2.0",
         "file": "LICENSE.txt",
         "sha256": "7d92d2b83c84818083e60c91b4e19519eca160e5dc1b7d84dcc08dce1d9b53b3",
-        "redistributable": null,
-        "obligations": []
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
       },
       "gate_terms_sha256": null,
       "files": [
