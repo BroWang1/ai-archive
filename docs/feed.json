@@ -6,280 +6,280 @@
  "description": "Captures, mirrors, takedown alerts and radar signals for open-weight AI models",
  "items": [
   {
-   "id": "2026-12-29T01:07:36Z-39999972",
+   "id": "2026-12-29T01:07:36Z-2946052987",
    "title": "This week the archive captured 31 open-weight models, including zai-org's GLM-5.4 in base, BF16, and FP8 builds, inclusionAI's Ling-3.3-flash and Uni-Merge Qwen merges, and ten internlm Sage-NCP-Preview-9B checkpoints spanning pretrain steps 060000 through 596047 plus Base-Long, Base-Agentic, Blender, and Midtrain variants. Also captured were tencent's Hy4.1-flash (plus INT4) and DSpine2-b8 builds, and two FunAudioLLM GGUF audio models, fsmn-vad and SenseVoiceSmall. One alert: BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant moved from live to gated.",
    "date_published": "2026-12-29T01:07:36Z",
    "url": "https://github.com/BroWang1/ai-archive/issues",
    "content_text": "This week the archive captured 31 open-weight models, including zai-org's GLM-5.4 in base, BF16, and FP8 builds, inclusionAI's Ling-3.3-flash and Uni-Merge Qwen merges, and ten internlm Sage-NCP-Preview-9B checkpoints spanning pretrain steps 060000 through 596047 plus Base-Long, Base-Agentic, Blender, and Midtrain variants. Also captured were tencent's Hy4.1-flash (plus INT4) and DSpine2-b8 builds, and two FunAudioLLM GGUF audio models, fsmn-vad and SenseVoiceSmall. One alert: BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant moved from live to gated."
   },
   {
-   "id": "2026-12-28T18:10:57Z-1096739890",
+   "id": "2026-12-28T18:10:57Z-3811496107",
    "title": "New paper mentioning DeepSeek: RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.41368",
    "content_text": "New paper mentioning DeepSeek: RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1557280177",
+   "id": "2026-12-28T18:10:57Z-4032289757",
    "title": "New paper mentioning DeepSeek: Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40812",
    "content_text": "New paper mentioning DeepSeek: Baseline Selection and Scoring Rules Affect Measured Gains in Spatial Crop Evaluation"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1927500185",
+   "id": "2026-12-28T18:10:57Z-2292341644",
    "title": "New paper mentioning DeepSeek: Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40754",
    "content_text": "New paper mentioning DeepSeek: Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices"
   },
   {
-   "id": "2026-12-28T18:10:57Z-795463634",
+   "id": "2026-12-28T18:10:57Z-1155403452",
    "title": "New paper mentioning DeepSeek: Does Sparse Attention Fail the Heads That Copy?",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40731",
    "content_text": "New paper mentioning DeepSeek: Does Sparse Attention Fail the Heads That Copy?"
   },
   {
-   "id": "2026-12-28T18:10:57Z-4182299400",
+   "id": "2026-12-28T18:10:57Z-1341114097",
    "title": "New paper mentioning DeepSeek: Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40693",
    "content_text": "New paper mentioning DeepSeek: Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1100686869",
+   "id": "2026-12-28T18:10:57Z-1209208670",
    "title": "HN front-page (72 pts): Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51079145",
    "content_text": "HN front-page (72 pts): Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10"
   },
   {
-   "id": "2026-12-28T18:10:57Z-311530627",
+   "id": "2026-12-28T18:10:57Z-1427443420",
    "title": "HN front-page (68 pts): Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51063915",
    "content_text": "HN front-page (68 pts): Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27"
   },
   {
-   "id": "2026-12-28T18:10:57Z-709766921",
+   "id": "2026-12-28T18:10:57Z-2670846741",
    "title": "New paper mentioning Qwen: Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40543",
    "content_text": "New paper mentioning Qwen: Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction"
   },
   {
-   "id": "2026-12-28T18:10:57Z-4106543815",
+   "id": "2026-12-28T18:10:57Z-3367495488",
    "title": "New paper mentioning Qwen: From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40515",
    "content_text": "New paper mentioning Qwen: From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?"
   },
   {
-   "id": "2026-12-28T18:10:57Z-2687812328",
+   "id": "2026-12-28T18:10:57Z-2094429550",
    "title": "New paper mentioning Qwen: Measure, Then Decide: Small Vision-Language Models for Reading Charts",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40490",
    "content_text": "New paper mentioning Qwen: Measure, Then Decide: Small Vision-Language Models for Reading Charts"
   },
   {
-   "id": "2026-12-28T18:10:57Z-2758865497",
+   "id": "2026-12-28T18:10:57Z-1861866412",
    "title": "New paper mentioning Qwen: Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40371",
    "content_text": "New paper mentioning Qwen: Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3634036656",
+   "id": "2026-12-28T18:10:57Z-1276528770",
    "title": "New paper mentioning Qwen: Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40074",
    "content_text": "New paper mentioning Qwen: Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait"
   },
   {
-   "id": "2026-12-28T18:10:57Z-4163822763",
+   "id": "2026-12-28T18:10:57Z-2251567983",
    "title": "HN front-page (155 pts): Researchers use RH lean formalization to leap frog Qwens's math abilities",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51080492",
    "content_text": "HN front-page (155 pts): Researchers use RH lean formalization to leap frog Qwens's math abilities"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3678550380",
+   "id": "2026-12-28T18:10:57Z-3421389820",
    "title": "HN front-page (198 pts): Is buffer overflow detection already clean in Qwen3-32B?",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51066798",
    "content_text": "HN front-page (198 pts): Is buffer overflow detection already clean in Qwen3-32B?"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1721855360",
+   "id": "2026-12-28T18:10:57Z-924641508",
    "title": "HN front-page (70 pts): Local daily drivers \u2013 Qwen 4 35B-A3B and Muse Glimmer 1.5",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51042829",
    "content_text": "HN front-page (70 pts): Local daily drivers \u2013 Qwen 4 35B-A3B and Muse Glimmer 1.5"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1110863743",
+   "id": "2026-12-28T18:10:57Z-2596536221",
    "title": "HN front-page (61 pts): Show HN: Kiri \u2013 macOS text editor with SSH, GB files, and live Markdown preview",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51051509",
    "content_text": "HN front-page (61 pts): Show HN: Kiri \u2013 macOS text editor with SSH, GB files, and live Markdown preview"
   },
   {
-   "id": "2026-12-28T18:10:57Z-697473352",
+   "id": "2026-12-28T18:10:57Z-3050198620",
    "title": "New paper mentioning GLM-: A Progressively Compensated Linear Indexer for Sparse Attention",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.41318",
    "content_text": "New paper mentioning GLM-: A Progressively Compensated Linear Indexer for Sparse Attention"
   },
   {
-   "id": "2026-12-28T18:10:57Z-4002433733",
+   "id": "2026-12-28T18:10:57Z-2426311391",
    "title": "New paper mentioning GLM-: How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40874",
    "content_text": "New paper mentioning GLM-: How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents"
   },
   {
-   "id": "2026-12-28T18:10:57Z-851002265",
+   "id": "2026-12-28T18:10:57Z-3624809686",
    "title": "New paper mentioning GLM-: Group Advantage-Invariance Policy Optimization",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40728",
    "content_text": "New paper mentioning GLM-: Group Advantage-Invariance Policy Optimization"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3957579786",
+   "id": "2026-12-28T18:10:57Z-3125330175",
    "title": "New paper mentioning GLM-: Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40458",
    "content_text": "New paper mentioning GLM-: Rivus: Out of HBM? Serving Infinite Remote CPU KV Cache at Local GPU Speed"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1012293404",
+   "id": "2026-12-28T18:10:57Z-156475428",
    "title": "New paper mentioning GLM-: What Makes an LLM Swarm Police Itself?",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.39946",
    "content_text": "New paper mentioning GLM-: What Makes an LLM Swarm Police Itself?"
   },
   {
-   "id": "2026-12-28T18:10:57Z-2574171760",
+   "id": "2026-12-28T18:10:57Z-2161658267",
    "title": "HN front-page (407 pts): I Give Up on Games",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51085372",
    "content_text": "HN front-page (407 pts): I Give Up on Games"
   },
   {
-   "id": "2026-12-28T18:10:57Z-2159999454",
+   "id": "2026-12-28T18:10:57Z-4097773667",
    "title": "HN front-page (151 pts): FM Radio Cartridge for Game Boy",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51081936",
    "content_text": "HN front-page (151 pts): FM Radio Cartridge for Game Boy"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3237629885",
+   "id": "2026-12-28T18:10:57Z-3760700227",
    "title": "HN front-page (182 pts): Dedicated Cryptanalysis Safeguards for Gemini",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51074534",
    "content_text": "HN front-page (182 pts): Dedicated Cryptanalysis Safeguards for Gemini"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3654724666",
+   "id": "2026-12-28T18:10:57Z-394624882",
    "title": "HN front-page (59 pts): Ask HN: What software is made by humans?",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51073954",
    "content_text": "HN front-page (59 pts): Ask HN: What software is made by humans?"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3779003974",
+   "id": "2026-12-28T18:10:57Z-3781963393",
    "title": "HN front-page (239 pts): Meta-review identifies what works and what doesn't, to reduce crime and violence",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51070087",
    "content_text": "HN front-page (239 pts): Meta-review identifies what works and what doesn't, to reduce crime and violence"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1501074470",
+   "id": "2026-12-28T18:10:57Z-3403374822",
    "title": "New paper mentioning MiniMax: Depth Separation and Sharp Approximation Bounds under Product Distributions",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.41251",
    "content_text": "New paper mentioning MiniMax: Depth Separation and Sharp Approximation Bounds under Product Distributions"
   },
   {
-   "id": "2026-12-28T18:10:57Z-1456997743",
+   "id": "2026-12-28T18:10:57Z-945094912",
    "title": "New paper mentioning MiniMax: Pseudo-minimax and pseudo-finitely generated abelian groups",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.41135",
    "content_text": "New paper mentioning MiniMax: Pseudo-minimax and pseudo-finitely generated abelian groups"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3853356382",
+   "id": "2026-12-28T18:10:57Z-4241535606",
    "title": "New paper mentioning MiniMax: Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.41014",
    "content_text": "New paper mentioning MiniMax: Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents"
   },
   {
-   "id": "2026-12-28T18:10:57Z-2917130010",
+   "id": "2026-12-28T18:10:57Z-2000744671",
    "title": "New paper mentioning MiniMax: MoRA-World: A World Robots Can Practice In",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40964",
    "content_text": "New paper mentioning MiniMax: MoRA-World: A World Robots Can Practice In"
   },
   {
-   "id": "2026-12-28T18:10:57Z-470352078",
+   "id": "2026-12-28T18:10:57Z-3856664875",
    "title": "New paper mentioning MiniMax: Efficient Randomized Sampling for Linear Bandits with Optimal Minimax Regret",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "http://arxiv.org/abs/2612.40460",
    "content_text": "New paper mentioning MiniMax: Efficient Randomized Sampling for Linear Bandits with Optimal Minimax Regret"
   },
   {
-   "id": "2026-12-28T18:10:57Z-3570680115",
+   "id": "2026-12-28T18:10:57Z-2442737914",
    "title": "HN front-page (197 pts): Hy4.1 Flash",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51053113",
    "content_text": "HN front-page (197 pts): Hy4.1 Flash"
   },
   {
-   "id": "2026-12-28T18:10:57Z-101602965",
+   "id": "2026-12-28T18:10:57Z-1324549063",
    "title": "HN front-page (79 pts): Ask HN: Why do computers/tablets/etc \"freeze up\" as they get older?",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=38995719",
    "content_text": "HN front-page (79 pts): Ask HN: Why do computers/tablets/etc \"freeze up\" as they get older?"
   },
   {
-   "id": "2026-12-28T18:10:57Z-316841613",
+   "id": "2026-12-28T18:10:57Z-1452665547",
    "title": "HN front-page (78 pts): Meta Has Created a Circular Dead Internet of AI Advertising Hell",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51040212",
    "content_text": "HN front-page (78 pts): Meta Has Created a Circular Dead Internet of AI Advertising Hell"
   },
   {
-   "id": "2026-12-28T18:10:57Z-2728154242",
+   "id": "2026-12-28T18:10:57Z-2947472895",
    "title": "HN front-page (77 pts): Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
    "date_published": "2026-12-28T18:10:57Z",
    "url": "https://news.ycombinator.com/item?id=51006898",
    "content_text": "HN front-page (77 pts): Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control"
   },
   {
-   "id": "2026-12-28T18:10:49Z-4281788316",
+   "id": "2026-12-28T18:10:49Z-3969152047",
    "title": "Trending outside tracked labs: FermionResearch/Neutrino-2 (14,797 downloads)",
    "date_published": "2026-12-28T18:10:49Z",
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
    "content_text": "Trending outside tracked labs: FermionResearch/Neutrino-2 (14,797 downloads)"
   },
   {
-   "id": "2026-12-28T18:10:49Z-1286482684",
+   "id": "2026-12-28T18:10:49Z-1497003953",
    "title": "Trending outside tracked labs: ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF (727,970 downloads)",
    "date_published": "2026-12-28T18:10:49Z",
    "url": "https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
    "content_text": "Trending outside tracked labs: ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF (727,970 downloads)"
   },
   {
-   "id": "2026-12-28T18:10:49Z-4060669671",
+   "id": "2026-12-28T18:10:49Z-1028731262",
    "title": "Trending outside tracked labs: Sauers/daughter-eim1 (3,500 downloads)",
    "date_published": "2026-12-28T18:10:49Z",
    "url": "https://huggingface.co/Sauers/daughter-eim1",
    "content_text": "Trending outside tracked labs: Sauers/daughter-eim1 (3,500 downloads)"
   },
   {
-   "id": "2026-12-28T18:10:49Z-3149145032",
+   "id": "2026-12-28T18:10:49Z-1312988446",
    "title": "Trending outside tracked labs: oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF (100,632 downloads)",
    "date_published": "2026-12-28T18:10:49Z",
    "url": "https://huggingface.co/oracomputing/Muse-Glimmer-1.5-30B-Ora-GGUF",
