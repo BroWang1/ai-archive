@@ -1,0 +1,13 @@
+.DS_Store
+/local_assets/
+*.pyc
+__pycache__/
+**/__pycache__/
+*.pyc
+
+examples/
+*.wav
+demo_tts_poem_outputs*
+
+tts_eval/
+demo_tts_poem*

@@ -148,7 +148,8 @@
       "MoonshotAI/Kimi-Audio",
       "MoonshotAI/Kimina-Prover-Preview",
       "MoonshotAI/TCSExam",
-      "MoonshotAI/kha"
+      "MoonshotAI/kha",
+      "MoonshotAI/MoonEP-PPU"
     ],
     "Tencent-Hunyuan": [
       "Tencent-Hunyuan/Simple-Attention-Sparsification",
@@ -340,7 +341,8 @@
       "OpenBMB/JustGoal",
       "OpenBMB/MiniCPM-OCR",
       "OpenBMB/ForgeKernel",
-      "OpenBMB/CPM-o-Desktop"
+      "OpenBMB/CPM-o-Desktop",
+      "OpenBMB/Omni-StreamingEval"
     ],
     "stepfun-ai": [
       "stepfun-ai/Step-Realtime-CLI",
@@ -1304,8 +1306,18 @@
       "id": "OpenBMB/CPM-o-Desktop",
       "at": "2026-12-24T15:07:32Z",
       "desc": "CPM-o Desktop: an open-source full-duplex omni agent harness for MiniCPM-o 5.5 and other omni models."
+    },
+    {
+      "id": "MoonshotAI/MoonEP-PPU",
+      "at": "2026-12-31T15:46:35Z",
+      "desc": ""
+    },
+    {
+      "id": "OpenBMB/Omni-StreamingEval",
+      "at": "2026-12-31T15:46:35Z",
+      "desc": ""
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-28T18:10:49Z"
+  "last_run": "2026-12-31T15:46:35Z"
 }

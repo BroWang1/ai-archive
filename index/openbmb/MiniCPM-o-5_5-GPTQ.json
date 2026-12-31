@@ -1,0 +1,630 @@
+{
+  "repo_id": "openbmb/MiniCPM-o-5_5-GPTQ",
+  "canonical_org": "openbmb",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "464196aaa4baf49d33b5dd538f2595522d0123b6",
+      "captured_at": "2026-12-31T15:45:53Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/openbmb/MiniCPM-o-5_5-GPTQ?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"edee-+RMEVhtEqcIu4oIS+ReNwh5oPl0\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "token2wav/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 4187,
+          "sha256": "d9cd2fc360856eee44f2b854e8c88de5fa273acd90a1094992d67d3ccda0fd3f",
+          "kind": "snapshot"
+        },
+        {
+          "path": ".gitignore",
+          "size": 131,
+          "sha256": "f95bea912333341408004f8d60cfe74a8bb2cd646e24a0fab9996ce67d6cfab2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 40101,
+          "sha256": "44a2d12869b31f2de74305f44eed0e186dc5bdabfa5b0ce451ddae901fe79919",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README_zh.md",
+          "size": 39819,
+          "sha256": "f46c853587d80953b8c834b6b4c419917569bee0325525a59920244fd61444e6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/HT_ref_audio.wav",
+          "size": 192590,
+          "sha256": "cb8f06ba5080cdf548969138881fb8ad8b04e2516108f4e08ba0363b68b613ea",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/Skiing.mp4",
+          "size": 8534409,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/Trump_WEF_2018_10s.mp3",
+          "size": 161053,
+          "sha256": "4fb796c2bb95538eab22d9b68a31add560305b6d5ccbf150c3f96e7671b6db64",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/assistant_ref.mp4",
+          "size": 65478,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/audio_cases/assistant_response.mp4",
+          "size": 269504,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/audio_cases/elon_musk__000_assistant_audio.wav",
+          "size": 1762604,
+          "sha256": "ff6dced2e686b743f39eee36aef1410913c8d31459bb564dbbf8f81ef8a2da88",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/elon_musk__system_ref_audio.wav",
+          "size": 539032,
+          "sha256": "2c4109b2d685e1923ed66433eb08c92047a1f67510629a27edf49af4e5c606dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/elon_musk_ref.mp4",
+          "size": 165179,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/audio_cases/elon_musk_response.mp4",
+          "size": 388534,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/audio_cases/hermione__000_assistant_audio.wav",
+          "size": 1534124,
+          "sha256": "cfd18a2ee9e27fdcd65e2d9bf0fe0b3c9ebc28cda6c43279c12e077889c2b88d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/hermione__system_ref_audio.wav",
+          "size": 197322,
+          "sha256": "46bd82796ce5ebc15b29bc21c1de38284cfa972b2f27cca1f17086516a757dee",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/minicpm_assistant__000_assistant_audio.wav",
+          "size": 1246124,
+          "sha256": "fe3b793a6436682d1e684e0f4c158718208ed38926880e01ee84f5aa61c78331",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/minicpm_assistant__system_ref_audio.wav",
+          "size": 192556,
+          "sha256": "ad576b50fd2f53ad4bb317b97ed33bc7027071e7e0811a2a2110d995614f1f42",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/paimon__000_assistant_audio.wav",
+          "size": 697004,
+          "sha256": "9ddd9d8358950a8dab385b8031cb8371a832460f3db4d91e399373705158f346",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/paimon__system_ref_audio.wav",
+          "size": 479304,
+          "sha256": "b9625e7115ff1f47cf842fecbb31db82057ff1863c080870539c31107aa93b9d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/audio_cases/readme.txt",
+          "size": 57,
+          "sha256": "90adb232ace6df4ce062e7d586961ede04f59721a33bed713d69882eae1c192b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/bajie.wav",
+          "size": 636512,
+          "sha256": "16aa8ca3da7dad53680bac68cfde569e11e2f9ef5387b3ae60d68626e94db9d7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/fossil.png",
+          "size": 465898,
+          "sha256": "b8b3f1668da6e2b503ecea5a6fd40c1a2a666b4bd07b903ba0728fd2fc9f74fb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/haimianbaobao.wav",
+          "size": 343120,
+          "sha256": "27405cf5977f04d3f248693f9b978654fad4f02f931d9746006bffb0ed7b66e1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/highway.png",
+          "size": 840874,
+          "sha256": "87c32da6ee77730423ec5fc29d7110878ab18a35791eb11a803088976c3b1f76",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/nezha.wav",
+          "size": 457802,
+          "sha256": "fe5d8932013ff30a9d8114a6d62e5342999d8c2ddf8509ecfeb1ead71cacf432",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/omni_duplex1.mp4",
+          "size": 7295040,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/omni_duplex2.mp4",
+          "size": 29285216,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/sunwukong.wav",
+          "size": 644650,
+          "sha256": "3bdb6c175bd3b2bb02fe7a8cf0ced847d41ab552b2e318bc3c26ee477255eff7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/system_ref_audio.wav",
+          "size": 539032,
+          "sha256": "2c4109b2d685e1923ed66433eb08c92047a1f67510629a27edf49af4e5c606dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/system_ref_audio_2.wav",
+          "size": 341192,
+          "sha256": "4a65d17099239711601cb17e28b7aa7b6149acd153b92fd0366c23902bd4f687",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav/campplus.onnx",
+          "size": 28303423,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav/flow.pt",
+          "size": 623466603,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav/flow.yaml",
+          "size": 1099,
+          "sha256": "723295d37bf11f5f1b896ca4f2f4c81ebc2fbb3e51b753c2507ef8461c751486",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav/hift.pt",
+          "size": 83390254,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav/speech_tokenizer_v2_25hz.onnx",
+          "size": 496082973,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/SHA256SUMS",
+          "size": 561,
+          "sha256": "3034313ff919521f7422764d21f611cd7f76cb9055fe790b9671d4987f1e1e6d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/campplus.onnx",
+          "size": 28303423,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/config.yaml",
+          "size": 2208,
+          "sha256": "ace4a1aedb96f68ce8d76efdf848cf67ab4d478978c3abbb73877671860be726",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/flow.pt",
+          "size": 623466603,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/flow.yaml",
+          "size": 1099,
+          "sha256": "723295d37bf11f5f1b896ca4f2f4c81ebc2fbb3e51b753c2507ef8461c751486",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/hift.pt",
+          "size": 83224239,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/hift_original.pt",
+          "size": 83390254,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/speech_tokenizer_v2_25hz.onnx",
+          "size": 496082973,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "cap_duplex.py",
+          "size": 46809,
+          "sha256": "10275f53319fa51cef799e71a12a0f115ebd1b0e8335c2b9c462b67a7e31e978",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cap_fc_duplex.py",
+          "size": 78467,
+          "sha256": "8caa4073bf49d6602b6693580d33ec7298c614150b6b6ee1fb104dc0bddfe1cd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cap_simplex.py",
+          "size": 56023,
+          "sha256": "f5c761bbe1112d4cba971a5f8e1321229520db9f4182d72dd7e8b4e1ff043144",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7643,
+          "sha256": "c5bb3ab9196915df1287b8bd89b41d1391775981aa15a88a91dfa54f0a5a68fd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 48274,
+          "sha256": "2c0f32056922e655a5af5922178a9ade73e39f4cbad7b06e9e4099ee17013caf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_minicpmo.py",
+          "size": 14057,
+          "sha256": "c9b3ec9e4fadb1f897637ccba7a4c46a77b0fe82dd6ab3ee71a5305c984ccd48",
+          "kind": "snapshot"
+        },
+        {
+          "path": "fc_protocol.py",
+          "size": 65914,
+          "sha256": "be9ac3ebfd37fcec5c5980cbddd9d6d44fb53a2ef57a75cd8df845e3349b22e2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 240,
+          "sha256": "cefe10a1d31569f347cb0c966be0b333208f40755b3d26c8094fdd596fcf3224",
+          "kind": "snapshot"
+        },
+        {
+          "path": "mlp_merger.py",
+          "size": 3109,
+          "sha256": "69e51705adc5e7b4d1850eb39056cbfce67b0258ab749dcaafe662d56ea0c532",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00005.safetensors",
+          "size": 4999654688,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00005.safetensors",
+          "size": 4999833008,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00005.safetensors",
+          "size": 4999830920,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00005.safetensors",
+          "size": 4999997592,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00005.safetensors",
+          "size": 4107603860,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 9446354,
+          "sha256": "1c7f33a40c490e5c5b79fc6ae2e40635ba0801afcf694ce13ae931dda6d7de4c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_minicpmo.py",
+          "size": 103980,
+          "sha256": "92bbac92f9006716df6522a5ae60c8ccbd5272c6b8791d1e3d101382e671d9dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_navit_siglip.py",
+          "size": 42559,
+          "sha256": "1a40a58cb7dfa93f723685f860d1cf3caf3a0ecf52b7904db0c4007aacd1536f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_navit_siglip_fast.py",
+          "size": 47899,
+          "sha256": "8d44fbec7d3f25355b5322abc7a7e380d77d4b7403818624b4fd02f51322bf17",
+          "kind": "snapshot"
+        },
+        {
+          "path": "mrope_canvas.py",
+          "size": 35934,
+          "sha256": "61378e4a8b94916e650e29901f8804d1566ab4701412d4ade0fcb3745d0d2de2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 871,
+          "sha256": "16f238d40d8b5abbe2f4773210c807e552e65bb7b3b5740c8cd07b29f474a6d5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing_minicpmo.py",
+          "size": 73795,
+          "sha256": "9ad79120489cfd1f9569f8d1654f1b5209d06a9aa876bf8089343503c2a748b4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processor_config.json",
+          "size": 2565,
+          "sha256": "f3d57dc0de60dc127515a5577f340d3637dfec8a2a49a9a6ca4f128ddb227fde",
+          "kind": "snapshot"
+        },
+        {
+          "path": "recipe.yaml",
+          "size": 846,
+          "sha256": "c88ba6c5cebbec8eb869dbe273d101a48dc6da602974be578d2817d875dae8d8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 9676,
+          "sha256": "fb29700e0b976058974cf522b0730b91760ef6f1ef0e35aa477a9dd03ace980f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/LICENSE",
+          "size": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/README.md",
+          "size": 9838,
+          "sha256": "683a035db7b4c9960b1d657a38f11ab74154d5b63b061d0dc36726a6b3ad3d26",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/__init__.py",
+          "size": 150,
+          "sha256": "8cce97a3c36f81f709b242a2ada50d345560b21ccbffb0ff7c65a6c43c4b5b6c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/bounded_vocoder.py",
+          "size": 10460,
+          "sha256": "b28df93c87d81091a2a0b599d1e587d191c096e58a878c3d915b277b75053244",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/cv3_activation.py",
+          "size": 3089,
+          "sha256": "a4a96caea9f7b05111286de5ea760bdfdf9c4e53448f53420857dc04a50440c2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/cv3_common.py",
+          "size": 9323,
+          "sha256": "69aab9fe9cc80173f72a608e1b632611174f8c8e5032e4d9ce24fef18c8574bd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/cv3_convolution.py",
+          "size": 9772,
+          "sha256": "bc248837af9458d7fdfa620a072d5f9e5a2851c420e1275fdda34c294e3a75c7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/cv3_f0_predictor.py",
+          "size": 3740,
+          "sha256": "2f61fafbd562104be604883e4f12506401d1740febb4d90b6d36d0b47194995e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/cv3_generator.py",
+          "size": 30431,
+          "sha256": "817bbf4954353adc0848e73cd0e0fe6123e2b1caa522a3e7667d165851b98786",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/original_hift.py",
+          "size": 9953,
+          "sha256": "8230deb0308dde1ed0bba65ad50190abdad2b8636a9dad1e33f028f94eeb7e81",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/original_hift_layers.py",
+          "size": 16353,
+          "sha256": "8c46fc66e3d967a436371e42281ae60a401e4cb47e1e5c3b935ab1b94278903d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_attention.py",
+          "size": 14314,
+          "sha256": "632df19aa7e712313d0f1b06789ecd28a87960bbbb9ec2d22dc0a09a2794a3dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_audio.py",
+          "size": 2162,
+          "sha256": "69fc55008915fd0962233030c8e5b54328328d9c415178cbc33e2b4826c1b3e7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_class_utils.py",
+          "size": 1290,
+          "sha256": "bbe9cd3001e98ccb87c7e6c0144590e1b7a6dd1cc72220adf2523be95d7cf8a0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_common.py",
+          "size": 3334,
+          "sha256": "588b807789f4706c309353720f4a1e535a0afb972c5bbea45cbfb1cf582b6882",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_dit.py",
+          "size": 22418,
+          "sha256": "790c55d898d92c8d874961e5b47b5f9d4dd5c067ec20ca5ea66833b32ce2b15d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_embedding.py",
+          "size": 4766,
+          "sha256": "db10d92b23343f6e981b66417afafe1b7664c95ba46442a37ad868d32a1b4a8e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_encoder_layer.py",
+          "size": 6838,
+          "sha256": "de5453aaede6eca849261a9ce81e0ce4eaa0bda933de3ba7997d934d8b555c41",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_flow.py",
+          "size": 8095,
+          "sha256": "ef8e1237ab4e6e450719f1c58e8f21653bb1c2c1475bbe7a9c281b72f5f924b0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_flow_matching.py",
+          "size": 8332,
+          "sha256": "f03da8fe91d592dbce66a2a55f1c5674156ea75ef80b24fabc5b48ce310dce60",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_mask.py",
+          "size": 1703,
+          "sha256": "0a40981b9a460472c7f8576de5f11e42a9dcdf2b57158039837761b03e51b696",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_positionwise_feed_forward.py",
+          "size": 1887,
+          "sha256": "af8f55d5d143c5b9c6a1c0ea08ef81f0e5e16f7678a32921443e43981320840a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_subsampling.py",
+          "size": 2529,
+          "sha256": "b858da9ca75ff39e62025ab7b2fe188696ce428227448d90ef10032c87c816a7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/t2w_upsample_encoder.py",
+          "size": 18748,
+          "sha256": "e672dc3c6f159dcdb40e4854067db09ec2da385f639370a70308e2fbe7386508",
+          "kind": "snapshot"
+        },
+        {
+          "path": "token2wav/token2wav_causal_vocoder.py",
+          "size": 14435,
+          "sha256": "ff3d2173ad0c69bff4e3dda361e1008a6449b46ae5af29d2f62408f0a2aed40e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenization_minicpmo_fast.py",
+          "size": 3249,
+          "sha256": "c9c71d0d7ef0c113829e2d810619c9e0a69cffe04c732c4d80599b40a33bc7bf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 20006639,
+          "sha256": "5258fbbb4ba0f29e68974251e7fcbcf36d39c07cc6ccca063b7b6243ea93a14e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 2517,
+          "sha256": "837f3eb527b5144a75712c0ed5d90071c04899b80d45ded3a7c4cad6669f6055",
+          "kind": "snapshot"
+        },
+        {
+          "path": "utils.py",
+          "size": 111733,
+          "sha256": "36ce1c957647777fc23cb4cdf5a0bbb90a9f541a8c9b9f1051a0b615a8a3a4c4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "vit_insert_merger.py",
+          "size": 8867,
+          "sha256": "96cce4751a69ddca1fc3967b3cfc26f3f40c4b504c365a6b6266ef8b33a914ed",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 26740437565,
+      "weight_bytes": 26652630813,
+      "snapshot_dir": "snapshots/openbmb/MiniCPM-o-5_5-GPTQ/464196aaa4baf49d33b5dd538f2595522d0123b6/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

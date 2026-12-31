@@ -1,0 +1,9 @@
+{
+  "model_name": "LLaDA3.0-Live",
+  "description": "Full-duplex speech model. Load Thinker and Talker from their respective subdirectories.",
+  "component_paths": {
+    "thinker": "thinker/",
+    "talker": "talker/",
+    "router": "router/"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "processor_class": "LLaDA3LiveProcessor",
+  "auto_map": {
+    "AutoProcessor": "processing_llada_live.LLaDA3LiveProcessor"
+  },
+  "n_window": 50,
+  "audio_token_id": 157168
+}

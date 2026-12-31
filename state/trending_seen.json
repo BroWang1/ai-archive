@@ -416,9 +416,14 @@
     "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF",
     "sensenova/SenseNova-Decision-4B",
     "OliviaRossi/Minimax-H3-SingularityV3-x-10ErosMax-Ref2VA",
-    "kyutai/pocket-tts"
+    "kyutai/pocket-tts",
+    "sand-ai/MAGI-2",
+    "subash/H3-Vanish-Anything",
+    "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
+    "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+    "EverWorld/EverWorld-Omni-1.0-ComfyUI"
   ],
-  "last_run": "2026-12-28T18:10:49Z",
+  "last_run": "2026-12-31T15:46:35Z",
   "log": [
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -2314,6 +2319,31 @@
       "id": "kyutai/pocket-tts",
       "at": "2026-12-28T18:10:49Z",
       "downloads": 1426
+    },
+    {
+      "id": "sand-ai/MAGI-2",
+      "at": "2026-12-31T15:46:35Z",
+      "downloads": 1113
+    },
+    {
+      "id": "subash/H3-Vanish-Anything",
+      "at": "2026-12-31T15:46:35Z",
+      "downloads": 3596
+    },
+    {
+      "id": "ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF",
+      "at": "2026-12-31T15:46:35Z",
+      "downloads": 431492
+    },
+    {
+      "id": "Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF",
+      "at": "2026-12-31T15:46:35Z",
+      "downloads": 253743
+    },
+    {
+      "id": "EverWorld/EverWorld-Omni-1.0-ComfyUI",
+      "at": "2026-12-31T15:46:35Z",
+      "downloads": 145047
     }
   ]
 }

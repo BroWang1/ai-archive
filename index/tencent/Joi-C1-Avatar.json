@@ -1,0 +1,156 @@
+{
+  "repo_id": "tencent/Joi-C1-Avatar",
+  "canonical_org": "tencent",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "93d166b1be2cd90b73fcf139abe3c671f55fad52",
+      "captured_at": "2026-12-31T15:44:20Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/tencent/Joi-C1-Avatar?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"e89-2g2ErNe/wA9aE7H8bbW7SQ0JolM\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "other",
+        "file": "weights/recavsr_720p/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('other') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1627,
+          "sha256": "d4009376a257dfb28fa091ef514ab86949f13038c202d1857c7e0336648abb58",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 46125,
+          "sha256": "163488e0b799f8a297270747967eb3f3531b9b9c80af63d11cb8f6cfe4d84932",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE-Model.txt",
+          "size": 46125,
+          "sha256": "163488e0b799f8a297270747967eb3f3531b9b9c80af63d11cb8f6cfe4d84932",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE_Code.txt",
+          "size": 11895,
+          "sha256": "8292142572800e4f1e49cadf9b1a54bdac0585e87bc51918dd939c5d2a2171be",
+          "kind": "snapshot"
+        },
+        {
+          "path": "NOTICE",
+          "size": 878,
+          "sha256": "0138a232e60033462d67d801c55a699fcf2857db7d92e1ad40b6fba5306a9fd1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 9532,
+          "sha256": "5a627c88d5f1cb4925e34fed959271ee4c72434006acb72ac8538ee197d6c784",
+          "kind": "snapshot"
+        },
+        {
+          "path": "joi-avatar.webp",
+          "size": 282488,
+          "sha256": "b98df6549e4e7cd79e2e7ac992f72396afffc3ea157142a601c577aece4c9d61",
+          "kind": "snapshot"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1074,
+          "sha256": "288b2ee3ab9a8b55d32edb10f64c9c2653a9bddc77d658c0e76496af4aae55b4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "wechat_group_qr.jpg",
+          "size": 247235,
+          "sha256": "138473907d91225b3f241d736ecf1837073345a0feadc8d0976ac68b436f2178",
+          "kind": "snapshot"
+        },
+        {
+          "path": "weights/recavsr_720p/LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "kind": "snapshot"
+        },
+        {
+          "path": "weights/recavsr_720p/flashdecoder.safetensors",
+          "size": 228723776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "weights/recavsr_720p/flashdecoder_config.json",
+          "size": 88,
+          "sha256": "d89abe4c6b223d9a71fb975ac0037ef0bd792515f666a17446d8b92f9f42068c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "weights/recavsr_720p/model_config.json",
+          "size": 1145,
+          "sha256": "0b4bd69d5b05304861559cdcd079a3b0e6f72c295ab88d16293d612900d9c9bf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "weights/recavsr_720p/prompt.safetensors",
+          "size": 4194392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "weights/recavsr_720p/transformer.safetensors",
+          "size": 10603673624,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "weights/recavsr_720p/vae_config.json",
+          "size": 1599,
+          "sha256": "c50287da17bf094fbd67c328970725c43913ec7467affc055621cf235de48ee2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "weights/taeh3.safetensors",
+          "size": 22709752,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "weights/turbo/avatar.pt",
+          "size": 10446482325,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 21306445038,
+      "weight_bytes": 21305783869,
+      "snapshot_dir": "snapshots/tencent/Joi-C1-Avatar/93d166b1be2cd90b73fcf139abe3c671f55fad52/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -1,0 +1,11 @@
+{
+  "groova_special_tokens": {
+    "lyrics_start_token": 151665,
+    "lyrics_end_token": 151666,
+    "audio_start_token": 151667,
+    "style_start_token": 151680,
+    "style_end_token": 151681,
+    "abc_start_token": 151682,
+    "abc_end_token": 151683
+  }
+}

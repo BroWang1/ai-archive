@@ -1,0 +1,366 @@
+{
+  "repo_id": "inclusionAI/LLaDA3.0-Air-Preview",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "153b6250295304060e8cd0087d092165ed7e0101",
+      "captured_at": "2026-12-31T15:44:55Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Air-Preview?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"6f0c-m6IgGfunaBzBWVvHcf6TkM71oiI\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "mit",
+        "file": "LICENSE-APACHE-2.0",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "mit with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 282,
+          "sha256": "f40605250f620fa4b367b0220af99fd67aa4eb0e215c6289724b029894912e91",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1083,
+          "sha256": "f79fdceba9f9d1a3f90f1b14138fa328291be136ad1f72c5725cf5a1ba4efc4f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE-APACHE-2.0",
+          "size": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 1084,
+          "sha256": "264cb1625f145bb0fa867ed68882125d744899070b445ecc25e06bb690366844",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 11700,
+          "sha256": "ddf19c77f9792aa87213d28ed391a2ba2f859312b29eb69879601ff2060baf6f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/ant-group-white.png",
+          "size": 6079,
+          "sha256": "5a9ee0e0ec6e74fe04a87940f7d683ca6c559f8062e57c4e090d6a3690600068",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/ant-group.png",
+          "size": 9755,
+          "sha256": "66b1aa1294f1f7255e021a0898f87db5bedc0fbd480a7ef9fec851d4c4b21785",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/architecture.png",
+          "size": 1967276,
+          "sha256": "d9e53d5a0ce53df2abab095ecd2c0adc1c5d1246ee6fa4717a31f79a94ca617c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/benchmarks.png",
+          "size": 833983,
+          "sha256": "ccbb9d600b6c4cfa20cfbf66eb96143dd3092ab6943dc178d3fb1a5ef00caa62",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/cover-wide.png",
+          "size": 2114365,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/downlink.png",
+          "size": 285131,
+          "sha256": "0372bc5be563775d173243ae565a0657716d211ec9a62bb7a22c21cb6595e37d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/inclusion-ai.png",
+          "size": 27656,
+          "sha256": "e3167adaac6efafc1f45a8d37049fe059a639763e44348a28822b5f734d8fe88",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/llada-logo-black.svg",
+          "size": 3782,
+          "sha256": "850f0da320e79c456595fd11fc06ed8409e45e941bb844a457b531688be65de7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/llada-logo-white.svg",
+          "size": 3362,
+          "sha256": "96acfaf9874a64538899fc5aef5159d4435626e11a5fc863993332a750adf65d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/teams.png",
+          "size": 30884,
+          "sha256": "20edf251b8530cdac33359eba0860daf1c424b90711e019dc2eb93757c8c1122",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 8585,
+          "sha256": "b69a3b5238e1cad6cc4161f15f408f870f7bb52fe9988f62132f0124d99301ab",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 4636,
+          "sha256": "ac9bb73f002b455a1abab210c98b56384d9674f4f4354d5ae8b84a8a141f5eb5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_llada3_moe_vl.py",
+          "size": 8917,
+          "sha256": "a7e9ca0bf617222d72aae62d35b936f4f495a2146f33a2d951723963cbbe3bc6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 178,
+          "sha256": "cb4256a3513dc362a0c36a454fe20f716873cf462adcd5ac394f43aec165c395",
+          "kind": "snapshot"
+        },
+        {
+          "path": "image_processing_llada3_moe_vl.py",
+          "size": 33226,
+          "sha256": "880abaf9d98b218057f1bb7c08bbd10ee9bd981b668155487d7758d3d247f139",
+          "kind": "snapshot"
+        },
+        {
+          "path": "llada3_moe_vl_utils.py",
+          "size": 19215,
+          "sha256": "e59f8ef80330c9a6cb934108b1dd67103715ae30e6cd982a5ece96c0f965f610",
+          "kind": "snapshot"
+        },
+        {
+          "path": "llada3_moe_vl_utils_video.py",
+          "size": 27155,
+          "sha256": "73461acfa49de8bb48e1c569e3bd9b46b072e3e37c8ea1d7aac47094daa16228",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00024.safetensors",
+          "size": 10734737236,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00024.safetensors",
+          "size": 10734187864,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00024.safetensors",
+          "size": 10733905456,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00024.safetensors",
+          "size": 10737172520,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00024.safetensors",
+          "size": 10737172912,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00024.safetensors",
+          "size": 10734855688,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00024.safetensors",
+          "size": 10737175352,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00024.safetensors",
+          "size": 10737175232,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00024.safetensors",
+          "size": 10733908000,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00024.safetensors",
+          "size": 10734190688,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00024.safetensors",
+          "size": 10737175296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00024.safetensors",
+          "size": 10737175224,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00024.safetensors",
+          "size": 10733908000,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00024.safetensors",
+          "size": 10734190720,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00024.safetensors",
+          "size": 10737175264,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00016-of-00024.safetensors",
+          "size": 10733908000,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00017-of-00024.safetensors",
+          "size": 10737175192,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00018-of-00024.safetensors",
+          "size": 10734190728,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00019-of-00024.safetensors",
+          "size": 10737175224,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00020-of-00024.safetensors",
+          "size": 10733908000,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00021-of-00024.safetensors",
+          "size": 10737175192,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00022-of-00024.safetensors",
+          "size": 10734190728,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00023-of-00024.safetensors",
+          "size": 10733908000,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00024-of-00024.safetensors",
+          "size": 2857467336,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 5690225,
+          "sha256": "52fcf7dd79693af69c83bd9d6ea13d92c6aac26653731fce9f65148f2cecefba",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_llada3_moe_vl.py",
+          "size": 127009,
+          "sha256": "212cd37560cd4d931f9472e3eb57f1b951b703f76d76223aa4cd463b0ca34a7c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 706,
+          "sha256": "3091b48a849ec3966b5581fb15542949e9e87175b3fa083e0df1a27dbf313254",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing_llada3_moe_vl.py",
+          "size": 29477,
+          "sha256": "893bc49d590b51ca11401c37cdd7068d497f2a3ef55e3e1b6decf241188a7db9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 456,
+          "sha256": "2c91e1d7a5d6bed30d67a5beb0300f329e527290f75e26ac7a4141ef93b08d36",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 7668416,
+          "sha256": "e4089d45b9ad65634649f4d15733bd7c50cff78b8e2b42dbc150f2d60bebe050",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 9542,
+          "sha256": "a66a13e35cf3c3a20de7ba95bb53167a0db2d60864815c254eb3c9c3a3a60c48",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 249792139374,
+      "weight_bytes": 249773203852,
+      "snapshot_dir": "snapshots/inclusionAI/LLaDA3.0-Air-Preview/153b6250295304060e8cd0087d092165ed7e0101/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

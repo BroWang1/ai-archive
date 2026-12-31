@@ -1,0 +1,29 @@
+method: INT4
+scheme: W4A16
+format: pack-quantized
+group_size: 128
+num_bits: 4
+symmetric: true
+targets:
+- Linear
+quantized_scope: 'routed MoE experts only (30,720 linears: gate_proj/up_proj/down_proj)'
+ignore:
+- re:^llm\.lm_head.*
+- re:^llm\.model\.embed_tokens.*
+- re:^vpm\..*
+- re:^vit_merger\..*
+- re:^resampler\..*
+- re:^apm\..*
+- re:^audio_projection_layer\..*
+- re:^audio_avg_pooler\..*
+- re:^tts\..*
+- re:^llm\.model\.layers\.\d+\.self_attn\..*
+- re:^llm\.model\.layers\.\d+\.linear_attn\..*
+- re:^llm\.model\.layers\.\d+\.mlp\.gate$
+- re:^llm\.model\.layers\.\d+\.mlp\.shared_expert.*
+calibration:
+  dataset: null
+  note: data-free round-to-nearest (RTN) W4A16
+rtn:
+  type: weight_only_rtn
+  scheme: W4A16

@@ -1,0 +1,168 @@
+{
+  "repo_id": "openbmb/MiniCPM-o-5_5-gguf",
+  "canonical_org": "openbmb",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "002d2dcc2976b2a8619b6ee9d8fd6e9898a9557b",
+      "captured_at": "2026-12-31T15:46:13Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/openbmb/MiniCPM-o-5_5-gguf?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"35ea-gga8DYFz0BCzpmAeZTRIoAJzdHA\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1562,
+          "sha256": "e08cf896faa882fdfbf869edf3ac5e9cfaa850c0ff3b79cf4a29e394bbe2572a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LCO-MiniCPM-o-5_5-Q4_K_M.gguf",
+          "size": 21166751744,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LCO-MiniCPM-o-5_5-Q8_0.gguf",
+          "size": 36902903808,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LCO-MiniCPM-o-5_5-mix_q3gud_im.gguf",
+          "size": 15504441344,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "MiniCPM-o-5_5-BF16-00001-of-00002.gguf",
+          "size": 44666209792,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "MiniCPM-o-5_5-BF16-00002-of-00002.gguf",
+          "size": 24709178464,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "MiniCPM-o-5_5-Q4_K_M.gguf",
+          "size": 21166323776,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "MiniCPM-o-5_5-Q8_0.gguf",
+          "size": 36902474176,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "MiniCPM-o-5_5-mix_q3gud_im.gguf",
+          "size": 15504013792,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "README.md",
+          "size": 40091,
+          "sha256": "e6577794c0aa0641644c437f37893bffeda8ae691a2f38b3de7afd75ea0a1106",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README_zh.md",
+          "size": 39819,
+          "sha256": "f46c853587d80953b8c834b6b4c419917569bee0325525a59920244fd61444e6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "audio/MiniCPM-o-5_5-audio-F16.gguf",
+          "size": 630791392,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "token2wav-gguf/causal_hift.gguf",
+          "size": 83079104,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "token2wav-gguf/encoder.gguf",
+          "size": 151338848,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "token2wav-gguf/flow_extra.gguf",
+          "size": 13663232,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "token2wav-gguf/flow_matching.gguf",
+          "size": 458250144,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "token2wav-gguf/prompt_cache.gguf",
+          "size": 211612928,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "tts/MiniCPM-o-5_5-projector-F16.gguf",
+          "size": 4331808,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "tts/MiniCPM-o-5_5-tts-F16.gguf",
+          "size": 837197888,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "vision/MiniCPM-o-5_5-vision-F16.gguf",
+          "size": 1106898496,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 220019542208,
+      "weight_bytes": 220019460736,
+      "snapshot_dir": "snapshots/openbmb/MiniCPM-o-5_5-gguf/002d2dcc2976b2a8619b6ee9d8fd6e9898a9557b/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -1,0 +1,126 @@
+{
+  "repo_id": "inclusionAI/GroovaMusic",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "51f5abf61b1aacc19c25e210f2d915931224c577",
+      "captured_at": "2026-12-31T15:44:44Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/GroovaMusic?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"c36-Y27qcj5mQjkJYvpprwEi3SCNgxc\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "other",
+        "file": "LICENSE.txt",
+        "sha256": "5705fff8fc23866728c3b745302fed64507a8a98fdf8885c9becb61cdc34fbab",
+        "redistributable": null,
+        "obligations": [],
+        "freedom": "conditional",
+        "freedom_note": "Custom license ('other') \u2014 read before redistributing"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1751,
+          "sha256": "f18110eb27e38e33139763ef5c1c1431b8513665518d26a2611dd8611122934c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LICENSE.txt",
+          "size": 5244,
+          "sha256": "5705fff8fc23866728c3b745302fed64507a8a98fdf8885c9becb61cdc34fbab",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 8035,
+          "sha256": "528309450bb39a1a281cfa41424837f23e5e4ccab195088bad5a454524289efc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/architecture.png",
+          "size": 337771,
+          "sha256": "b047588d3415bf0b2da04ad13cc7adfe174c24864e7002397688cc6c9ab2bd69",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/groova.png",
+          "size": 611035,
+          "sha256": "97a2b03ac287dee425007508dea8e1c3b1b9552d82e26d9c4104cc405f5bed9e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/wechat-group.png",
+          "size": 391392,
+          "sha256": "d3342e74b7eecf9f5f4ab055b57aef5188cd1a03f80e6c119896d22144e0b6a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 442,
+          "sha256": "334e431867935884f606ef5c8f55219887e2ff77b82fa1afa74ddb9c138c27c8",
+          "kind": "snapshot"
+        },
+        {
+          "path": "groova/config.json",
+          "size": 5019,
+          "sha256": "b7ad28654492d00ef0ff4f64dd94c62ae0c94fa7f76d4d5bb7cec1f75b162a2c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "groova/model.safetensors",
+          "size": 11926718704,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "groova/tokenizer.json",
+          "size": 11425601,
+          "sha256": "f74c773082ca10b1a3de414f50491886b7f380f4b9557c84ef6d777e09a252fe",
+          "kind": "snapshot"
+        },
+        {
+          "path": "groova/tokenizer_config.json",
+          "size": 259,
+          "sha256": "49009cb154499ecd9921e01b2fb85862ce8d1993c5ecb457a9b4170e5f34d34c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "msvae/bigvgan_v2_48khz_25hz_base_vae64.json",
+          "size": 413,
+          "sha256": "85b340016efa20c8af11d87d758e821dc7bbb54026a2dfd84666203c0ba18cc7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "msvae/model.safetensors",
+          "size": 454412752,
+          "sha256": null,
+          "kind": "weights"
+        }
+      ],
+      "total_bytes": 12393918418,
+      "weight_bytes": 12381131456,
+      "snapshot_dir": "snapshots/inclusionAI/GroovaMusic/51f5abf61b1aacc19c25e210f2d915931224c577/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

@@ -1,0 +1,6 @@
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+**/tokenizer.json filter=lfs diff=lfs merge=lfs -text
+router/*.json filter=lfs diff=lfs merge=lfs -text
+assets/duplex-benchmarks.png filter=lfs diff=lfs merge=lfs -text
+assets/figure-1-benchmarks.png filter=lfs diff=lfs merge=lfs -text
+assets/figure-2-architecture.png filter=lfs diff=lfs merge=lfs -text

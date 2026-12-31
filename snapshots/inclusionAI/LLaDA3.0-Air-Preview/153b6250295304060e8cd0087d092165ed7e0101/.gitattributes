@@ -1,0 +1,5 @@
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+assets/benchmarks.png filter=lfs diff=lfs merge=lfs -text
+assets/architecture.png filter=lfs diff=lfs merge=lfs -text
+assets/downlink.png filter=lfs diff=lfs merge=lfs -text
+assets/cover-wide.png filter=lfs diff=lfs merge=lfs -text

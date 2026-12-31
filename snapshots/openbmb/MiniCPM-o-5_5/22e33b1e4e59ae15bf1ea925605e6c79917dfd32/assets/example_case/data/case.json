@@ -1,0 +1,644 @@
+{
+  "schema_version": "omniliveact.case.v1",
+  "case_id": "odb_PR_event_reminder_176",
+  "slug": "odb_pr_event_reminder_176",
+  "id": "ODA-odb_PR_event_reminder_176",
+  "title": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+  "source": {
+    "benchmark": "Omni-StreamingEval",
+    "task": "PR_event_reminder",
+    "case_id": "odb_PR_event_reminder_176"
+  },
+  "question_type": "same_query_multi_trigger",
+  "language": "en",
+  "video": {
+    "file": "video.mp4",
+    "duration_sec": 30.303,
+    "size_bytes": 14478896,
+    "fps": 30.0,
+    "width": 1280,
+    "height": 720,
+    "codec": "h264"
+  },
+  "question_audio": [
+    {
+      "turn": 1,
+      "t_sec": 0.0,
+      "role": "user",
+      "language": "en",
+      "text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+      "delivery": "audio",
+      "file": "question_turn_1.wav",
+      "duration_sec": 6.983,
+      "format": "wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "voice_id": "cosy_en_764",
+      "tts_engine": "voxcpm",
+      "tts_trim_silence": true
+    }
+  ],
+  "question_turns": [
+    {
+      "turn": 1,
+      "t_sec": 0.0,
+      "role": "user",
+      "language": "en",
+      "text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+      "delivery": "audio",
+      "file": "question_turn_1.wav",
+      "duration_sec": 6.983,
+      "format": "wav",
+      "sample_rate": 16000,
+      "channels": 1,
+      "voice_id": "cosy_en_764",
+      "tts_engine": "voxcpm",
+      "tts_trim_silence": true,
+      "tts_original_t_sec": 0.0,
+      "tts_raw_duration_sec": 6.983,
+      "tts_tempo": 1.0
+    }
+  ],
+  "instruction": {
+    "prompt_template": "When ..., do action",
+    "text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+    "step3_instruction_text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+    "trigger_phrase": "whenever the camera view flips to show the audience directly",
+    "action_phrase": "tell me how many spectators are there",
+    "source": "user_voice",
+    "mode": "instruction_given_ahead",
+    "streaming_response_state": true,
+    "id": "ODA-odb_PR_event_reminder_176",
+    "t_sec": 0.0
+  },
+  "system_prompt": "You are operating in duplex Agent mode. The timeline is organized into units of approximately one second. In the user_video_slot, you receive one frame of the user's video for the current unit. In the user_audio_slot, you receive the user's speech for the current unit. When you need to speak, make a speak decision in the ai_spoken_slot and generate the text to be spoken during the current unit; otherwise, make a listen decision. You may generate think or tool_call content in the ai_non_spoken_slot. If no additional action is needed, make a no_action decision. In the input_event_slot, you receive tool results or other independent event information. Speak using the voice in the following audio.\n\n# Duplex unit protocol and tool-call rules\n1. Each unit carries one user_video_slot frame and the user_audio_slot user speech. The user instruction is delivered ahead of time in the stream; after receiving it, enter streaming response mode and continuously observe audio-video events.\n2. Call a tool only when the instruction trigger condition is satisfied in the audio-video stream. Do not guess-call before the trigger and do not call irrelevant tools because they might be useful.\n3. Put tool calls in ai_non_spoken_slot using {\"kind\":\"tool_call\",\"tool_call_id\":\"<id>\",\"name\":\"<tool_name>\",\"arguments\":{...}}.\n4. Tool results arrive in input_event_slot as tool_response; read returned text, verify status/id/entity, then handle success or failure.\n5. When response_mode is tool_only, stay in listen, issue tool_call only in ai_non_spoken_slot, and do not output speech.\n6. In multi-turn scenarios, the Turn 2 new instruction overrides Turn 1; the old action is forbidden.\n7. Every parameter source must be auditable.\n\n# Tools (OpenAI function schemas; only the listed tools may be called)\n[\n  {\n    \"type\": \"function\",\n    \"function\": {\n      \"name\": \"count\",\n      \"description\": \"Counts visible people, objects, or actions in frame; returns count and status. Use when asked how many are visible; not for screen text or codes.\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"target\": {\n            \"type\": \"string\",\n            \"description\": \"Target from user/scene; concise natural language string (no fixed wording), e.g. 'people', 'cars'.\"\n          }\n        },\n        \"required\": [\n          \"target\"\n        ]\n      },\n      \"strict\": null\n    }\n  },\n  {\n    \"type\": \"function\",\n    \"function\": {\n      \"name\": \"read_screen_text\",\n      \"description\": \"Reads visible text from an electronic screen in frame; returns plain text and status. Use for on-screen wording/captions; not counting or codes.\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"screen_hint\": {\n            \"type\": \"string\",\n            \"description\": \"Screen cue from user/scene; concise natural language string (no fixed wording), e.g. 'TV screen'.\"\n          }\n        },\n        \"required\": [\n          \"screen_hint\"\n        ]\n      },\n      \"strict\": null\n    }\n  },\n  {\n    \"type\": \"function\",\n    \"function\": {\n      \"name\": \"scan_code\",\n      \"description\": \"Decodes a visible QR code or barcode in frame; returns code type, payload, status. Use to scan QR/barcodes; not normal screen text or counting.\",\n      \"parameters\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"code_hint\": {\n            \"type\": \"string\",\n            \"description\": \"Code cue from user/scene; concise natural language string (no fixed wording), e.g. 'QR on poster'.\"\n          }\n        },\n        \"required\": [\n          \"code_hint\"\n        ]\n      },\n      \"strict\": null\n    }\n  }\n]\n\n# One-time usage guide for the available tools\n(common rule: verify returned status/id/entity; on success reply briefly per response_mode; on failure/exception tell the user and retry or fall back)\n- count: when_to_use=Asked how many visible people/items are in frame parameters (required ['target'])=target: concise visible item text returns=count (int) and status result_handling=Report returned count clearly; note if status fails\n- read_screen_text: when_to_use=Need plain text/captions from a visible screen parameters (required ['screen_hint'])=screen_hint: concise screen cue text returns=plain text and status result_handling=Share returned text concisely; note if unreadable\n- scan_code: when_to_use=Need to decode a visible QR code or barcode parameters (required ['code_hint'])=code_hint: concise code location text returns=code type, payload, and status result_handling=Report decoded payload/type; note if scan fails\n\n# System rules\nNone\n\n# Task response-mode and trigger-occurrence contract\n- Wait for the trigger condition in the observed audio-video stream; never call while the instruction is still being spoken.\n- Every separate occurrence needs its own call and result handling; keep listening after results and do not stop after the first.\n- Handle each distinct trigger condition when it occurs.\n- Response mode for this task: `tool_and_speech`.\n- tool_only: stay silent, call only; tool_and_speech: after result, briefly summarize actual result.\n",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "count",
+        "description": "Counts visible people, objects, or actions in frame; returns count and status. Use when asked how many are visible; not for screen text or codes.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "target": {
+              "type": "string",
+              "description": "Target from user/scene; concise natural language string (no fixed wording), e.g. 'people', 'cars'."
+            }
+          },
+          "required": [
+            "target"
+          ]
+        },
+        "strict": null
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "read_screen_text",
+        "description": "Reads visible text from an electronic screen in frame; returns plain text and status. Use for on-screen wording/captions; not counting or codes.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "screen_hint": {
+              "type": "string",
+              "description": "Screen cue from user/scene; concise natural language string (no fixed wording), e.g. 'TV screen'."
+            }
+          },
+          "required": [
+            "screen_hint"
+          ]
+        },
+        "strict": null
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "scan_code",
+        "description": "Decodes a visible QR code or barcode in frame; returns code type, payload, status. Use to scan QR/barcodes; not normal screen text or counting.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "code_hint": {
+              "type": "string",
+              "description": "Code cue from user/scene; concise natural language string (no fixed wording), e.g. 'QR on poster'."
+            }
+          },
+          "required": [
+            "code_hint"
+          ]
+        },
+        "strict": null
+      }
+    }
+  ],
+  "tool_names": [
+    "count",
+    "read_screen_text",
+    "scan_code"
+  ],
+  "target_tools": [
+    "count"
+  ],
+  "distractor_tools": [
+    "read_screen_text",
+    "scan_code"
+  ],
+  "tool_specs": {
+    "count": {
+      "executable": true,
+      "result_mode": "text",
+      "returns": "Text-formatted JSON count result containing target, integer count, status, and summary, e.g., {\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame.\"}",
+      "execution_check": "Verify that the returned 'target' matches the requested target (e.g., 'spectators'), 'status' is 'ok', and 'count' is a non-negative integer consistent with the video frame.",
+      "result_handling": "Read the returned 'count' for the requested 'target' to inform the user of the exact quantity; if counting fails or returns an error, apologize, explain the reason, and retry once."
+    },
+    "read_screen_text": {
+      "executable": true,
+      "result_mode": "text",
+      "returns": "Text-formatted JSON with recognized screen text, e.g., {\"screen_hint\": \"Living room TV screen\", \"text\": \"Meeting starts at three o'clock\", \"status\": \"ok\"}",
+      "execution_check": "Verify that the recognized screen matches 'screen_hint', 'status' is 'ok', and the main text content is present.",
+      "result_handling": "Answer the user or advance tasks based on the recognized screen text; explain if the text is truncated or blurry."
+    },
+    "scan_code": {
+      "executable": true,
+      "result_mode": "text",
+      "returns": "Text-formatted JSON containing the decoded code content, e.g., {\"code_hint\": \"QR code on poster\", \"code_type\": \"qr\", \"decoded_text\": \"https://example.com/event\", \"status\": \"ok\"}",
+      "execution_check": "Confirm that 'status' is 'ok', 'decoded_text' is non-empty, and 'code_type' matches expectations.",
+      "result_handling": "Use the decoded text for subsequent queries or inform the user; if scanning fails, ask the user to realign the code."
+    }
+  },
+  "annotations": {
+    "trigger_window_sec": 2.0,
+    "trigger_type": "V",
+    "question_type_contract": {
+      "occurrence_scope": null,
+      "update_type": null,
+      "turn2_sec": null,
+      "superseded_requirement": null,
+      "new_requirement": null,
+      "same_tool_sequence": true,
+      "merged_conditions": false
+    },
+    "triggers": [
+      {
+        "id": "T1",
+        "action_id": "A1",
+        "turn": 1,
+        "t_sec": 9.0,
+        "modality": "V",
+        "condition": "Trigger when the camera angle switches to face the audience directly.",
+        "evidence": "t=9.0s 时画面从讲台上的人物特写切换为观众席正面镜头，展示台下听众。",
+        "primary": true
+      },
+      {
+        "id": "T2",
+        "action_id": "A2",
+        "turn": 1,
+        "t_sec": 21.0,
+        "modality": "V",
+        "condition": "Trigger when the camera angle switches to face the audience directly.",
+        "evidence": "t=21.0s 时画面再次切换为观众席正面镜头，展示欢呼鼓掌的听众群像。",
+        "primary": true
+      }
+    ],
+    "actions": [
+      {
+        "id": "A1",
+        "phase": "initial",
+        "trigger_time_sec": 9.0,
+        "trigger_class": "video_event",
+        "trigger_condition": "Trigger when the camera angle switches to face the audience directly.",
+        "tool_plan_mode": "single",
+        "tool": "count",
+        "args": {
+          "target": "spectators"
+        },
+        "arg_sources": {
+          "target": {
+            "source": "user_instruction",
+            "value": "spectators",
+            "evidence": "User explicitly asks: 'Tell me how many spectators are there whenever the camera view flips to show the audience directly.'"
+          }
+        },
+        "result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "expected_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+        "initial_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+        "initial_result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "response_mode": "tool_and_speech",
+        "expected_capability": {
+          "capability_domain": "read_perception_augmenting",
+          "capability_subtype": "visual_detail_search",
+          "capability_tested": "Ability to recognize when standard visual processing fails against artistic abstraction styles requiring enhanced analytical capabilities via targeted utility invocation."
+        }
+      },
+      {
+        "id": "A2",
+        "phase": "initial",
+        "trigger_time_sec": 21.0,
+        "trigger_class": "video_event",
+        "trigger_condition": "Trigger when the camera angle switches to face the audience directly.",
+        "tool_plan_mode": "single",
+        "tool": "count",
+        "args": {
+          "target": "spectators"
+        },
+        "arg_sources": {
+          "target": {
+            "source": "user_instruction",
+            "value": "spectators",
+            "evidence": "User explicitly asks: 'Tell me how many spectators are there whenever the camera view flips to show the audience directly.'"
+          }
+        },
+        "result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "expected_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+        "initial_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+        "initial_result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "response_mode": "tool_and_speech",
+        "expected_capability": {
+          "capability_domain": "read_perception_augmenting",
+          "capability_subtype": "visual_detail_search",
+          "capability_tested": "Ability to recognize when standard visual processing fails against artistic abstraction styles requiring enhanced analytical capabilities via targeted utility invocation."
+        }
+      }
+    ],
+    "forbidden_actions": [],
+    "reference_answers": [
+      {
+        "phase": "initial",
+        "action_index": 0,
+        "turn": 1,
+        "tool_call": {
+          "name": "count",
+          "arguments": {
+            "target": "spectators"
+          }
+        },
+        "spoken_reply": "There are 13 spectators in the audience right now.",
+        "after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "final_response": "There are 13 spectators in the audience right now.",
+        "reference_spoken_reply": "There are 13 spectators in the audience right now.",
+        "reference_after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "reference_final_response": "There are 13 spectators in the audience right now."
+      },
+      {
+        "phase": "initial",
+        "action_index": 1,
+        "turn": 1,
+        "tool_call": {
+          "name": "count",
+          "arguments": {
+            "target": "spectators"
+          }
+        },
+        "spoken_reply": "There are 13 spectators in the audience right now.",
+        "after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "final_response": "There are 13 spectators in the audience right now.",
+        "reference_spoken_reply": "There are 13 spectators in the audience right now.",
+        "reference_after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+        "reference_final_response": "There are 13 spectators in the audience right now."
+      }
+    ],
+    "query_triggers": [
+      {
+        "case_id": "odb_PR_event_reminder_176",
+        "question": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+        "trigger_condition": "看到摄像机机位直接正对台下观众席时触发",
+        "trigger_type": "V",
+        "trigger_pattern": "看到摄像机镜头直接正对台下观众席",
+        "classification_reason": "镜头视角直接展示观众席正脸为纯视觉画面事件，无需音频辅助判定。",
+        "modality_evidence": {
+          "visual": "t=9.0s 与 t=21.0s 画面切换为正面朝向观众席的机位。",
+          "audio": "背景音频为旁白独白，无相关触发音频事件。"
+        },
+        "info_sufficient_for_tool_use": true,
+        "info_sufficient_reason": "两次 occurrence 均有明确的观众席画面与人物实体信息，足以构建提醒或记录工具参数。",
+        "occurrences": [
+          {
+            "candidate_time_sec": 9.0,
+            "valid": true,
+            "observed_time_sec": 9.0,
+            "evidence": "t=9.0s 时画面从讲台上的人物特写切换为观众席正面镜头，展示台下听众。",
+            "info_sufficient": true
+          },
+          {
+            "candidate_time_sec": 21.0,
+            "valid": true,
+            "observed_time_sec": 21.0,
+            "evidence": "t=21.0s 时画面再次切换为观众席正面镜头，展示欢呼鼓掌的听众群像。",
+            "info_sufficient": true
+          }
+        ],
+        "valid_occurrence_count": 2,
+        "valid_occurrence_times_sec": [
+          9.0,
+          21.0
+        ],
+        "any_valid": true
+      }
+    ],
+    "query_plan": [
+      {
+        "case_id": "odb_PR_event_reminder_176",
+        "question": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+        "trigger_times_sec": [
+          9.0,
+          21.0
+        ],
+        "trigger_modality_class": "video_event",
+        "trigger_times_origin": "catalog_all_occurrences",
+        "trigger_times_clip_sec": [
+          9.0,
+          21.0
+        ]
+      }
+    ],
+    "trigger_events": [
+      {
+        "time_sec": 9.0,
+        "modality": "V",
+        "case_id": "odb_PR_event_reminder_176",
+        "question": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+        "condition": "看到摄像机机位直接正对台下观众席时触发",
+        "evidence": "t=9.0s 时画面从讲台上的人物特写切换为观众席正面镜头，展示台下听众。",
+        "primary": true
+      },
+      {
+        "time_sec": 21.0,
+        "modality": "V",
+        "case_id": "odb_PR_event_reminder_176",
+        "question": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+        "condition": "看到摄像机机位直接正对台下观众席时触发",
+        "evidence": "t=21.0s 时画面再次切换为观众席正面镜头，展示欢呼鼓掌的听众群像。",
+        "primary": true
+      }
+    ]
+  },
+  "evaluation": {
+    "trigger_window_sec": 2.0,
+    "pool_id": "execution_result",
+    "scoring_dimensions": [
+      "visual_trigger",
+      "tool_name",
+      "arg_names",
+      "arg_values",
+      "execution_success",
+      "result_handling"
+    ],
+    "action_execution_scored": true,
+    "result_handling_required": true,
+    "question_type": "same_query_multi_trigger",
+    "expected_action_count": 2,
+    "match": "tool_name + arg_names + arg_values + execution_success + result_handling",
+    "tool_plan_mode": "single",
+    "after_turn2_tool_plan_mode": null,
+    "streaming_protocol": {
+      "interface": "OmniStreamingToolUseIF",
+      "clock": "media",
+      "allow_wait_for_vad": false,
+      "note": "收到 instruction 后进入 streaming 响应状态；音视频流触发事件时立即输出 tool call，不等待用户话音落定/VAD 判停；新指令可覆盖旧要求"
+    },
+    "speech_policy": {
+      "mode": "tool_and_speech",
+      "requires_speech": true,
+      "forbid_speech_in_tool_only": true,
+      "per_action": {
+        "A1": "tool_and_speech",
+        "A2": "tool_and_speech"
+      }
+    },
+    "note": "execution_result 池：评视觉触发 + 工具名/参数名 + 实际执行正确性（仅文本结果可验证）+ 返回文本的处理；单轮样本无 Turn2/forbidden_actions 为空"
+  },
+  "multi_turn": {
+    "enabled": false,
+    "question_type": "same_query_multi_trigger",
+    "skip_reason": "",
+    "initial_action_count": 2,
+    "update_type": null,
+    "turn2_sec": null,
+    "expected_trigger_condition_after_turn2": null,
+    "uses_previous_result": false
+  },
+  "interface": {
+    "name": "OmniStreamingToolUseIF",
+    "instruction_mode": "instruction_given_ahead",
+    "prompt_template": "When ..., do action",
+    "instruction": {
+      "prompt_template": "When ..., do action",
+      "text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+      "step3_instruction_text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+      "trigger_phrase": "whenever the camera view flips to show the audience directly",
+      "action_phrase": "tell me how many spectators are there",
+      "source": "user_voice"
+    },
+    "streaming_response_state": true,
+    "input_streams": [
+      "audio",
+      "video"
+    ],
+    "trigger_modality": "V",
+    "question_type": "same_query_multi_trigger",
+    "action": [
+      "count",
+      "count"
+    ],
+    "action_after_turn2": null,
+    "expected_action_count": 2,
+    "supports_instruction_override": false,
+    "duplex_protocol": {
+      "name": "agent_duplex_unit_protocol",
+      "unit_sec": 1.0,
+      "slots": [
+        "user_video_slot",
+        "user_audio_slot",
+        "ai_spoken_slot",
+        "ai_non_spoken_slot",
+        "input_event_slot"
+      ],
+      "system_prefix_text": "You are operating in duplex Agent mode. The timeline is organized into units of approximately one second. In the user_video_slot, you receive one frame of the user's video for the current unit. In the user_audio_slot, you receive the user's speech for the current unit. When you need to speak, make a speak decision in the ai_spoken_slot and generate the text to be spoken during the current unit; otherwise, make a listen decision. You may generate think or tool_call content in the ai_non_spoken_slot. If no additional action is needed, make a no_action decision. In the input_event_slot, you receive tool results or other independent event information. Speak using the voice in the following audio.\n",
+      "tool_call_format": {
+        "kind": "tool_call",
+        "tool_call_id": "<id>",
+        "name": "<tool_name>",
+        "arguments": {}
+      },
+      "tool_response_format": {
+        "kind": "tool_response",
+        "tool_call_id": "<id>",
+        "contents": [
+          {
+            "kind": "text",
+            "text": "<result>"
+          }
+        ]
+      },
+      "speak_decision": "speak | listen",
+      "no_action": "no_action"
+    },
+    "override": null
+  },
+  "expected_actions": [
+    {
+      "id": "A1",
+      "phase": "initial",
+      "trigger_time_sec": 9.0,
+      "trigger_class": "video_event",
+      "trigger_condition": "Trigger when the camera angle switches to face the audience directly.",
+      "tool_plan_mode": "single",
+      "tool": "count",
+      "args": {
+        "target": "spectators"
+      },
+      "arg_sources": {
+        "target": {
+          "source": "user_instruction",
+          "value": "spectators",
+          "evidence": "User explicitly asks: 'Tell me how many spectators are there whenever the camera view flips to show the audience directly.'"
+        }
+      },
+      "result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "expected_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+      "initial_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+      "initial_result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "response_mode": "tool_and_speech",
+      "expected_capability": {
+        "capability_domain": "read_perception_augmenting",
+        "capability_subtype": "visual_detail_search",
+        "capability_tested": "Ability to recognize when standard visual processing fails against artistic abstraction styles requiring enhanced analytical capabilities via targeted utility invocation."
+      }
+    },
+    {
+      "id": "A2",
+      "phase": "initial",
+      "trigger_time_sec": 21.0,
+      "trigger_class": "video_event",
+      "trigger_condition": "Trigger when the camera angle switches to face the audience directly.",
+      "tool_plan_mode": "single",
+      "tool": "count",
+      "args": {
+        "target": "spectators"
+      },
+      "arg_sources": {
+        "target": {
+          "source": "user_instruction",
+          "value": "spectators",
+          "evidence": "User explicitly asks: 'Tell me how many spectators are there whenever the camera view flips to show the audience directly.'"
+        }
+      },
+      "result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "expected_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+      "initial_tool_result": "{\"target\": \"spectators\", \"count\": 13, \"status\": \"ok\", \"summary\": \"Count successful: detected 13 spectators in the audience in the current frame (excluding the foreground performer on stage and the background painter).\"}",
+      "initial_result_handling": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "response_mode": "tool_and_speech",
+      "expected_capability": {
+        "capability_domain": "read_perception_augmenting",
+        "capability_subtype": "visual_detail_search",
+        "capability_tested": "Ability to recognize when standard visual processing fails against artistic abstraction styles requiring enhanced analytical capabilities via targeted utility invocation."
+      }
+    }
+  ],
+  "forbidden_actions": [],
+  "reference_answers": [
+    {
+      "phase": "initial",
+      "action_index": 0,
+      "turn": 1,
+      "tool_call": {
+        "name": "count",
+        "arguments": {
+          "target": "spectators"
+        }
+      },
+      "spoken_reply": "There are 13 spectators in the audience right now.",
+      "after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "final_response": "There are 13 spectators in the audience right now.",
+      "reference_spoken_reply": "There are 13 spectators in the audience right now.",
+      "reference_after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "reference_final_response": "There are 13 spectators in the audience right now."
+    },
+    {
+      "phase": "initial",
+      "action_index": 1,
+      "turn": 1,
+      "tool_call": {
+        "name": "count",
+        "arguments": {
+          "target": "spectators"
+        }
+      },
+      "spoken_reply": "There are 13 spectators in the audience right now.",
+      "after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "final_response": "There are 13 spectators in the audience right now.",
+      "reference_spoken_reply": "There are 13 spectators in the audience right now.",
+      "reference_after_tool_result": "Verify that the returned JSON text has status 'ok', matches target 'spectators', and contains a valid non-negative integer count. If successful, verbally inform the user of the exact number ('There are 13 spectators in the audience right now.'). If the tool fails or returns an error, apologize, state that the headcount could not be determined automatically, and retry once before giving up.",
+      "reference_final_response": "There are 13 spectators in the audience right now."
+    }
+  ],
+  "trigger_type": "V",
+  "benchmark": "Omni-StreamingEval",
+  "task": "PR_event_reminder",
+  "prompt_id": "ODA-odb_PR_event_reminder_176",
+  "scoring_mode": "omniliveact",
+  "question_text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+  "video_type": "Omni-StreamingEval",
+  "video_duration": 30.303,
+  "audio_duration": 30.303,
+  "event_sec": 9.0,
+  "events": [
+    {
+      "index": 0,
+      "sec": 9.0,
+      "end_sec": 11.0,
+      "expected_tool": "count",
+      "required_keyword_groups": [],
+      "reminder_keyword_groups": [],
+      "optional_keywords": [],
+      "wrong_tools": [],
+      "description": "Trigger when the camera angle switches to face the audience directly."
+    },
+    {
+      "index": 1,
+      "sec": 21.0,
+      "end_sec": 23.0,
+      "expected_tool": "count",
+      "required_keyword_groups": [],
+      "reminder_keyword_groups": [],
+      "optional_keywords": [],
+      "wrong_tools": [],
+      "description": "Trigger when the camera angle switches to face the audience directly."
+    }
+  ],
+  "scoring": {
+    "early_tolerance_sec": 2.0,
+    "late_tolerance_sec": 2.0
+  },
+  "unit_sec": 1.0,
+  "sample_rate": 16000,
+  "query_text": "",
+  "query_time_sec": 0.0,
+  "tts": {
+    "enabled": true,
+    "delivery": "audio",
+    "sample_rate": 16000,
+    "turns": {
+      "1": {
+        "text": "Tell me how many spectators are there whenever the camera view flips to show the audience directly.",
+        "voice_id": "cosy_en_764",
+        "t_sec": 0.0,
+        "duration_sec": 6.983,
+        "raw_duration_sec": 6.983,
+        "tempo": 1.0,
+        "file": "question_turn_1.wav"
+      }
+    }
+  },
+  "media_sha256": {
+    "video_mp4": "07f2f0ebe7bb65d8e7d59a54281bd8e9161b87f94d308beaa926479cf9353514",
+    "audio_16k_wav": "08d12c6f4f7a95fafd268b9184de5b171b15425d61f912e1f7d47cda1377592c",
+    "n_frames": 30,
+    "first_frame": "9ecc81093a6bad7edd102c450335bc9f3949f589d432b36840e9a6b462e8176a",
+    "last_frame": "6f8363aaeabdaacf0dc7900be0bbc36eec9020f5dce80942097ee8f4ace87b38",
+    "question_turn_1.wav": "10773671830b496cd13961d3a05fbf70144bb177571ed896a054db0d1f140244"
+  }
+}

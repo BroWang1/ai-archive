@@ -1,0 +1,16 @@
+MiniMax H3 is licensed under the MiniMax H3 Community License Agreement, Copyright © 2026 MiniMax. All Rights Reserved.
+
+Joi C1-Avatar modifies model loading, conditioning, quantized inference,
+super-resolution and video output for single-GPU inference
+(Tencent Modifications: Copyright © 2026 Tencent).
+
+weights/taeh3.safetensors is fine-tuned by Tencent / Joi Avatar on H3 latents
+from madebyollin/taehv (Copyright (c) 2025 Ollin Boer Bohan, MIT License).
+
+weights/recavsr_720p/ is fine-tuned by Tencent / Joi Avatar from
+kopper/ReCaVSR (Apache License 2.0) and Wan-AI/Wan2.2-TI2V-5B (Copyright 2025
+The Wan Team and The HuggingFace Team, Apache License 2.0), and is licensed
+under the Apache License 2.0 (see weights/recavsr_720p/LICENSE).
+
+See LICENSE and the accompanying Joi C1-Avatar code repository's
+THIRD_PARTY_NOTICES.md (https://github.com/Tencent/Joi-C1-Avatar).

@@ -1,0 +1,222 @@
+{
+  "repo_id": "inclusionAI/SingGuard-RSI-4B",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "a0b65c4900196e1779ba1e43a08c941ef6489fc6",
+      "captured_at": "2026-12-31T15:44:49Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/SingGuard-RSI-4B?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"3b6e-sSRd3fCYllYLIjBn7jOHRpR81GM\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 1637,
+          "sha256": "32f02208dfa150551bcc6eed0078327d8b8b01140652fc677e3895df3387ca5c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 23093,
+          "sha256": "03ea1e8ea116bd0b5a71f62128c247ebfdd3d3aeeb53294732a421fa09722fbb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/fig_case_study_base.png",
+          "size": 395568,
+          "sha256": "f5ff6cf471ff1ac72ba34f41bbea4a0725ecbec880e3de0f43c3938ed929a0ad",
+          "kind": "snapshot"
+        },
+        {
+          "path": "backend.json",
+          "size": 2207,
+          "sha256": "92c5d2ac3205b86c02e3fc10cb48526e1095e843c1c7e135a55f00fd3c47c28c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 8952,
+          "sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+          "kind": "snapshot"
+        },
+        {
+          "path": "checkpoint-manifest.json",
+          "size": 1809,
+          "sha256": "ec8daf3e72c5bb4c621e5e2389e3772537e062411dbc23d9c8b2ce20f849dc02",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 3927,
+          "sha256": "c2b6a4a47a71b523c7279cb51da795a9736ca61b15450348d62135a757d891e1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "decision_config.json",
+          "size": 5522,
+          "sha256": "e94527f32c5df2aaca83958953f2a5d68253f2f298b6cad2f1c13251d7cc84e3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/__init__.py",
+          "size": 1127,
+          "sha256": "8314534984ae26f86c5221b8306e326dde6fc3e8a1f363d5a862b250be377a2a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/client.py",
+          "size": 18565,
+          "sha256": "4a987a090138b35da7d7dce388f6fdd82c1e949b4734168fbb4cac97d2a14198",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/converter.py",
+          "size": 34253,
+          "sha256": "251bf47e87d6e06c4348c2250203aedc6bd0f640ae32aadb78592145ea4a864c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/model.py",
+          "size": 9924,
+          "sha256": "98dc9f80bf00e01a7a6df65eb6654668bf6bea37bf4114ff1876dea1a1e7bc0a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/presets.py",
+          "size": 12423,
+          "sha256": "3acbee276557f86f99c500cc1213c8a2ef67f3b36acea1f33bbfa3ebef2e9a30",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/requirements.txt",
+          "size": 165,
+          "sha256": "5d57934c694430678972e4db4958c1d6f480d8894b241dc94648892ba333bd76",
+          "kind": "snapshot"
+        },
+        {
+          "path": "inference/schema.py",
+          "size": 10190,
+          "sha256": "002aa1dfaafc1beaffe88a308826efd975992b52b8026c44519ad5a8db176f11",
+          "kind": "snapshot"
+        },
+        {
+          "path": "merge_receipt.json",
+          "size": 2135,
+          "sha256": "47116aa7e5782c366ec3d935f0846f67f9ac5fee16d158dade50a02b74b512af",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001.safetensors",
+          "size": 1271398552,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002.safetensors",
+          "size": 976805288,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003.safetensors",
+          "size": 986891368,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004.safetensors",
+          "size": 982052944,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005.safetensors",
+          "size": 981649008,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006.safetensors",
+          "size": 987295832,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007.safetensors",
+          "size": 965527384,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008.safetensors",
+          "size": 986891312,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009.safetensors",
+          "size": 940107560,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010.safetensors",
+          "size": 2542796928,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 59743,
+          "sha256": "52ad66a67b3d5e3bcb3e35034aacdcd71269f6b95213b414b12c92859da51fc5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 19989343,
+          "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1126,
+          "sha256": "24736c3df221b0d3d47564d3f472709d538afa8747a814982ab562f2ce45edcc",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 11641997885,
+      "weight_bytes": 11621416176,
+      "snapshot_dir": "snapshots/inclusionAI/SingGuard-RSI-4B/a0b65c4900196e1779ba1e43a08c941ef6489fc6/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

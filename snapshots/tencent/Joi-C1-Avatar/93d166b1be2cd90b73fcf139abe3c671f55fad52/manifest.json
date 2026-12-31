@@ -1,0 +1,34 @@
+{
+  "weights/turbo/avatar.pt": [
+    10446482325,
+    "2d9daef98002540a7ea51df72ded537d71f210c076adcf9ccd66bb34efb2ca89"
+  ],
+  "weights/taeh3.safetensors": [
+    22709752,
+    "69a18eaa7bc31d8e5178ddae3e068cf4be7d80d52d7400dba65104c3d1435ac4"
+  ],
+  "weights/recavsr_720p/transformer.safetensors": [
+    10603673624,
+    "6cac1c0e9512db889890ce75783b7d2b8df4e6057c37bbe4a4a217f75bb1e9fa"
+  ],
+  "weights/recavsr_720p/flashdecoder.safetensors": [
+    228723776,
+    "f4feb3e7b0b65f98e15bb709a1ba28dfaada7c06bf7fc0ce4cdbcb58803034e8"
+  ],
+  "weights/recavsr_720p/prompt.safetensors": [
+    4194392,
+    "325ee3b5ec7d8bd43bc7ab186be5272dec0877c04e7c01a46fd0893260c9c6a5"
+  ],
+  "weights/recavsr_720p/model_config.json": [
+    1145,
+    "0b4bd69d5b05304861559cdcd079a3b0e6f72c295ab88d16293d612900d9c9bf"
+  ],
+  "weights/recavsr_720p/vae_config.json": [
+    1599,
+    "c50287da17bf094fbd67c328970725c43913ec7467affc055621cf235de48ee2"
+  ],
+  "weights/recavsr_720p/flashdecoder_config.json": [
+    88,
+    "d89abe4c6b223d9a71fb975ac0037ef0bd792515f666a17446d8b92f9f42068c"
+  ]
+}

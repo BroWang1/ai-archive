@@ -1,0 +1,59 @@
+{%- macro content_text(content, role="user") -%}
+{%- if content is string -%}{{- content.replace('<audio>', '<|audio_start|><|audio_pad|><|audio_end|>') if role == 'user' else content -}}
+{%- elif content is not none -%}
+{%- for block in content -%}
+{%- if block is string -%}{{- block.replace('<audio>', '<|audio_start|><|audio_pad|><|audio_end|>') if role == 'user' else block -}}
+{%- elif block.type == 'audio' or 'audio' in block or 'audio_url' in block -%}{{- '<|audio_start|><|audio_pad|><|audio_end|>' -}}
+{%- elif block.type == 'image' or 'image' in block or 'image_url' in block -%}{{- '<|vision_start|><|image_pad|><|vision_end|>' -}}
+{%- elif block.type == 'video' or 'video' in block -%}{{- '<|vision_start|><|video_pad|><|vision_end|>' -}}
+{%- elif block.type == 'text' -%}{%- set text = block.text if block.text is defined else block.value -%}{{- text.replace('<audio>', '<|audio_start|><|audio_pad|><|audio_end|>') if role == 'user' else text -}}
+{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+{%- endmacro -%}
+{%- set thinking = enable_thinking if enable_thinking is defined else false -%}
+{%- if tools -%}
+{{- '<|im_start|>system\n' -}}
+{%- if messages and messages[0].role == 'system' -%}{{- content_text(messages[0].content, "system") -}}{%- endif -%}
+{{- '\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>' -}}
+{%- for tool in tools -%}{{- '\n' + (tool | tojson) -}}{%- endfor -%}
+{{- '\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{"name": <function-name>, "arguments": <args-json-object>}\n</tool_call><|im_end|>\n' -}}
+{%- endif -%}
+{%- for message in messages -%}
+{%- if not (tools and loop.first and message.role == 'system') -%}
+{%- set content = content_text(message.content, message.role) -%}
+{%- if message.role == 'tool' -%}
+{%- if loop.first or messages[loop.index0-1].role != 'tool' -%}{{- '<|im_start|>user\n' -}}{%- else -%}{{- '\n' -}}{%- endif -%}
+{{- '<tool_response>\n' + content + '\n</tool_response>' -}}
+{%- if loop.last or messages[loop.index0+1].role != 'tool' -%}{{- '<|im_end|>\n' -}}{%- endif -%}
+{%- elif message.role == 'assistant' -%}
+{{- '<|im_start|>assistant\n' -}}
+{%- set reason = message.reasoning_content if message.reasoning_content is defined and message.reasoning_content is string else '' -%}
+{%- if '</think>' in content -%}
+{%- if not reason -%}{%- set reason = content.split('</think>')[0].split('<think>')[-1].strip('\n') -%}{%- endif -%}
+{%- set content = content.split('</think>',1)[-1].lstrip('\n') -%}
+{%- endif -%}
+{%- if reason -%}{% generation %}{{- '<think>\n' + reason + '\n</think>\n\n' -}}{% endgeneration %}
+{%- endif -%}
+{% generation %}{{- content -}}
+{%- if message.tool_calls -%}
+{%- for call in message.tool_calls -%}
+{%- if (loop.first and content) or not loop.first -%}{{- '\n' -}}{%- endif -%}
+{%- set call = call.function if call.function is defined else call -%}
+{{- '<tool_call>\n{"name": ' + (call.name | tojson) + ', "arguments": ' -}}
+{%- set arguments = call.arguments if call.arguments is defined else {} -%}
+{{- arguments if arguments is string else (arguments | tojson) -}}
+{{- '}\n</tool_call>' -}}
+{%- endfor -%}
+{%- endif -%}
+{{- '<|im_end|>' -}}{% endgeneration %}{{- '\n' -}}
+{%- elif message.role in ['system','user'] -%}
+{{- '<|im_start|>' + message.role + '\n' + content + '<|im_end|>\n' -}}
+{%- else -%}{{- raise_exception('Unsupported role: ' + message.role) -}}
+{%- endif -%}
+{%- endif -%}
+{%- endfor -%}
+{%- if add_generation_prompt -%}
+{{- '<|im_start|>assistant\n' -}}
+{%- if thinking -%}{{- '<think>\n' -}}{%- endif -%}
+{%- endif -%}

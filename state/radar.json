@@ -539,7 +539,30 @@
     "http://arxiv.org/abs/2612.41135",
     "http://arxiv.org/abs/2612.41014",
     "http://arxiv.org/abs/2612.40964",
-    "http://arxiv.org/abs/2612.40460"
+    "http://arxiv.org/abs/2612.40460",
+    "http://arxiv.org/abs/2612.49105",
+    "http://arxiv.org/abs/2612.48987",
+    "http://arxiv.org/abs/2612.48539",
+    "http://arxiv.org/abs/2612.47916",
+    "http://arxiv.org/abs/2612.47713",
+    "http://arxiv.org/abs/2612.48651",
+    "http://arxiv.org/abs/2612.48449",
+    "http://arxiv.org/abs/2612.48416",
+    "http://arxiv.org/abs/2612.48281",
+    "http://arxiv.org/abs/2612.46406",
+    "http://arxiv.org/abs/2612.47199",
+    "http://arxiv.org/abs/2612.46079",
+    "http://arxiv.org/abs/2612.45073",
+    "http://arxiv.org/abs/2612.44169",
+    "http://arxiv.org/abs/2612.49124",
+    "http://arxiv.org/abs/2612.49037",
+    "http://arxiv.org/abs/2612.48985",
+    "http://arxiv.org/abs/2612.48858",
+    "http://arxiv.org/abs/2612.48803",
+    "http://arxiv.org/abs/2612.46762",
+    "http://arxiv.org/abs/2612.46430",
+    "http://arxiv.org/abs/2612.44438",
+    "http://arxiv.org/abs/2612.44254"
   ],
   "hn_seen": [
     "49735410",
@@ -974,7 +997,19 @@
     "51053113",
     "38995719",
     "51040212",
-    "51006898"
+    "51006898",
+    "51093131",
+    "51102137",
+    "51131916",
+    "51131794",
+    "51130664",
+    "51129748",
+    "51127182",
+    "51104266",
+    "51104263",
+    "51103021",
+    "51100230",
+    "51094394"
   ],
   "log": [
     {
@@ -6406,8 +6441,218 @@
       "at": "2026-12-28T18:10:57Z",
       "text": "HN front-page (77 pts): Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
       "url": "https://news.ycombinator.com/item?id=51006898"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning DeepSeek: When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+      "url": "http://arxiv.org/abs/2612.49105"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning DeepSeek: LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+      "url": "http://arxiv.org/abs/2612.48987"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning DeepSeek: ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "http://arxiv.org/abs/2612.48539"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning DeepSeek: RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion",
+      "url": "http://arxiv.org/abs/2612.47916"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning DeepSeek: When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "url": "http://arxiv.org/abs/2612.47713"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (908 pts): The Mind of a DeepSeek Engineer",
+      "url": "https://news.ycombinator.com/item?id=51093131"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning Qwen: Selective Answer Replacement in Frozen Language Models",
+      "url": "http://arxiv.org/abs/2612.48651"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning Qwen: Language Models Remember What They Are Trained to Hide",
+      "url": "http://arxiv.org/abs/2612.48449"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning Qwen: Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+      "url": "http://arxiv.org/abs/2612.48416"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning Qwen: What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "url": "http://arxiv.org/abs/2612.48281"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (197 pts): Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://news.ycombinator.com/item?id=51102137"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning GLM-: SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "url": "http://arxiv.org/abs/2612.46406"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning GLM-: When cooperative LLM agents self-organize into inefficient societies",
+      "url": "http://arxiv.org/abs/2612.47199"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning GLM-: When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement",
+      "url": "http://arxiv.org/abs/2612.46079"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning GLM-: Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "url": "http://arxiv.org/abs/2612.45073"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning GLM-: Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill",
+      "url": "http://arxiv.org/abs/2612.44169"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (218 pts): 4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (88 pts): Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://news.ycombinator.com/item?id=51131794"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (63 pts): 2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (80 pts): The Global Impact of El Ni\u00f1o, as Shown in NASA Imagery",
+      "url": "https://news.ycombinator.com/item?id=51129748"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (571 pts): Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://news.ycombinator.com/item?id=51127182"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniMax: Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "url": "http://arxiv.org/abs/2612.49124"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniMax: Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning",
+      "url": "http://arxiv.org/abs/2612.49037"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniMax: Poisson empirical Bayes via Stein's unbiased risk estimation",
+      "url": "http://arxiv.org/abs/2612.48985"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniMax: Robust Phase Retrieval with Heavy-Tailed Noise",
+      "url": "http://arxiv.org/abs/2612.48858"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniMax: SORHA: Semi-parametric Multi-Order Random Hypernetworks with Attributes",
+      "url": "http://arxiv.org/abs/2612.48803"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniCPM: FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning",
+      "url": "http://arxiv.org/abs/2612.46762"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniCPM: VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "url": "http://arxiv.org/abs/2612.46430"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniCPM: Fixed-Group Temporal Compression Breaks Cross-Shot Binding",
+      "url": "http://arxiv.org/abs/2612.44438"
+    },
+    {
+      "kind": "paper",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "New paper mentioning MiniCPM: TableOrder: Rethinking Cell Ordering for Table Understanding in Large Language Models",
+      "url": "http://arxiv.org/abs/2612.44254"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (251 pts): Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://news.ycombinator.com/item?id=51104266"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (462 pts): 1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://news.ycombinator.com/item?id=51104263"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (99 pts): Ask HN: Why Build a Software Factory?",
+      "url": "https://news.ycombinator.com/item?id=51103021"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (73 pts): Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230"
+    },
+    {
+      "kind": "buzz",
+      "at": "2026-12-31T15:46:44Z",
+      "text": "HN front-page (424 pts): 1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://news.ycombinator.com/item?id=51094394"
     }
   ],
   "first_run_done": true,
-  "last_run": "2026-12-28T18:10:57Z"
+  "last_run": "2026-12-31T15:46:44Z"
 }

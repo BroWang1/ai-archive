@@ -1,0 +1,9 @@
+torch==2.13.0
+triton==3.7.1
+transformers==5.2.0
+accelerate==1.10.0
+tokenizers==0.22.1
+safetensors==0.6.2
+numpy==1.26.4
+scipy==1.15.3
+soundfile==0.13.1

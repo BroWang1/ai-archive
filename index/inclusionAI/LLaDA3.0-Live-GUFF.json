@@ -1,0 +1,204 @@
+{
+  "repo_id": "inclusionAI/LLaDA3.0-Live-GUFF",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "01f2a8997a00788e06c1956914a6765f5474a80c",
+      "captured_at": "2026-12-31T15:45:08Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Live-GUFF?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"2697-khEBJq1fbGekTNJQ/uB/Tz+sf0Y\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": null,
+        "file": null,
+        "sha256": null,
+        "redistributable": false,
+        "obligations": [],
+        "freedom": "unlicensed",
+        "freedom_note": "No license tag and no file \u2014 cannot redistribute"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 96,
+          "sha256": "4fc0c53f9245f6d40729ae15d0263e457e17ccdfa9802be532439fac06983ebb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-BF16.gguf",
+          "size": 15803867680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-Q3_K_M.gguf",
+          "size": 4528148704,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-Q4_K_M.gguf",
+          "size": 5220995296,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-Q4_K_S.gguf",
+          "size": 4960686304,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-Q5_K_M.gguf",
+          "size": 5977542880,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-Q5_K_S.gguf",
+          "size": 5803741408,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-Q6_K.gguf",
+          "size": 6726226144,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "LLaDA3.0-Live-Thinker-Q8_0.gguf",
+          "size": 8408404192,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "README.md",
+          "size": 10591,
+          "sha256": "13668510faa00e3fe52d824f0246f3b7195e8eef6e90441403d19fa73e616b5c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/added_tokens.json",
+          "size": 1207,
+          "sha256": "25ac15746e7d4d8e52c1558d39c8d2b24a588086d455611443ce03680ed95bcc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/config.json",
+          "size": 3320,
+          "sha256": "d0b2653d1c459d5ba9cea38402c2982c12e8d6de83262beb381c4ae632249f4d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/special_tokens_map.json",
+          "size": 1359,
+          "sha256": "c0cad8a744a265031c1095a113982ae5f39e1782281bd4018e6451d69889807a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/talker-Q4_0.gguf",
+          "size": 2657065152,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "talker/talker-Q4_0_MTP.gguf",
+          "size": 2140313792,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "talker/talker-Q5_0.gguf",
+          "size": 2833225920,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "talker/talker-Q8_0.gguf",
+          "size": 3361708224,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "talker/talker.gguf",
+          "size": 4974631040,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "talker/tokenizer.json",
+          "size": 11426530,
+          "sha256": "43a86d2f145e0dc888fc6d07fc8eca6734286e07e37f22bc000d4615113465e2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/tokenizer_config.json",
+          "size": 9862,
+          "sha256": "e8554a983fd63154bbaea0f813cb47d5e5c8231c78463335cfbf2492eb02a61b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/audio-Q8_0.gguf",
+          "size": 704808928,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "thinker/audio.gguf",
+          "size": 1294632864,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "thinker/chat_template.jinja",
+          "size": 3758,
+          "sha256": "edbccda90dbcf900816adadfd02e265e4794bee034af986956d3a9e2e025a57f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/config.json",
+          "size": 7107,
+          "sha256": "c33a4013fc81b81e4b234437b83be570ef37db1d1d8788a19ec76a8a8566e25a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/tokenizer.json",
+          "size": 12217437,
+          "sha256": "2f2f3861f200979d6b857e2b1d98014e4905ac7fc0b320443ed3fe76a1cfb052",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/tokenizer_config.json",
+          "size": 2223,
+          "sha256": "346a2f00634fdd4ea5225437370f79e2d7da96aaa7851d96065acaf5b3dafbae",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 75419682018,
+      "weight_bytes": 75395998528,
+      "snapshot_dir": "snapshots/inclusionAI/LLaDA3.0-Live-GUFF/01f2a8997a00788e06c1956914a6765f5474a80c/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

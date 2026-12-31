@@ -1,0 +1,18 @@
+{
+  "model_type": "groovamusic",
+  "architectures": [
+    "GroovaModel"
+  ],
+  "sampling_rate": 48000,
+  "audio_channels": 2,
+  "groova": {
+    "config": "groova/config.json",
+    "weights": "groova/model.safetensors",
+    "tokenizer": "groova/tokenizer.json",
+    "tokenizer_config": "groova/tokenizer_config.json"
+  },
+  "msvae": {
+    "config": "msvae/bigvgan_v2_48khz_25hz_base_vae64.json",
+    "weights": "msvae/model.safetensors"
+  }
+}

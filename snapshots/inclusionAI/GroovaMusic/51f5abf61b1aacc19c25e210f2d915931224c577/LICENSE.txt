@@ -1,0 +1,126 @@
+============================================================================
+GROOVAMUSIC ACADEMIC RESEARCH LICENSE
+============================================================================
+
+Copyright (c) 2026 Ant Group. All rights reserved.
+
+Ant Group makes GroovaMusic available solely for non-commercial academic
+research. Commercial use and production deployment of the Materials defined
+in this Agreement are prohibited.
+
+1. Scope
+--------
+
+"Materials" means the GroovaMusic Producer model weights, configuration files,
+tokenizer files, inference documentation, and other files that Ant Group
+makes available under this Agreement, but only to the extent that Ant Group
+has the right to license them.
+
+The Materials include original contributions by Ant Group to third-party works
+only to the extent that those contributions may be separately licensed under
+this Agreement. Third-party content is excluded as described in Section 5.
+
+"You" means the individual or entity exercising rights under this Agreement.
+
+2. Permission for non-commercial academic research
+--------------------------------------------------
+
+Subject to this Agreement, Ant Group grants you a worldwide, non-exclusive,
+royalty-free license to use, reproduce, modify, and distribute the Materials,
+in original or modified form, solely for non-commercial academic research.
+
+Permitted research includes experiments, evaluation, comparison of systems,
+and reproduction or verification of published findings. You may publish your
+research methods and findings. Any Model Derivative remains subject to this
+Agreement.
+
+3. Prohibited uses
+------------------
+
+You must not:
+
+(a) use the Materials or Model Derivatives for any commercial purpose,
+    including selling, renting, licensing, offering paid access, or using
+    them to develop, improve, test, or operate a product or service for
+    commercial advantage;
+
+(b) use the Materials or Model Derivatives in production, including a live
+    service or routine operational workflow, whether or not a fee is charged;
+
+(c) provide the Materials or Model Derivatives through a self-serve API,
+    hosted inference endpoint, website, application, SDK, or other service
+    whose purpose is to generate music or audio for others; or
+
+(d) use the Materials, Model Derivatives, or Outputs to train, distill,
+    fine-tune, or otherwise improve another artificial intelligence model,
+    except for modifications that remain Model Derivatives of GroovaMusic.
+    Training a model solely to detect AI-generated audio, verify provenance
+    signals, or prevent spoofing is permitted.
+
+These restrictions apply to original and modified copies. A research objective
+does not authorize concurrent commercial or production use.
+
+4. Redistribution
+-----------------
+
+You may share the Materials and Model Derivatives only for the purposes
+allowed by Section 2 and subject to Section 3. You must include this license,
+the copyright notice above, and all applicable third-party notices with every
+copy or substantial portion that you distribute.
+
+You must mark modified files with prominent notices stating that you changed
+them. You may not sublicense the Materials or grant broader rights in them.
+
+5. Third-party rights
+---------------------
+
+Third-party software, model weights, datasets, and other content remain
+subject to the terms of their respective rights holders. This Agreement does
+not grant rights in third-party content or limit rights granted under its
+applicable license. You are responsible for obtaining any permissions required
+for your use of third-party content.
+
+Relevant upstream components include:
+
+- BigVGAN and HiFi-GAN, MIT License
+  https://github.com/NVIDIA/BigVGAN
+  https://github.com/jik876/hifi-gan
+- Snake, MIT License
+  https://github.com/EdwardDixon/snake
+- alias-free-torch, Apache License 2.0
+  https://github.com/junjun3518/alias-free-torch
+- julius, MIT License
+  https://github.com/adefossez/julius
+- VoxCPM, Apache License 2.0
+  https://github.com/OpenBMB/VoxCPM
+- Qwen2 and Transformers, Apache License 2.0
+  https://github.com/QwenLM/Qwen2
+  https://github.com/huggingface/transformers
+
+The upstream licenses apply to their respective components. A reference or
+link does not confer permission to copy, use, or redistribute third-party
+music, lyrics, recordings, datasets, or model weights.
+
+6. Reservation of rights
+------------------------
+
+Ant Group reserves all rights in the Materials that it does not expressly
+grant under this Agreement. Nothing in this Agreement restricts any use
+permitted by applicable law without permission from Ant Group.
+
+7. Disclaimer of warranties
+---------------------------
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE MATERIALS ARE PROVIDED
+"AS IS", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT.
+
+8. Limitation of liability
+--------------------------
+
+TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, ANT GROUP AND THE AUTHORS
+AND COPYRIGHT HOLDERS OF THE MATERIALS SHALL NOT BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING OUT OF OR IN CONNECTION WITH THE MATERIALS
+OR THEIR USE, WHETHER IN CONTRACT, TORT, OR OTHERWISE.
+

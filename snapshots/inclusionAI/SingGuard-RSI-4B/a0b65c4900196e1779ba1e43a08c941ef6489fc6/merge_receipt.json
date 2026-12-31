@@ -1,0 +1,81 @@
+{
+  "out_dir": "/tianjian/566149/ppu-JevGuard-train/runs/jev-v5-soup-k3/ckpts/soup-v35-a45",
+  "base_dir": "/tianjian/566149/ppu-JevGuard-train/runs/jev-v5-ct-v3/jobs/ct-v3-lr5p0e7-188/training/checkpoints/checkpoint-188/huggingface",
+  "recipe": [
+    {
+      "weight": 1.0,
+      "ckpt": "/tianjian/566149/ppu-JevGuard-train/runs/jev-v5-ct-v3/jobs/ct-v3-lr5p0e7-188/training/checkpoints/checkpoint-188/huggingface"
+    },
+    {
+      "weight": 0.45,
+      "ckpt": "/tianjian/566149/ppu-JevGuard-train/runs/jev-v5-r11/jobs/jev-v5-r11-run01/training/checkpoints/checkpoint-712/huggingface"
+    },
+    {
+      "weight": -0.45,
+      "ckpt": "/tianjian/566149/ppu-JevGuard-train/runs/jev-v5-r10/jobs/jev-v5-r10-run01/training/checkpoints/checkpoint-783/huggingface"
+    }
+  ],
+  "weight_sum": 1.0,
+  "total_tensors": 724,
+  "total_params": 5174964736,
+  "dtype_counts": {
+    "torch.bfloat16": 723,
+    "torch.float32": 1
+  },
+  "special_tensor_count": 49,
+  "spot_checks": {
+    "model.language_model.embed_tokens.weight": {
+      "dtype": "torch.bfloat16",
+      "shape": [
+        248320,
+        2560
+      ],
+      "bitwise_ok": true
+    },
+    "model.language_model.layers.0.linear_attn.A_log": {
+      "dtype": "torch.bfloat16",
+      "shape": [
+        32
+      ],
+      "bitwise_ok": true
+    },
+    "model.language_model.layers.0.linear_attn.dt_bias": {
+      "dtype": "torch.bfloat16",
+      "shape": [
+        32
+      ],
+      "bitwise_ok": true
+    },
+    "model.language_model.layers.0.mlp.down_proj.weight": {
+      "dtype": "torch.bfloat16",
+      "shape": [
+        2560,
+        9216
+      ],
+      "bitwise_ok": true
+    },
+    "model.language_model.layers.1.linear_attn.A_log": {
+      "dtype": "torch.bfloat16",
+      "shape": [
+        32
+      ],
+      "bitwise_ok": true
+    },
+    "model.language_model.layers.1.linear_attn.dt_bias": {
+      "dtype": "torch.bfloat16",
+      "shape": [
+        32
+      ],
+      "bitwise_ok": true
+    },
+    "lm_head.weight": {
+      "dtype": "torch.float32",
+      "shape": [
+        248320,
+        2560
+      ],
+      "bitwise_ok": true
+    }
+  },
+  "elapsed_sec": 826.77
+}

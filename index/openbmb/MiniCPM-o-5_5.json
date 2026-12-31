@@ -1,0 +1,576 @@
+{
+  "repo_id": "openbmb/MiniCPM-o-5_5",
+  "canonical_org": "openbmb",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "22e33b1e4e59ae15bf1ea925605e6c79917dfd32",
+      "captured_at": "2026-12-31T15:45:13Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/openbmb/MiniCPM-o-5_5?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"5da8-YqyGpCtYEgYYRNrAxr81eusZ4TM\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": null,
+        "sha256": null,
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 declared via card metadata (fingerprinted in snapshot); upstream ships no separate LICENSE file"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 2428,
+          "sha256": "b2a4cbf2a53fc297c3c0f3e01cc2fb11d27aef277ddc4d2ce6e2066eac356116",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 40356,
+          "sha256": "92acb82825e68134492fc4c907e65bb5d74fcef8fb17852879d89e0b3f1a713a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README_zh.md",
+          "size": 40443,
+          "sha256": "8f1b03b2a6cfb647ab4ef0101897e00971a91e488e0a16ee5aa3c193e032a190",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/Skiing.mp4",
+          "size": 8534409,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/Trump_WEF_2018_10s.mp3",
+          "size": 161053,
+          "sha256": "4fb796c2bb95538eab22d9b68a31add560305b6d5ccbf150c3f96e7671b6db64",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example1.jpg",
+          "size": 33766,
+          "sha256": "a609eadb304ed1e5937e031c2d40efdb4548d6ccd93e14db092ca8cd1b422a72",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example2.jpg",
+          "size": 33716,
+          "sha256": "24cc601a6ebd0cde97733ebc71b5a5b5a294c6c095d6ec37138bf30281cb08ff",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/audio_16k.wav",
+          "size": 969740,
+          "sha256": "08d12c6f4f7a95fafd268b9184de5b171b15425d61f912e1f7d47cda1377592c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/case.json",
+          "size": 37790,
+          "sha256": "95efc10f347609cbc9f106d32a1cec24f3f7027110be375b814b177717a1c134",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000001.jpg",
+          "size": 60196,
+          "sha256": "9ecc81093a6bad7edd102c450335bc9f3949f589d432b36840e9a6b462e8176a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000002.jpg",
+          "size": 61977,
+          "sha256": "edd553c49cd920dcde195c9505c5873de6cc3a026820978433a4b050796832b5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000003.jpg",
+          "size": 49494,
+          "sha256": "5e5abeed35a47ae1b661d01a32223c87a680f7d663714602c96558e42d411f42",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000004.jpg",
+          "size": 51344,
+          "sha256": "48b0c13267a6f5f02d2e695ced647f798d84e4b100c13a27934c8e1d3a8a1439",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000005.jpg",
+          "size": 51176,
+          "sha256": "2e2fd287e38ce5f0f149b89ef9f047ad3552180103b99f1c3a828056c5a4b884",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000006.jpg",
+          "size": 44349,
+          "sha256": "118820c0252c41258840b26842053d0477531c4e94852fcad73c8f78c242c2eb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000007.jpg",
+          "size": 46674,
+          "sha256": "2cf244415c19b959a5c9d6dcc4c51ef245f77fd796995043e9c0d53d08a7cc57",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000008.jpg",
+          "size": 50881,
+          "sha256": "f7a9cccbfb33afad13b4608d1297f300cd7b3056575b6c248091f1340aa900d7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000009.jpg",
+          "size": 50516,
+          "sha256": "52285c7aac4c9b2af07012270f2a4c69b6de29d19e1b41c9af44e37dddbf1418",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000010.jpg",
+          "size": 110042,
+          "sha256": "53fd06fde9123a33846b07e097bfda50cf7ca1a8b5498b7c09d1aae767f48cbc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000011.jpg",
+          "size": 110456,
+          "sha256": "40b4d020d12299b07b9b2e448aa0734b7c404f849c6693e56bdc8b85ee1a764c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000012.jpg",
+          "size": 49561,
+          "sha256": "16f98015d19e784bb675cf297cac8110c27ade40738cea38da6f76d06b0beddd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000013.jpg",
+          "size": 48560,
+          "sha256": "17663a2aac08d2865233396d5c37ed23e6414940e85efe15282b473ea62faa6f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000014.jpg",
+          "size": 48998,
+          "sha256": "1f3b05a8c7654654885e169918191b430714baffa79a3cb577848e38eb1dfb9f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000015.jpg",
+          "size": 42462,
+          "sha256": "ec8c6bdda5d26a60539efe00fd9d1a86bc71a90848085f17dfa8597575a26584",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000016.jpg",
+          "size": 41384,
+          "sha256": "ea1fff0fff74f6b4775b1c2b7556f2457e4ae4c31ac8c873a0ba83c48a2d829a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000017.jpg",
+          "size": 43514,
+          "sha256": "eb4018d38fa52c4d025b7e05dfb3095f83ca606132831eb6bd22ba34c478a001",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000018.jpg",
+          "size": 43761,
+          "sha256": "c8e106bb227dfcab7063ae0643bd880d3e0962539cf5aceb67731294a068a1d2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000019.jpg",
+          "size": 43463,
+          "sha256": "8470461cf5315f71cfa218ad37da4e5bd964d892eacec93777062b9586df51b5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000020.jpg",
+          "size": 44578,
+          "sha256": "d576edefcf3014792aa91f4c896d2870438122c7e71471dae9b17bc087817f6c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000021.jpg",
+          "size": 56450,
+          "sha256": "1d0b7fb2ea29ef1f66c80617e83cf6582c3ed826ee643cb50962907078b8cc0f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000022.jpg",
+          "size": 113249,
+          "sha256": "4f3ed3d6cc619aaa9bad6d9513f3dd2aed4c07d32d6fca457705f5abd00da498",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000023.jpg",
+          "size": 111911,
+          "sha256": "88f221e00892e002b53369fb6c51fae095a228037531243c66feadcc9ba8b8a9",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000024.jpg",
+          "size": 41242,
+          "sha256": "16147e1b58a49d92e4718c633613482765bab2c57d830f75c9b085722a981cb6",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000025.jpg",
+          "size": 66685,
+          "sha256": "7c50c9c66bfdef9cd8e564dd5a7430db68049786ddfe67ceaee494099c815fdf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000026.jpg",
+          "size": 66528,
+          "sha256": "396759981e27a7fdd3e8f8696afd4943efcb2f00de877f3c03d7a9245cb14df5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000027.jpg",
+          "size": 66998,
+          "sha256": "51a8da813b402a799e2a6950ba80cd8aa6963b30c023eda1cea317b81784ea93",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000028.jpg",
+          "size": 71809,
+          "sha256": "7c526bb7f8e663312ea99a1f00105c9e5d085ff800c9d1abf043efbba2755b4b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000029.jpg",
+          "size": 73955,
+          "sha256": "dd9d055f011c45cdb3d5a537a706515bc18425bc00f8d18d76e71501c0faa292",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/data/frames/000030.jpg",
+          "size": 51114,
+          "sha256": "6f8363aaeabdaacf0dc7900be0bbc36eec9020f5dce80942097ee8f4ace87b38",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/example_case/example_usage.py",
+          "size": 27470,
+          "sha256": "b6d09e63a352853337817fa73b751d5f87844663fdf3cec640a507caf05be8fc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/fossil.png",
+          "size": 465898,
+          "sha256": "b8b3f1668da6e2b503ecea5a6fd40c1a2a666b4bd07b903ba0728fd2fc9f74fb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/highway.png",
+          "size": 840874,
+          "sha256": "87c32da6ee77730423ec5fc29d7110878ab18a35791eb11a803088976c3b1f76",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/omni_duplex1.mp4",
+          "size": 7295040,
+          "sha256": null,
+          "kind": "media-no-snapshot"
+        },
+        {
+          "path": "assets/ref_audio_en.wav",
+          "size": 1397732,
+          "sha256": "6f13a44f85a3fdd2710032401674a197e7f2660e274968f78e2944c5abab3f70",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/ref_audio_zh.wav",
+          "size": 197694,
+          "sha256": "b5b40ca8879bf167f357d495fac44f660d9ee0c67c71c7723745698b23415c4b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/SHA256SUMS",
+          "size": 561,
+          "sha256": "750e6dc4d06aa57edb13ec611f303150dfb3037a682d085b5ec838387e53ab01",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/campplus.onnx",
+          "size": 28303423,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/config.yaml",
+          "size": 2208,
+          "sha256": "0155f981b7c79c698addad540c2255ce6b7d3706c6467ed70e17456879d1cd39",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/flow.pt",
+          "size": 623466603,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/flow.yaml",
+          "size": 1099,
+          "sha256": "723295d37bf11f5f1b896ca4f2f4c81ebc2fbb3e51b753c2507ef8461c751486",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/hift.pt",
+          "size": 83224239,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/hift_original.pt",
+          "size": 83390254,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/token2wav_causal_vocoder/speech_tokenizer_v2_25hz.onnx",
+          "size": 496082973,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "assets/user_audio.wav",
+          "size": 197694,
+          "sha256": "b5b40ca8879bf167f357d495fac44f660d9ee0c67c71c7723745698b23415c4b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cap_duplex.py",
+          "size": 46809,
+          "sha256": "10275f53319fa51cef799e71a12a0f115ebd1b0e8335c2b9c462b67a7e31e978",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cap_fc_duplex.py",
+          "size": 78467,
+          "sha256": "8caa4073bf49d6602b6693580d33ec7298c614150b6b6ee1fb104dc0bddfe1cd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "cap_simplex.py",
+          "size": 56023,
+          "sha256": "f5c761bbe1112d4cba971a5f8e1321229520db9f4182d72dd7e8b4e1ff043144",
+          "kind": "snapshot"
+        },
+        {
+          "path": "chat_template.jinja",
+          "size": 7643,
+          "sha256": "c5bb3ab9196915df1287b8bd89b41d1391775981aa15a88a91dfa54f0a5a68fd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 5836,
+          "sha256": "c4be68bf9f475e260f47dd60ffb37d9eea5fbd1a7d36c05dd2e99d45a44d418d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "configuration_minicpmo.py",
+          "size": 14057,
+          "sha256": "c9b3ec9e4fadb1f897637ccba7a4c46a77b0fe82dd6ab3ee71a5305c984ccd48",
+          "kind": "snapshot"
+        },
+        {
+          "path": "fc_protocol.py",
+          "size": 65914,
+          "sha256": "be9ac3ebfd37fcec5c5980cbddd9d6d44fb53a2ef57a75cd8df845e3349b22e2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "generation_config.json",
+          "size": 240,
+          "sha256": "cefe10a1d31569f347cb0c966be0b333208f40755b3d26c8094fdd596fcf3224",
+          "kind": "snapshot"
+        },
+        {
+          "path": "model-00001-of-00016.safetensors",
+          "size": 4992666576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00002-of-00016.safetensors",
+          "size": 4505382528,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00003-of-00016.safetensors",
+          "size": 4501175344,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00004-of-00016.safetensors",
+          "size": 4450854952,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00005-of-00016.safetensors",
+          "size": 4505382576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00006-of-00016.safetensors",
+          "size": 4976192680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00007-of-00016.safetensors",
+          "size": 3975837752,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00008-of-00016.safetensors",
+          "size": 4505382576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00009-of-00016.safetensors",
+          "size": 4976192680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00010-of-00016.safetensors",
+          "size": 3975837752,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00011-of-00016.safetensors",
+          "size": 4505382576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00012-of-00016.safetensors",
+          "size": 4976192680,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00013-of-00016.safetensors",
+          "size": 3975837752,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00014-of-00016.safetensors",
+          "size": 4505382576,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00015-of-00016.safetensors",
+          "size": 4996780616,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model-00016-of-00016.safetensors",
+          "size": 3565377804,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "model.safetensors.index.json",
+          "size": 145918,
+          "sha256": "c0048a6b22c2228c660022227bbf84ac0bae3eb035b4f2c4146755a4ff0ede3c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "modeling_minicpmo.py",
+          "size": 103980,
+          "sha256": "92bbac92f9006716df6522a5ae60c8ccbd5272c6b8791d1e3d101382e671d9dd",
+          "kind": "snapshot"
+        },
+        {
+          "path": "mrope_canvas.py",
+          "size": 35934,
+          "sha256": "61378e4a8b94916e650e29901f8804d1566ab4701412d4ade0fcb3745d0d2de2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 871,
+          "sha256": "16f238d40d8b5abbe2f4773210c807e552e65bb7b3b5740c8cd07b29f474a6d5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "processing_minicpmo.py",
+          "size": 73795,
+          "sha256": "9ad79120489cfd1f9569f8d1654f1b5209d06a9aa876bf8089343503c2a748b4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 9676,
+          "sha256": "fb29700e0b976058974cf522b0730b91760ef6f1ef0e35aa477a9dd03ace980f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenization_minicpmo_fast.py",
+          "size": 3249,
+          "sha256": "c9c71d0d7ef0c113829e2d810619c9e0a69cffe04c732c4d80599b40a33bc7bf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 20006639,
+          "sha256": "5258fbbb4ba0f29e68974251e7fcbcf36d39c07cc6ccca063b7b6243ea93a14e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 2517,
+          "sha256": "837f3eb527b5144a75712c0ed5d90071c04899b80d45ded3a7c4cad6669f6055",
+          "kind": "snapshot"
+        },
+        {
+          "path": "utils.py",
+          "size": 111733,
+          "sha256": "36ce1c957647777fc23cb4cdf5a0bbb90a9f541a8c9b9f1051a0b615a8a3a4c4",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 73247189511,
+      "weight_bytes": 73204326912,
+      "snapshot_dir": "snapshots/openbmb/MiniCPM-o-5_5/22e33b1e4e59ae15bf1ea925605e6c79917dfd32/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

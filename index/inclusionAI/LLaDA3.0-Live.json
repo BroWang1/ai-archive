@@ -1,0 +1,372 @@
+{
+  "repo_id": "inclusionAI/LLaDA3.0-Live",
+  "canonical_org": "inclusionAI",
+  "status": "live",
+  "captures": [
+    {
+      "revision": "b084919936022d849b9405ed1f2bdbe54efb313f",
+      "captured_at": "2026-12-31T15:44:31Z",
+      "provenance": {
+        "endpoint": "https://huggingface.co/api/models/inclusionAI/LLaDA3.0-Live?blobs=true",
+        "tool": "ingest.py/0.1",
+        "etag": "W/\"1f5d-j/KC2LfBsDTROmxLr9MT5TpHNKY\"",
+        "last_modified": null
+      },
+      "license": {
+        "tag": "apache-2.0",
+        "file": "thinker/LICENSE-APACHE-2.0",
+        "sha256": "a54c8553df5d4313d293d1aef3bf2f13952bda8b7c7a1fdd729b2bbe27ee6015",
+        "redistributable": true,
+        "obligations": [],
+        "freedom": "free",
+        "freedom_note": "apache-2.0 with LICENSE file verified in snapshot"
+      },
+      "gate_terms_sha256": null,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "size": 355,
+          "sha256": "d51d0fa9142de9bc237cf8f0cd776bc5d1086faccab56cebac27c6cc1c9f4d17",
+          "kind": "snapshot"
+        },
+        {
+          "path": ".gitignore",
+          "size": 49,
+          "sha256": "307e6d96cbf62a65a80a42e80d68c43726b7de66e1b2bec4f97206ef3135495f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "LEGAL.md",
+          "size": 570,
+          "sha256": "7f6d4f72f1bc7dbd0269638aa07c60bac78bd243a96addd9a938e63453607a31",
+          "kind": "snapshot"
+        },
+        {
+          "path": "README.md",
+          "size": 14898,
+          "sha256": "f18545d79d58e1e51a8e6da806d61c779ab966d387124123726a8f213e78e1a1",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/duplex-benchmarks.png",
+          "size": 409014,
+          "sha256": "a452d015fa8901b5379a1ccb59f2a9e618126e1859b04a8d33b51e61c9346712",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/figure-1-benchmarks.png",
+          "size": 344921,
+          "sha256": "c039d32561b3676b1fea46e960cf3abc0f559a52c6f182b8f18d217581364b25",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/figure-2-architecture.png",
+          "size": 345345,
+          "sha256": "8f6e08d319cb92a4ac7c68218b84fea2e5bab491aa69e32e473f15ea8c0d7969",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/full-duplex-inference.png",
+          "size": 62773,
+          "sha256": "bb0da787a8a5ae5de145534bb65d4a55f00f78b6403c47300a4c711f06858a42",
+          "kind": "snapshot"
+        },
+        {
+          "path": "assets/teams.png",
+          "size": 24484,
+          "sha256": "f6f8431b7ee78e0eba8ad2edbdd9c79c399bbd354a845d382efdddf33567fcf5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "config.json",
+          "size": 247,
+          "sha256": "20cd6f2e622a0769e2fd2191ba2564e3a9e984ae3a8d11967dfadf506b57c297",
+          "kind": "snapshot"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 28,
+          "sha256": "cb294952e6ad07b2b391faee4fac0cab82611a9930f9ddddab356731206ec7fb",
+          "kind": "snapshot"
+        },
+        {
+          "path": "router/mapping.json",
+          "size": 1622392,
+          "sha256": "80ac0845411663ec61ae6225748de86021151c89527ead2fe518dd6040a1eb23",
+          "kind": "snapshot"
+        },
+        {
+          "path": "router/qwen_ordinary_tokenizer.json",
+          "size": 5359843,
+          "sha256": "2122f05dee0f9ac49908b6198231852137d00ab2432dea7bde84d74d1505f4a7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "router/stream_config.json",
+          "size": 244,
+          "sha256": "1a2a0e20c2cbe7464dd827d0368bf7d2e6214984f6f39503583c3d414b4e8de2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/README.md",
+          "size": 1459,
+          "sha256": "cb058aa88e6c5e025ed5e6dbe4b68e3f31a6f0bf2e8f7fe783c550e69e9c2ed4",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/added_tokens.json",
+          "size": 1207,
+          "sha256": "25ac15746e7d4d8e52c1558d39c8d2b24a588086d455611443ce03680ed95bcc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/config.json",
+          "size": 3612,
+          "sha256": "951f3cea1da3903dc744e8203bee1601e46b7c8684ad10f102b23a775096cb0a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/configuration_llada3_live_talker.py",
+          "size": 6164,
+          "sha256": "686546effc87a22b7b4d116c0ecab90ad6307b8f6901b33b7a968d4befcb384f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/infer_demo.py",
+          "size": 8564,
+          "sha256": "d0b44dc1c86795b855f988a54c363e297651499686e8354481b061d9c25e1dca",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/merges.txt",
+          "size": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/model.safetensors",
+          "size": 4974588948,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "talker/modeling_code2wav_decoder.py",
+          "size": 45701,
+          "sha256": "eca1da48592680301f6bbc46b8fc8c5f27cede37d548eabd50df68597e1c68ff",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/modeling_llada3_live_talker.py",
+          "size": 47778,
+          "sha256": "e69b0871681041acd591710f0e92c2433aed91ee28f04347b09332a3dd469e4d",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/requirements.txt",
+          "size": 156,
+          "sha256": "81b5a02b34e3ef37a35e5ec19cb2c76fe661561e745895fa07c2bb2c97aebd50",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/special_tokens_map.json",
+          "size": 1359,
+          "sha256": "c0cad8a744a265031c1095a113982ae5f39e1782281bd4018e6451d69889807a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/text_processing.py",
+          "size": 7360,
+          "sha256": "be4e9d6c76ea2c66024809009c256334c8a19812622df093a2ccc7bb5b951695",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/tokenizer.json",
+          "size": 11426530,
+          "sha256": "43a86d2f145e0dc888fc6d07fc8eca6734286e07e37f22bc000d4615113465e2",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/tokenizer_config.json",
+          "size": 9862,
+          "sha256": "e8554a983fd63154bbaea0f813cb47d5e5c8231c78463335cfbf2492eb02a61b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "talker/vocab.json",
+          "size": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/LEGAL.md",
+          "size": 570,
+          "sha256": "7f6d4f72f1bc7dbd0269638aa07c60bac78bd243a96addd9a938e63453607a31",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/LICENSE-APACHE-2.0",
+          "size": 11352,
+          "sha256": "a54c8553df5d4313d293d1aef3bf2f13952bda8b7c7a1fdd729b2bbe27ee6015",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/causal_llada_live.py",
+          "size": 25762,
+          "sha256": "4eac3209a556ee6d18cc85e421e77dc8b4ebd15fc057a7a59f645bdd0803363a",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/chat_template.jinja",
+          "size": 3758,
+          "sha256": "edbccda90dbcf900816adadfd02e265e4794bee034af986956d3a9e2e025a57f",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/config.json",
+          "size": 7417,
+          "sha256": "e26e1a9694f4de621df0dd74bf4d7b7927fbda298d31f7dd541d466e54a45782",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/configuration_llada_live.py",
+          "size": 1337,
+          "sha256": "dc1b472327938b978b14058365c624807a52013b06402d7491906e4abb9bfbcc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/decoding_llada_live.py",
+          "size": 16040,
+          "sha256": "67847200097eec4bf2bd9629c3503b0645f739d99d52c3806688dbafd581432b",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/duplex_llada_live.py",
+          "size": 10233,
+          "sha256": "2eb939f3806d55a785efeb922593f79c1059399558db70c87de08beb1ca0baaf",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/duplex_protocol.json",
+          "size": 329,
+          "sha256": "96db11a3f6585bc88d549570c2d278dbfc147290329b521d9a6c54e891604d41",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/duplex_protocol.py",
+          "size": 8875,
+          "sha256": "7ef7dd1dca3715f788e55385428b76adbbd3d3833e1452ffcfad3e2c8be08ff3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/experts_llada_live.py",
+          "size": 8441,
+          "sha256": "5e1f20cea1e18da200c34ce28a329f0da2036a73140a7bc2862ac2d081380bb0",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/gates_llada_live.py",
+          "size": 3770,
+          "sha256": "4ee3edf52f04fd4a8db68d360bda81d50bbea5b3da3c73c01e1499163cde06c3",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/generation_config.json",
+          "size": 128,
+          "sha256": "7ebc39ac752b59529b4d940ce8423ff54bf81610af6d91f58d0a8033372b153c",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/model.safetensors",
+          "size": 17084573056,
+          "sha256": null,
+          "kind": "weights"
+        },
+        {
+          "path": "thinker/modeling_llada_live.py",
+          "size": 37199,
+          "sha256": "231f08734a2881b36c82c19dd73e3b2254f1152dce59f9d8e3ff802255c079ff",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/modeling_llada_live_cuda.py",
+          "size": 15594,
+          "sha256": "904b1a31f5ee4c66510ce25d57cdcc9c624e65d27c680dc6f039402ede24f2c5",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/preprocessor_config.json",
+          "size": 359,
+          "sha256": "2fcc6d16ef0a4af24186fda3cebd5afd71254413d03812bea384f0959443e6cc",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/preview_llada_live.py",
+          "size": 16550,
+          "sha256": "51fa2ae45b9ef5142bb6f9dae75634c874ba62bdb9dd379c117bf4ddb76e1f13",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/processing_llada_live.py",
+          "size": 16320,
+          "sha256": "543c24b918b0db6686381b17d217cd324fb0c1a783e8432925f2f37fa270e61e",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/processor_config.json",
+          "size": 179,
+          "sha256": "5de67bdddfee136332b267bf5b32aa6d30bef0680b8180cef9c1aeec04f222a7",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/requirements.txt",
+          "size": 151,
+          "sha256": "ee8a3d4b07e46d680444db03a50f49ca0ae1ac4df08a7f9f0789e4e99f7442ba",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/system_prompt.py",
+          "size": 1248,
+          "sha256": "f5ff3110e4a6ce9f5269aadb60333c98668c0a46af68ac53c8bbdf37ef2ca072",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/tokenizer.json",
+          "size": 12217437,
+          "sha256": "2f2f3861f200979d6b857e2b1d98014e4905ac7fc0b320443ed3fe76a1cfb052",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/tokenizer_config.json",
+          "size": 2223,
+          "sha256": "346a2f00634fdd4ea5225437370f79e2d7da96aaa7851d96065acaf5b3dafbae",
+          "kind": "snapshot"
+        },
+        {
+          "path": "thinker/topk_llada_live.py",
+          "size": 4905,
+          "sha256": "c3bf4360cd9036b9b045023b4d2802e2be995e6ac9aed559b36465cb2e83e6f3",
+          "kind": "snapshot"
+        }
+      ],
+      "total_bytes": 22095765782,
+      "weight_bytes": 22059162004,
+      "snapshot_dir": "snapshots/inclusionAI/LLaDA3.0-Live/b084919936022d849b9405ed1f2bdbe54efb313f/",
+      "runtime": {
+        "external_repos": [],
+        "working_env": null
+      },
+      "serving": null,
+      "mirrors": {
+        "hf": null,
+        "master": null
+      }
+    }
+  ],
+  "errata": [],
+  "context": {
+    "announcement_urls": [],
+    "tech_report": null,
+    "arxiv": null
+  },
+  "notes": ""
+}

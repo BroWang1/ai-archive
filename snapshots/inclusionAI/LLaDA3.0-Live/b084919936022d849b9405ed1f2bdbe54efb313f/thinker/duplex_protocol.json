@@ -1,0 +1,15 @@
+{
+  "format": "chatml_duplex_imend_400ms5_strict_v2",
+  "ids": {
+    "silence": 157201,
+    "response": 157202,
+    "backchannel": 157203,
+    "listen": 157204,
+    "turn_eos": 157205,
+    "im_end": 157198
+  },
+  "chunk_ms": 400,
+  "max_text_tokens": 5,
+  "explicit_text_token_ids": true,
+  "prepared_model_vocab_rows": 157248
+}

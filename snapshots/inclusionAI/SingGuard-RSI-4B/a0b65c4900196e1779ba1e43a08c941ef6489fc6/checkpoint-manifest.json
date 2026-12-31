@@ -1,0 +1,27 @@
+{
+  "step": 188,
+  "epoch": 1,
+  "format": "jev-vocabulary-lm-head-v1",
+  "files": {
+    "backend.json": "92c5d2ac3205b86c02e3fc10cb48526e1095e843c1c7e135a55f00fd3c47c28c",
+    "chat_template.jinja": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+    "config.json": "c2b6a4a47a71b523c7279cb51da795a9736ca61b15450348d62135a757d891e1",
+    "decision_config.json": "e94527f32c5df2aaca83958953f2a5d68253f2f298b6cad2f1c13251d7cc84e3",
+    "model-00001.safetensors": "ddbeac37dc9e8cd25c345d0f73a5d5e26822bbd17ebe60586c226ad830811f1a",
+    "model-00002.safetensors": "d2937d0db34d4235af754ec28a15bcb2d080d88ef1fbabee8e3c295ab4a35d3e",
+    "model-00003.safetensors": "414d652e9cc4fa507a35f290bd7b86bb00e4aafbf69c281c8fa2f322a721251d",
+    "model-00004.safetensors": "38ff93418fbe3a7ca556d14acdfac3ac0718f1350fc11132b4b0ef4f6401beeb",
+    "model-00005.safetensors": "599ed2ff0dab125fbe940229821047813add4f79365822b582ae405a649ec5d1",
+    "model-00006.safetensors": "2159dac7d254f8a494595595b1eeda16ec1bfc06f880ca651f48e71deb2cbb1a",
+    "model-00007.safetensors": "44f38daf31a370c163451ceaf0b3eae87bf461d5f765dd4fbf2932ddb44d0cab",
+    "model-00008.safetensors": "236c8c9d1dd57e16ce8ce577bb1922fbb5170f2b7acfc8e0d3493e44d535322f",
+    "model-00009.safetensors": "52be9e19030d42b6f0cb65e106e76dfd20fdbd4d543926a8ca72b007f442419a",
+    "model-00010.safetensors": "7112eb7bfbf8e686d0592a5d2c6ab5d74a8da7a59f8ca3baa44a27ba80e1f849",
+    "model.safetensors.index.json": "52ad66a67b3d5e3bcb3e35034aacdcd71269f6b95213b414b12c92859da51fc5",
+    "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+    "tokenizer_config.json": "24736c3df221b0d3d47564d3f472709d538afa8747a814982ab562f2ce45edcc"
+  },
+  "optimizer_saved": false,
+  "head_dtype": "float32",
+  "no_hs": true
+}

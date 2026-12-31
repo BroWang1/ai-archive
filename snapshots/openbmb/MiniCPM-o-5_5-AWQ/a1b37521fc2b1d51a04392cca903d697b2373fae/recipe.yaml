@@ -1,0 +1,35 @@
+method: AWQ
+scheme: W4A16
+format: pack-quantized
+group_size: 128
+num_bits: 4
+symmetric: true
+targets:
+- Linear
+quantized_scope: 'routed MoE experts only (30,720 linears: gate_proj/up_proj/down_proj)'
+ignore:
+- re:^llm\.lm_head.*
+- re:^llm\.model\.embed_tokens.*
+- re:^vpm\..*
+- re:^vit_merger\..*
+- re:^resampler\..*
+- re:^apm\..*
+- re:^audio_projection_layer\..*
+- re:^audio_avg_pooler\..*
+- re:^tts\..*
+- re:^llm\.model\.layers\.\d+\.self_attn\..*
+- re:^llm\.model\.layers\.\d+\.linear_attn\..*
+- re:^llm\.model\.layers\.\d+\.mlp\.gate$
+- re:^llm\.model\.layers\.\d+\.mlp\.shared_expert.*
+calibration:
+  dataset: tatsu-lab/alpaca
+  prompt: MiniCPM-o chat template (system/user/assistant, add_generation_prompt=True)
+  num_calibration_samples: 32
+  max_seq_length: 256
+awq:
+  duo_scaling: both
+  n_grid: 10
+  custom_mappings_scoped_to: llm.model.* (custom AWQMapping list, 4 mapping groups)
+  post_export_fix:
+    router_gate: 'all 40 layers: llm.model.layers.N.mlp.gate.weight[:, j] *= s_j with s = (1+w_bf16)/(1+w_awq) from post_attention_layernorm'
+    norm_folding_precision: 'layers 2-5: shared experts (gate_proj/up_proj/shared_expert_gate), router gate and routed expert gate_proj/up_proj re-exported with s = (1+w_bf16)/(1+w_awq_stored), because bf16 storage of zero-centered norm weight near -1 loses ~9% precision when AWQ s is ~70; down_proj unchanged'
